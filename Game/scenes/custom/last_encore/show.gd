@@ -24,6 +24,7 @@ const SONGS := [
 ]
 const JUDGE = preload("judgement.gd")
 const HIGHWAY = preload("highway.gd")
+const DIALOG_LIFT := HIGHWAY.SURFACE.DIALOG_LIFT
 const FIXTURE = preload("fixture.gdshader")
 const BEAMS = preload("beams.gdshader")
 const KEYS := [KEY_Q, KEY_W, KEY_E, KEY_R, KEY_T]
@@ -130,14 +131,14 @@ func _ready() -> void:
         for i in JUDGE.LEVELS.size():
             var label: String = JUDGE.LEVELS[i]
             var choice := _button("Difficulty"+label,label,196,56,_choose_difficulty.bind(i))
-            choice.position = Vector2(862+(i-1)*216,467)
+            choice.position = Vector2(862+(i-1)*216,467-DIALOG_LIFT)
             choice.toggle_mode = true
             choice.button_group = group
             difficulty_buttons.append(choice)
         for step in [-1,1]:
             var prev: bool = step < 0
             var arrow := _button("PreviousSong" if prev else "NextSong","<" if prev else ">",86,50,_step_song.bind(step))
-            arrow.position = Vector2(570 if prev else 1264,400)
+            arrow.position = Vector2(570 if prev else 1264,400-DIALOG_LIFT)
             arrow.tooltip_text = "Previous song" if prev else "Next song"
             song_buttons.append(arrow)
     preferred_difficulty = difficulty
@@ -309,9 +310,9 @@ func _mode(next: int) -> void:
     pause_button.position = Vector2(song_bounds.end.x - pause_button.size.x,
         42.0 if spectator else song_bounds.end.y + 16.0)
     primary.text = "Resume" if mode == Mode.PAUSED else "Start show"
-    primary.position = Vector2(698,676) if mode == Mode.PAUSED else Vector2(805,750)
+    primary.position = Vector2(698,676-DIALOG_LIFT) if mode == Mode.PAUSED else Vector2(805,750-DIALOG_LIFT)
     leave.text = "Leave show" if mode == Mode.PAUSED else ("Continue" if mode == Mode.RESULTS else "Back")
-    leave.position = Vector2(1032,681) if mode == Mode.PAUSED else (Vector2(865,719) if mode == Mode.RESULTS else Vector2(40,42))
+    leave.position = Vector2(1032,681-DIALOG_LIFT) if mode == Mode.PAUSED else (Vector2(865,719) if mode == Mode.RESULTS else Vector2(40,42))
 
 func watch() -> void:
     if mode != Mode.READY or spectator:

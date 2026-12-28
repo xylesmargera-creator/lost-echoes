@@ -13,9 +13,11 @@ const ROSE := Color("f5a6de")
 const RULE := Color("9ba5d14c")
 const GRADES := [Color("ffdb91"), Color("85e4ff"), Color("cab1ff"), Color("ff8c9f")]
 const RANK_INK := [Color("cdbaff"), Color("82e3ff"), Color("99f1d0"), Color("ffabe4"), Color("ffe09c")]
+# Keep the dialogue surfaces and their sibling buttons aligned above the lanes.
+const DIALOG_LIFT := 90.0
 const BOUNDS := {
-    "READY": Rect2(528,405,864,450),
-    "PAUSED": Rect2(555,408,810,390),
+    "READY": Rect2(528,405-DIALOG_LIFT,864,450),
+    "PAUSED": Rect2(555,408-DIALOG_LIFT,810,390),
     "RESULTS": Rect2(420,270,1080,540),
     "UNAVAILABLE": Rect2(564,546,792,192),
     "Score": Rect2(39,36,279,117),
