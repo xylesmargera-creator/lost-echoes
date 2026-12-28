@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://civtw22uum2t1"
+path="res://.godot/imported/card_steam_plumes.efkefc-3254d4c761204f63a2f9f6dbfe6c99f4.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/steam_reaction/card_steam_plumes.efkefc"
+dest_files=["res://.godot/imported/card_steam_plumes.efkefc-3254d4c761204f63a2f9f6dbfe6c99f4.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

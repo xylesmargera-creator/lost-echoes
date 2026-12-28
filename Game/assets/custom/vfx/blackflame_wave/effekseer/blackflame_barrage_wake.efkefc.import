@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://c8vayjaqfq7i6"
+path="res://.godot/imported/blackflame_barrage_wake.efkefc-d8a1aca7a150164f1de83d01e4b3a091.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/blackflame_wave/effekseer/blackflame_barrage_wake.efkefc"
+dest_files=["res://.godot/imported/blackflame_barrage_wake.efkefc-d8a1aca7a150164f1de83d01e4b3a091.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

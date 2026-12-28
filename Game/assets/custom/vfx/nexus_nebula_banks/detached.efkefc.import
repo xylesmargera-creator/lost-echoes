@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://di4gujpesr83q"
+path="res://.godot/imported/detached.efkefc-d7de70e34e9eae19ea1feebbc6d33991.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/nexus_nebula_banks/detached.efkefc"
+dest_files=["res://.godot/imported/detached.efkefc-d7de70e34e9eae19ea1feebbc6d33991.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

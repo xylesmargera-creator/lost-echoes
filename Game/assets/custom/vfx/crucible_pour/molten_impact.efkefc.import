@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://c5e618gbyv206"
+path="res://.godot/imported/molten_impact.efkefc-25e0cbb57feb37297cc56280a166b6d9.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/crucible_pour/molten_impact.efkefc"
+dest_files=["res://.godot/imported/molten_impact.efkefc-25e0cbb57feb37297cc56280a166b6d9.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://bs8f0aq3x4dy6"
+path="res://.godot/imported/beam_arcs.efkefc-2a9a03fd038324d3fa068c3a20249ede.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_flash/stormbreak/beam_arcs.efkefc"
+dest_files=["res://.godot/imported/beam_arcs.efkefc-2a9a03fd038324d3fa068c3a20249ede.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

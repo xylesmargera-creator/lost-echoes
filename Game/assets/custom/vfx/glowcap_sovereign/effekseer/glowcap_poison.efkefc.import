@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://bg3mugysdrf2g"
+path="res://.godot/imported/glowcap_poison.efkefc-085eb0fc6bf2145959c1c925e4f9f011.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/glowcap_sovereign/effekseer/glowcap_poison.efkefc"
+dest_files=["res://.godot/imported/glowcap_poison.efkefc-085eb0fc6bf2145959c1c925e4f9f011.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

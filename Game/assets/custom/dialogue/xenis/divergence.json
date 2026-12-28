@@ -1,0 +1,18 @@
+[
+  {"speaker": "X", "text": "Hey! Over here!", "pose": "alert"},
+  {"speaker": "X", "text": "Glad you are still in one piece. Please tell me you found a clue to this madness out there.", "pose": "composed"},
+  {"speaker": "P", "text": "Those places you've sent me... they are... many. In one. Separate.", "pose": ""},
+  {"speaker": "X", "text": "What do you mean? You don't make any sense.", "pose": "pondering"},
+  {"speaker": "P", "text": "They feel like ripped pieces of something.", "pose": ""},
+  {"speaker": "P", "text": "I've met people there. Twice, ...and more of the same ones. They speak about their lives... but...", "pose": ""},
+  {"speaker": "P", "text": "Like... each one lived different lives. Yet they are the same...", "pose": ""},
+  {"speaker": "P", "text": "Each of those places feels like they are a reflection of many... in one. The people there... do too.", "pose": ""},
+  {"speaker": "X", "text": "The Divergence...", "pose": "realization"},
+  {"speaker": "X", "text": "Damn it! That's why this feels so heavy. It's not from one, but from two.", "pose": "distressed"},
+  {"speaker": "X", "text": "{player}! I- the Nexus cannot contain them all. And they keep appearing, just like you said.", "pose": "alert"},
+  {"speaker": "X", "text": "We need a way to make them stop.", "pose": "arms_viewer"},
+  {"speaker": "P", "text": "What are you suggesting?", "pose": ""},
+  {"speaker": "X", "text": "I don't know. We need more information. I'm sorry, but you will have to keep searching.", "pose": "pondering"},
+  {"speaker": "P", "text": "No worries. I will keep trying.", "pose": ""},
+  {"speaker": "X", "text": "I'm counting on you.", "pose": "composed"}
+]

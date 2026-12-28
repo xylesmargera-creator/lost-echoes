@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://d1du7absohdpa"
+path="res://.godot/imported/ruler_stance_edge.efkefc-97c7638ba4d31355c160075f14a6c985.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_kingdom_ruler/effekseer/ruler_stance_edge.efkefc"
+dest_files=["res://.godot/imported/ruler_stance_edge.efkefc-97c7638ba4d31355c160075f14a6c985.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

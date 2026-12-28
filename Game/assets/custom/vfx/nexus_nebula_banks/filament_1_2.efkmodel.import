@@ -1,0 +1,15 @@
+[remap]
+
+importer="effekseer.resource"
+type="Resource"
+uid="uid://cek3pgy3ya465"
+path="res://.godot/imported/filament_1_2.efkmodel-751be6fae4bc17dece1883eca56f2ffa.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/nexus_nebula_banks/filament_1_2.efkmodel"
+dest_files=["res://.godot/imported/filament_1_2.efkmodel-751be6fae4bc17dece1883eca56f2ffa.res"]
+
+[params]
+
+compress=true

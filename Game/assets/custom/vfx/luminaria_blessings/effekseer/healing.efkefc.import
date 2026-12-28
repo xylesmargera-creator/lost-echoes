@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://bucqdsu8uqys1"
+path="res://.godot/imported/healing.efkefc-a1a8370345630cad53ad4d761ca69db1.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/luminaria_blessings/effekseer/healing.efkefc"
+dest_files=["res://.godot/imported/healing.efkefc-a1a8370345630cad53ad4d761ca69db1.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://c6dgqu30aviuw"
+path="res://.godot/imported/glass_laser_charge.efkefc-549379f76c595b37a7312ac84052a525.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/glass_scorpion/effekseer/glass_laser_charge.efkefc"
+dest_files=["res://.godot/imported/glass_laser_charge.efkefc-549379f76c595b37a7312ac84052a525.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

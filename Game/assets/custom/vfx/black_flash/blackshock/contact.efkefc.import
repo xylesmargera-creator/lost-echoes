@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://p6eg83d34nd"
+path="res://.godot/imported/contact.efkefc-09e0b9c57688fb2f22ec596b9ab0369b.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_flash/blackshock/contact.efkefc"
+dest_files=["res://.godot/imported/contact.efkefc-09e0b9c57688fb2f22ec596b9ab0369b.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://shaders/custom/echo_corruption.gdshader" id="1_shader"]
+[ext_resource type="Script" path="res://assets/custom/vfx/echo_fissure/trails.gd" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/custom/vfx/abyssal_map_nova/textures/spark.png" id="3_spark"]
+[ext_resource type="Texture2D" path="res://assets/custom/vfx/abyssal_map_nova/textures/soft_light.png" id="4_fog"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_swirl"]
+resource_local_to_scene = true
+shader = ExtResource("1_shader")
+
+[node name="FissureReveal" type="ColorRect"]
+mouse_filter = 2
+color = Color(0.003, 0, 0.024, 0)
+
+[node name="Spiral" type="Node2D" parent="."]
+texture_filter = 4
+
+[node name="Vortex" type="ColorRect" parent="Spiral"]
+material = SubResource("ShaderMaterial_swirl")
+offset_left = -320.0
+offset_top = -320.0
+offset_right = 320.0
+offset_bottom = 320.0
+mouse_filter = 2
+
+[node name="Trails" type="Node2D" parent="Spiral"]
+script = ExtResource("2_script")
+glint = ExtResource("3_spark")
+fog = ExtResource("4_fog")

@@ -1,0 +1,15 @@
+[remap]
+
+importer="effekseer.resource"
+type="Resource"
+uid="uid://c76x5gl7s4owx"
+path="res://.godot/imported/cloud_2.efkmodel-44e1945df68b66c8fa448beb2d211cb0.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/nexus_nebula_banks/cloud_2.efkmodel"
+dest_files=["res://.godot/imported/cloud_2.efkmodel-44e1945df68b66c8fa448beb2d211cb0.res"]
+
+[params]
+
+compress=true

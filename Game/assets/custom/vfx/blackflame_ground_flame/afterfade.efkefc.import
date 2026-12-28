@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://dechbljehg5v"
+path="res://.godot/imported/afterfade.efkefc-b3836e00837a0e7585c408dd25ccc0ab.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/blackflame_ground_flame/afterfade.efkefc"
+dest_files=["res://.godot/imported/afterfade.efkefc-b3836e00837a0e7585c408dd25ccc0ab.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

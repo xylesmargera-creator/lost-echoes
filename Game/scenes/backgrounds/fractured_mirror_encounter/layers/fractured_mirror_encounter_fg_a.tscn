@@ -1,0 +1,49 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/custom/environments/fractured_mirror/fractured_mirror_reflection_bridge.png" id="1"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/NCombatPlatformLayer.cs" id="2"]
+[ext_resource type="Shader" path="res://shaders/custom/scenery_cutout.gdshader" id="3"]
+
+[ext_resource type="Texture2D" path="res://assets/custom/environments/fractured_mirror/fractured_mirror_foreground.png" id="4"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/fractured_mirror_edges.gd" id="5"]
+
+[sub_resource type="ShaderMaterial" id="foreground"]
+shader = ExtResource("3")
+shader_parameter/silhouette = true
+
+[sub_resource type="ShaderMaterial" id="platform"]
+shader = ExtResource("3")
+shader_parameter/silhouette = false
+
+[node name="FracturedMirrorForeground" type="Control"]
+mouse_filter = 2
+
+[node name="MirrorPlatform" type="TextureRect" parent="."]
+material = SubResource("platform")
+mouse_filter = 2
+texture = ExtResource("1")
+texture_filter = 2
+expand_mode = 1
+script = ExtResource("2")
+SurfaceRatio = 0.51104972
+EdgeOverscan = 8.0
+
+[node name="ShakeEdges" type="Node2D" parent="MirrorPlatform"]
+use_parent_material = true
+script = ExtResource("5")
+
+[node name="NearGlassSilhouette" type="TextureRect" parent="."]
+material = SubResource("foreground")
+mouse_filter = 2
+texture = ExtResource("4")
+texture_filter = 2
+expand_mode = 1
+script = ExtResource("2")
+BottomAnchored = true
+HeightFactor = 0.75
+EdgeOverscan = 8.0
+
+[node name="ShakeEdges" type="Node2D" parent="NearGlassSilhouette"]
+use_parent_material = true
+script = ExtResource("5")
+extend_bottom = true

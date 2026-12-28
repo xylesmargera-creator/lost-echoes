@@ -1,0 +1,22 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/custom/soul_selection_card.tscn" id="1_base"]
+[ext_resource type="Texture2D" path="res://assets/custom/cards/soul_crystal/echoing_ruin.png" id="2_art"]
+[ext_resource type="Shader" path="res://shaders/cards/full_art_opacity.gdshader" id="3_composite"]
+[ext_resource type="Texture2D" path="res://assets/custom/cards/soul_crystal/frame_base.png" id="4_frame"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_aligned"]
+shader = ExtResource("3_composite")
+shader_parameter/frame_overlay_enabled = true
+shader_parameter/frame_overlay = ExtResource("4_frame")
+shader_parameter/frame_art_offset_pixels = Vector2(0, 100)
+
+[node name="EchoingRuinCard" instance=ExtResource("1_base")]
+
+[node name="CardFace" parent="." index="0"]
+texture = ExtResource("2_art")
+material = SubResource("ShaderMaterial_aligned")
+
+[node name="Lettering" parent="CardFace" index="0"]
+card_title = "Echoing Ruin"
+card_type = "SKILL"

@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://dgg1usa3lw1p3"
+path="res://.godot/imported/glass_laser_flash.efkefc-88b8512d8d829d868e3f7c039b7a8aad.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/glass_scorpion/effekseer/glass_laser_flash.efkefc"
+dest_files=["res://.godot/imported/glass_laser_flash.efkefc-88b8512d8d829d868e3f7c039b7a8aad.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

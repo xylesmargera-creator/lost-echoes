@@ -1,0 +1,46 @@
+shader_type canvas_item;
+render_mode unshaded;
+uniform float time;
+uniform sampler2D glass:filter_linear_mipmap,repeat_enable;
+varying vec4 bary;
+void vertex(){ bary=COLOR; }
+void fragment(){
+    vec2 p=UV*vec2(1920.,1080.);
+    vec2 dir=p-vec2(1494.,398.);
+    float radius=length(dir);
+    float seed=bary.a;
+    vec3 sides=bary.rgb/max(fwidth(bary.rgb),vec3(.000001));
+    float edge=max(0.,min(sides.x,min(sides.y,sides.z)));
+    float age=time-radius*.000287;
+    float wave=smoothstep(.04,.23,age);
+    float hit=exp(-abs(time-.60)*19.);
+    float pull=smoothstep(.31,.60,time)*wave;
+    float fracture=smoothstep(.14,.46,age);
+    float loose=smoothstep(.60,.88,time);
+    float flick=sin(64.*seed+time*11.);
+    float facing=pow(.5+.5*flick,10.);
+    vec2 fac=vec2(cos(seed*39.),sin(seed*49.));
+    vec2 uv=UV+fac*(.003*wave+.013*pull+.026*loose);
+    vec3 original=texture(TEXTURE,uv).rgb;
+    float gray=dot(original,vec3(.29,.55,.16));
+    vec3 ice=vec3(.82,.89,1.);
+    vec3 red=vec3(.73,.014,.042);
+    vec3 base=mix(original,gray*ice,(.17+.54*pull)*wave);
+    base*=1.-wave*(.17+.30*seed);
+    vec3 ref=texture(glass,uv*.63+fac+vec2(.13,.21)*time).rgb;
+    base=mix(base,ref*.67+ice*(.013+.49*facing),loose*(.51+.43*seed));
+    float lead=exp(-abs(age-.115)*17.);
+    float flare=exp(-radius*.005)*(exp(-abs(time-.064)*21.)+hit*1.14);
+    float line=exp(-edge*.92);
+    float seam=(1.-smoothstep(.2,1.77+pull*1.85,edge));
+    float mask=clamp(.15*wave+(.31+.51*seed)*fracture+loose,0.,1.);
+    float glint=pow(.5+.5*sin(p.x*.024+p.y*.037+seed*24.+time*7.),4.);
+    base*=1.-mask*seam*.94;
+    base+=mask*line*(ice*(.21+.66*glint+.65*lead+.51*hit)+red*pull*.21);
+    base+=ice*exp(-abs(edge-2.8)*1.8)*mask*(.05+.28*glint+.43*loose*facing);
+    base+=ice*(.054+seed*.113)*hit+flare*vec3(1.,.51,.58)+red*.37*exp(-radius*.005)*pull;
+    base+=(ref*.23+ice*.07)*hit*wave;
+    base*=1.-.41*(1.-smoothstep(355.,900.,p.x))*wave;
+    float opacity=1.-smoothstep(1.33+seed*.13,1.74+seed*.09,time);
+    COLOR=vec4(base,opacity);
+}

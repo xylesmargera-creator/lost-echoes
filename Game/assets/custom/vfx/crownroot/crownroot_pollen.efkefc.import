@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://dknxbbrgysxbk"
+path="res://.godot/imported/crownroot_pollen.efkefc-b181b06a796affbf5fac0ac0bc94d8b5.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/crownroot/crownroot_pollen.efkefc"
+dest_files=["res://.godot/imported/crownroot_pollen.efkefc-b181b06a796affbf5fac0ac0bc94d8b5.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

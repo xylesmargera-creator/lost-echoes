@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/custom/environments/golden_sanctuary/golden_sanctuary_distance.png" id="1_texture"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/NCombatSceneryLayer.cs" id="2_fit"]
+
+[node name="GoldenSanctuaryDistance" type="TextureRect"]
+mouse_filter = 2
+texture = ExtResource("1_texture")
+expand_mode = 1
+script = ExtResource("2_fit")

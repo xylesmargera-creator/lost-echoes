@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://bttpcsdn65pss"
+path="res://.godot/imported/crownroot_nursery.efkefc-a5e7896fd194b8d332cd6f47168076b9.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/crownroot/crownroot_nursery.efkefc"
+dest_files=["res://.godot/imported/crownroot_nursery.efkefc-a5e7896fd194b8d332cd6f47168076b9.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

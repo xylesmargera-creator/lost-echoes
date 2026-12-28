@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://bvcuu5voo07h1"
+path="res://.godot/imported/molten_stream.efkefc-9235ed0c59e465e090ffd0256b1359d7.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/crucible_pour/molten_stream.efkefc"
+dest_files=["res://.godot/imported/molten_stream.efkefc-9235ed0c59e465e090ffd0256b1359d7.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

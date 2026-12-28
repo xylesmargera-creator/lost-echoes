@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://dl4rb432mmd6n"
+path="res://.godot/imported/solar_disintegration.efkefc-0f043ecb00e0b01422535723a15d8245.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/first_seraph/effekseer/solar_disintegration.efkefc"
+dest_files=["res://.godot/imported/solar_disintegration.efkefc-0f043ecb00e0b01422535723a15d8245.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

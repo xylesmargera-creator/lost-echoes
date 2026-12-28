@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://cxr5tel4qbykw"
+path="res://.godot/imported/ink_drop.efkefc-d3f96d0e4c8c9f8bd3aef731738d3a8d.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/the_unwritten/effekseer/ink_drop.efkefc"
+dest_files=["res://.godot/imported/ink_drop.efkefc-d3f96d0e4c8c9f8bd3aef731738d3a8d.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

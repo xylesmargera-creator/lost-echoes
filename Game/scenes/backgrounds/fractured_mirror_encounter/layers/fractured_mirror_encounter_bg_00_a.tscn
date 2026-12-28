@@ -1,0 +1,22 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/custom/environments/fractured_mirror/fractured_mirror_distance_v3.png" id="1"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/NCombatSceneryLayer.cs" id="2"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/fractured_mirror_motion.gd" id="3"]
+[ext_resource type="Texture2D" path="res://assets/custom/environments/fractured_mirror/fractured_mirror_void_plate.png" id="4"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/fractured_mirror_edges.gd" id="5"]
+
+[node name="FracturedMirrorDistance" type="TextureRect"]
+mouse_filter = 2
+texture = ExtResource("1")
+expand_mode = 1
+script = ExtResource("2")
+
+[node name="ShakeEdges" type="Node2D" parent="."]
+script = ExtResource("5")
+extend_top = true
+extend_bottom = true
+
+[node name="MirrorMotion" type="Node2D" parent="."]
+script = ExtResource("3")
+void_plate = ExtResource("4")

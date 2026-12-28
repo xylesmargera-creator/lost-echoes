@@ -1,0 +1,44 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/custom/cards/soul_crystal/soul_selection.png" id="1_art"]
+[ext_resource type="Texture2D" path="res://assets/custom/cards/soul_crystal/frame_base.png" id="2_frame"]
+[ext_resource type="Shader" path="res://shaders/cards/full_art_opacity.gdshader" id="3_composite"]
+[ext_resource type="Script" path="res://scenes/custom/soul_selection_lettering.gd" id="4_lettering"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_card"]
+shader = ExtResource("3_composite")
+shader_parameter/frame_overlay_enabled = true
+shader_parameter/frame_overlay = ExtResource("2_frame")
+
+[sub_resource type="SystemFont" id="SystemFont_card"]
+font_names = PackedStringArray("Georgia", "Times New Roman")
+font_weight = 700
+
+[node name="SoulSelectionCard" type="AspectRatioContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+ratio = 0.71428573
+mouse_filter = 2
+
+[node name="CardFace" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_card")
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("1_art")
+expand_mode = 1
+
+[node name="Lettering" type="Control" parent="CardFace"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("4_lettering")
+typeface = SubResource("SystemFont_card")
+card_title = "Soul Selection"
+card_type = "SKILL"

@@ -1,0 +1,15 @@
+[remap]
+
+importer="effekseer.resource"
+type="Resource"
+uid="uid://dis2jv8172diq"
+path="res://.godot/imported/navy_1.efkmodel-99502da054b37c06826b4457677d38be.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/nexus_nebula_dark_preview/navy_1.efkmodel"
+dest_files=["res://.godot/imported/navy_1.efkmodel-99502da054b37c06826b4457677d38be.res"]
+
+[params]
+
+compress=true

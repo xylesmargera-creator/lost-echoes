@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://cphbhv6yxk2j2"
+path="res://.godot/imported/fireball_impact.efkefc-4708e54de6e41ad63ae18be894e53190.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/foundry_heart_fireball/fireball_impact.efkefc"
+dest_files=["res://.godot/imported/fireball_impact.efkefc-4708e54de6e41ad63ae18be894e53190.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

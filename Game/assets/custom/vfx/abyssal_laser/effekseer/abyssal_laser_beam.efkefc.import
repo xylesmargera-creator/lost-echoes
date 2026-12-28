@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://dnic1jvxxl5a"
+path="res://.godot/imported/abyssal_laser_beam.efkefc-18917f3c58f6eb8c7ad96f3ac56a68bf.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/abyssal_laser/effekseer/abyssal_laser_beam.efkefc"
+dest_files=["res://.godot/imported/abyssal_laser_beam.efkefc-18917f3c58f6eb8c7ad96f3ac56a68bf.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

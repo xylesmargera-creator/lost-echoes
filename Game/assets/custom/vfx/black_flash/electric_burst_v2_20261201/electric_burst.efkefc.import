@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://2nxodr4sverv"
+path="res://.godot/imported/electric_burst.efkefc-9ab5c2fee46adc477126947081679a4d.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_flash/electric_burst_v2_20261201/electric_burst.efkefc"
+dest_files=["res://.godot/imported/electric_burst.efkefc-9ab5c2fee46adc477126947081679a4d.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://njflwnvq6ado"
+path="res://.godot/imported/contact.efkefc-b01c7a7664fbcb6eeabeecc38557cb8f.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_flash/storm_reprisal/contact.efkefc"
+dest_files=["res://.godot/imported/contact.efkefc-b01c7a7664fbcb6eeabeecc38557cb8f.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

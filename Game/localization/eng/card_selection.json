@@ -1,0 +1,23 @@
+{
+  "STEAM_REACTION": "Choose a deck card in hand to transform, or skip",
+  "SOUNDING_LINE": "Choose a card for Tide to play first, or skip to keep the current order.",
+  "ENCORE_COPY": "Choose a card to duplicate. Its changes will carry over.",
+  "GODDESS_KNOWLEDGE": "Corrupt a card. It costs 1 less Energy and cannot be modified again.",
+  "GODDESS_PIECE": "Choose up to 2 cards to remove from your deck.",
+  "GODDESS_PIECE_ONE": "Choose 1 card to remove. Keep at least 1 card in your deck.",
+  "GODDESS_OFFER": "Choose a card to offer.",
+  "LAKE_SWAP": "Choose a card to swap.",
+  "LAKE_INFUSE": "Choose a card to infuse.",
+  "TO_AUGMENT": "Choose a card to augment.",
+  "TO_DISCARD": "Choose {Amount:plural:a card|[blue]{}[/blue] cards} to [gold]Discard[/gold].",
+  "TO_ENCHANT": "Choose {Amount:plural:a card|[blue]{}[/blue] cards} to [purple]Enchant[/purple].",
+  "TO_EXHAUST": "Choose {Amount:plural:a card|[blue]{}[/blue] cards} to [gold]Exhaust[/gold].",
+  "TO_REMOVE": "Choose {Amount:plural:a card|[blue]{}[/blue] cards} to [gold]Remove[/gold].",
+  "MIRROR_EXCHANGE": "Choose up to {Amount} attribute cards to replace.",
+  "TO_TRANSFORM": "Choose {Amount:plural:a card|[blue]{}[/blue] cards} to [gold]Transform[/gold].",
+  "TO_UPGRADE": "Choose {Amount:plural:a card|[blue]{}[/blue] cards} to [gold]Upgrade[/gold].",
+  "VIEW_UPGRADES": "View Upgrades",
+  "TACTICAL_RESERVE": "Tactical Reserve: choose a card to Retain, or confirm without selecting to skip.",
+  "RECLAIMED_THOUGHT": "Reclaimed Thought: choose a discarded card for the top of your draw pile, or confirm without selecting to skip.",
+  "KINDLING_EXCHANGE": "Kindling Exchange: choose a Fire card for the top of your draw pile, or confirm without selecting to skip."
+}

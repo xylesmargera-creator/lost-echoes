@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://diywdxpephmus"
+path="res://.godot/imported/strength.efkefc-8d8258894474313481cfd2198573b0fe.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/luminaria_blessings/effekseer/strength.efkefc"
+dest_files=["res://.godot/imported/strength.efkefc-8d8258894474313481cfd2198573b0fe.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

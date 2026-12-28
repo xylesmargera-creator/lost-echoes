@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://73bs8w2lmsgg"
+path="res://.godot/imported/specter_red_flash.efkefc-653b3c074b034a508123aced73c7bb77.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/echelon_specter/effekseer/specter_red_flash.efkefc"
+dest_files=["res://.godot/imported/specter_red_flash.efkefc-653b3c074b034a508123aced73c7bb77.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

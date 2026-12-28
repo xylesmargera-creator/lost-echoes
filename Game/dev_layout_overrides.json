@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "Elements": {
+    "NCombatUi::CombatUi/CombatPileContainer/DrawPile/DrawArtwork": {
+      "X": 13.5,
+      "Y": 19.5,
+      "Width": 1,
+      "Height": 1,
+      "ScaleX": 0.80008554,
+      "ScaleY": 0.80008554,
+      "Rotation": 0,
+      "Opacity": 1,
+      "Layer": 0,
+      "FontSize": 0,
+      "Hidden": false
+    },
+    "map::NexusNebula": {
+      "X": 174.03394,
+      "Y": 71.0603,
+      "Width": 1,
+      "Height": 1,
+      "ScaleX": 0.79574966,
+      "ScaleY": 0.79574966,
+      "Rotation": 0,
+      "Opacity": 1,
+      "Layer": 0,
+      "FontSize": 0,
+      "Hidden": false
+    },
+    "NCombatUi::CombatUi/Hand/PeekButton/Visuals": {
+      "X": 0,
+      "Y": 0,
+      "Width": 1,
+      "Height": 1,
+      "ScaleX": 0.58984375,
+      "ScaleY": 0.58984375,
+      "Rotation": 0,
+      "Opacity": 1,
+      "Layer": 0,
+      "FontSize": 0,
+      "Hidden": false
+    },
+    "NCombatUi::CombatUi/Hand/SelectModeConfirmButton/Image": {
+      "X": -21.428589,
+      "Y": -194.2857,
+      "Width": 1,
+      "Height": 1,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Rotation": 0,
+      "Opacity": 1,
+      "Layer": 0,
+      "FontSize": 0,
+      "Hidden": false
+    },
+    "combat::selection/cancel": {
+      "X": -22.5,
+      "Y": -201,
+      "Width": 1,
+      "Height": 1,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Rotation": 0,
+      "Opacity": 1,
+      "Layer": 0,
+      "FontSize": 0,
+      "Hidden": false
+    },
+    "game::Game/RootSceneContainer/Run/RoomContainer/Blacksmith/BlacksmithCanvas/ServiceContent/ForgePanel/Balances": {
+      "X": -13.5,
+      "Y": -67.5,
+      "Width": 1,
+      "Height": 1,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Rotation": 0,
+      "Opacity": 1,
+      "Layer": 0,
+      "FontSize": 0,
+      "Hidden": false
+    },
+    "game::Game/RootSceneContainer/Run/RoomContainer/Blacksmith/BlacksmithCanvas/ServiceContent/ForgePanel/Balances/ScrapIcon": {
+      "X": -234,
+      "Y": -1.5,
+      "Width": 1,
+      "Height": 1,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Rotation": 0,
+      "Opacity": 1,
+      "Layer": 0,
+      "FontSize": 0,
+      "Hidden": false
+    },
+    "game::Game/RootSceneContainer/Run/RoomContainer/Blacksmith/BlacksmithCanvas/ServiceContent/ForgePanel/Balances/ScrapBalance": {
+      "X": -235.5,
+      "Y": 1.5,
+      "Width": 1,
+      "Height": 1,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Rotation": 0,
+      "Opacity": 1,
+      "Layer": 0,
+      "FontSize": 0,
+      "Hidden": false
+    },
+    "game::Game/RootSceneContainer/Run/RoomContainer/RuikoMine/RuikoCanvas/Content/Mine/ActionIcon": {
+      "X": -10.5,
+      "Y": -12,
+      "Width": 1,
+      "Height": 1,
+      "ScaleX": 1.257353,
+      "ScaleY": 1.257353,
+      "Rotation": 0,
+      "Opacity": 1,
+      "Layer": 0,
+      "FontSize": 0,
+      "Hidden": false
+    }
+  }
+}

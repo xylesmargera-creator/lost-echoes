@@ -1,0 +1,564 @@
+{
+  "version": 1,
+  "poses": {
+    "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_death_2.png": {
+      "Scale": 1.5,
+      "OffsetX": 0,
+      "OffsetY": 20
+    },
+    "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_death_2.png": {
+      "Scale": 1.5,
+      "OffsetX": 0,
+      "OffsetY": 15
+    },
+    "res://assets/custom/enemies/tribute_collector/tribute_collector_death_2.png": {
+      "Scale": 1.2,
+      "OffsetX": 0,
+      "OffsetY": 20
+    },
+    "res://assets/custom/enemies/branding_bailiff/branding_bailiff_death_2.png": {
+      "Scale": 1.2,
+      "OffsetX": 0,
+      "OffsetY": 10
+    },
+    "res://assets/custom/enemies/chain_overseer/chain_overseer_death_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 10
+    },
+    "res://assets/custom/enemies/rootbound_warden/rootbound_warden_death_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_death_1.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 15
+    },
+    "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_death_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/crystal_gorger/crystal_gorger_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 10
+    },
+    "res://assets/custom/enemies/prism_colossus/prism_colossus_death_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_run_1.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_run_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_run_3.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_run_4.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_run_5.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_death_1.png": {
+      "Scale": 0.85,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_death_2.png": {
+      "Scale": 0.82,
+      "OffsetX": 0,
+      "OffsetY": 30
+    },
+    "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_attack_1.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_hurt.png": {
+      "Scale": 1.02,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_special_1.png": {
+      "Scale": 1.02,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_special_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_ability_1.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_ability_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_death_1.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 25
+    },
+    "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_death_2.png": {
+      "Scale": 1.08,
+      "OffsetX": 0,
+      "OffsetY": 42
+    },
+    "res://assets/custom/enemies/censer_priest/censer_priest_attack_1.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/censer_priest/censer_priest_attack_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/censer_priest/censer_priest_special_1.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/censer_priest/censer_priest_special_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/censer_priest/censer_priest_death_1.png": {
+      "Scale": 0.97,
+      "OffsetX": 0,
+      "OffsetY": 5
+    },
+    "res://assets/custom/enemies/censer_priest/censer_priest_death_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 42
+    },
+    "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_attack_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_special_1.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_special_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/halo_cantor/halo_cantor_death_1.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 55
+    },
+    "res://assets/custom/enemies/halo_cantor/halo_cantor_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 30
+    },
+    "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 15
+    },
+    "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_attack_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/errant_quill/errant_quill_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 20
+    },
+    "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_attack_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 10
+    },
+    "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_special_1.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_special_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 18
+    },
+    "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_ability_1.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_death_1.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_death_2.png": {
+      "Scale": 0.82,
+      "OffsetX": 0,
+      "OffsetY": 30
+    },
+    "res://assets/mai_preview/mai/death_04.png": {
+      "Scale": 1.15,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/mai_preview/mai/death_05.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 15
+    },
+    "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_attack_1.png": {
+      "Scale": 0.9,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_attack_2.png": {
+      "Scale": 0.9,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 10
+    },
+    "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_special_2.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/hurryhare/hurryhare_attack_1.png": {
+      "Scale": 0.9,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/hurryhare/hurryhare_ability_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/hurryhare/hurryhare_death_1.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/hurryhare/hurryhare_death_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 10
+    },
+    "res://assets/custom/enemies/teapot_trickster/teapot_trickster_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 25
+    },
+    "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_special_1.png": {
+      "Scale": 0.9,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_special_1.png": {
+      "Scale": 1.08,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_special_2.png": {
+      "Scale": 1.02,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 5
+    },
+    "res://assets/custom/enemies/first_seraph/first_seraph_ray_1.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/the_unwritten/the_unwritten_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 25
+    },
+    "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 20
+    },
+    "res://assets/custom/enemies/echelon_specter/echelon_specter_attack_2.png": {
+      "Scale": 0.9,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/echelon_specter/echelon_specter_special_2.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/echelon_specter/echelon_specter_special_3.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/echelon_specter/echelon_specter_ability_2.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/mai_preview/mai/hit_01.png": {
+      "Scale": 0.92,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/echelon_specter/echelon_specter_entrance_1.png": {
+      "Scale": 1.15,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/echelon_specter/echelon_specter_entrance_2.png": {
+      "Scale": 0.85,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_attack_1.png": {
+      "Scale": 0.9,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_attack_2.png": {
+      "Scale": 0.9,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_hurt.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_special_1.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_special_2.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_thrust_1.png": {
+      "Scale": 0.85,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_thrust_2.png": {
+      "Scale": 0.85,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_thrust_3.png": {
+      "Scale": 0.85,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_attack_1.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_attack_2.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_ability_2.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_special_1.png": {
+      "Scale": 0.98,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_special_2.png": {
+      "Scale": 0.98,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/last_crucible/last_crucible_wreck.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/foundry_heart/foundry_heart_rise.png": {
+      "Scale": 0.85,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/foundry_heart/foundry_heart_smoke_death.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/foundry_heart/foundry_heart_remains.png": {
+      "Scale": 0.9,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/foundry_heart/foundry_heart_flood_lower.png": {
+      "Scale": 1.02,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/foundry_heart/foundry_heart_flood_ground.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_death_2.png": {
+      "Scale": 0.9,
+      "OffsetX": 0,
+      "OffsetY": 10
+    },
+    "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_attack_1.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_attack_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_special_1.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_special_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_ability_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_attack_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_special_2.png": {
+      "Scale": 1.2,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/runehollow/runehollow_death_2.png": {
+      "Scale": 1,
+      "OffsetX": 0,
+      "OffsetY": 25
+    },
+    "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_attack_1.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_attack_2.png": {
+      "Scale": 0.95,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/chain_overseer/chain_overseer_death_1.png": {
+      "Scale": 0.9,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/security_enforcer/security_enforcer_attack_1.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/security_enforcer/security_enforcer_attack_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/security_enforcer/security_enforcer_special_1.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/security_enforcer/security_enforcer_special_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/security_enforcer/security_enforcer_ability_2.png": {
+      "Scale": 1.1,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/security_enforcer/security_enforcer_hurt.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/security_enforcer/security_enforcer_death_1.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    },
+    "res://assets/custom/enemies/security_enforcer/security_enforcer_death_2.png": {
+      "Scale": 1.05,
+      "OffsetX": 0,
+      "OffsetY": 0
+    }
+  },
+  "combatants": {
+    "sunbound_devotee": 0.98,
+    "errant_quill": 0.95,
+    "hurryhare": 0.85,
+    "cheshire_topiary": 1.1,
+    "diarite_clawstalker": 1.5,
+    "echelon_specter": 1.05,
+    "black_kingdom_ruler": 1.05
+  }
+}

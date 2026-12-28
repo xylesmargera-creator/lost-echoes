@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://d1a5m75xvmfpg"
+path="res://.godot/imported/gather.efkefc-90e651d1ecbea880ed0055d85de1e590.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_flash/stormbreak/gather.efkefc"
+dest_files=["res://.godot/imported/gather.efkefc-90e651d1ecbea880ed0055d85de1e590.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

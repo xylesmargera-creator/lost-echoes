@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://y0hdndc4syrd"
+path="res://.godot/imported/tempest_v4.efkefc-551485d7cafa1fa0d5f852414b451914.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/blackflame_tempest/tempest_v4.efkefc"
+dest_files=["res://.godot/imported/tempest_v4.efkefc-551485d7cafa1fa0d5f852414b451914.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

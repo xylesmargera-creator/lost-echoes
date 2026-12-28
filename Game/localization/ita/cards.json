@@ -1,0 +1,6 @@
+{
+  "FIRE_STRIKE.title": "Fire Strike",
+  "FIRE_STRIKE.description": "Deal {Damage:diff()} damage.",
+  "FIRE_WALL.title": "Fire Wall",
+  "FIRE_WALL.description": "Gain {Block:diff()} [gold]Block[/gold]."
+}

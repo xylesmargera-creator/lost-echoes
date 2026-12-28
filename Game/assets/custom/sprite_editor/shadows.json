@@ -1,0 +1,5299 @@
+{
+  "res://assets/custom/enemies/mossling/mossling_idle.png": [
+    652.5,
+    917.28,
+    165.11,
+    1
+  ],
+  "res://assets/custom/enemies/shardling/shardling_idle.png": [
+    803.0,
+    1106.56,
+    170.836,
+    1
+  ],
+  "res://assets/custom/enemies/mossling/attack_1.png": [
+    647.5,
+    1190.19,
+    164.537,
+    1
+  ],
+  "res://assets/custom/enemies/mossling/attack_2.png": [
+    779.5,
+    973.28,
+    161.789,
+    1
+  ],
+  "res://assets/custom/enemies/mossling/hurt_1.png": [
+    659.0,
+    934.08,
+    167.245,
+    1
+  ],
+  "res://assets/custom/enemies/mossling/special_1.png": [
+    786.0,
+    949.76,
+    153.089,
+    1
+  ],
+  "res://assets/custom/enemies/mossling/special_2.png": [
+    821.0,
+    810.88,
+    145.958,
+    1
+  ],
+  "res://assets/custom/enemies/mossling/ability_1.png": [
+    691.0,
+    925.12,
+    166.522,
+    1
+  ],
+  "res://assets/custom/enemies/mossling/ability_2.png": [
+    756.0,
+    949.76,
+    164.689,
+    1
+  ],
+  "res://assets/custom/enemies/mossling/death_1.png": [
+    647.5,
+    1136.84,
+    182.117,
+    1
+  ],
+  "res://assets/custom/enemies/mossling/death_2.png": [
+    629.0,
+    1153.33,
+    174.814,
+    1
+  ],
+  "res://assets/custom/enemies/shardling/attack_1.png": [
+    793.5,
+    1258.09,
+    168.2,
+    1
+  ],
+  "res://assets/custom/enemies/shardling/attack_2.png": [
+    755.5,
+    1406.5,
+    173.824,
+    1
+  ],
+  "res://assets/custom/enemies/shardling/hurt_1.png": [
+    798.0,
+    1226.08,
+    181.367,
+    1
+  ],
+  "res://assets/custom/enemies/shardling/special_1.png": [
+    809.5,
+    1330.84,
+    163.806,
+    1
+  ],
+  "res://assets/custom/enemies/shardling/special_2.png": [
+    785.0,
+    1385.16,
+    168.376,
+    1
+  ],
+  "res://assets/custom/enemies/shardling/ability_1.png": [
+    770.5,
+    1270.7,
+    162.048,
+    1
+  ],
+  "res://assets/custom/enemies/shardling/ability_2.png": [
+    776.0,
+    1251.3,
+    172.594,
+    1
+  ],
+  "res://assets/custom/enemies/shardling/death_1.png": [
+    804.0,
+    1268.76,
+    186.343,
+    1
+  ],
+  "res://assets/custom/enemies/shardling/death_2.png": [
+    763.5,
+    1463.73,
+    223.359,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw/briarjaw_idle.png": [
+    637.0,
+    1189.22,
+    113.604,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw/briarjaw_attack_1.png": [
+    661.5,
+    1107.74,
+    113.604,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw/briarjaw_attack_2.png": [
+    631.0,
+    1191.16,
+    113.604,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw/briarjaw_hurt.png": [
+    657.5,
+    1062.15,
+    113.604,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw/briarjaw_special_1.png": [
+    647.0,
+    1177.58,
+    113.604,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw/briarjaw_special_2.png": [
+    645.5,
+    1184.37,
+    113.604,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw/briarjaw_ability_1.png": [
+    640.5,
+    1195.04,
+    113.604,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw/briarjaw_ability_2.png": [
+    647.5,
+    1175.64,
+    113.604,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw/briarjaw_death_1.png": [
+    673.0,
+    1112.59,
+    113.604,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw/briarjaw_death_2.png": [
+    644.5,
+    1175.64,
+    113.604,
+    1
+  ],
+  "res://assets/custom/enemies/hollowhorn/hollowhorn_idle.png": [
+    754.5,
+    773.92,
+    91.522,
+    1
+  ],
+  "res://assets/custom/enemies/hollowhorn/hollowhorn_attack_1.png": [
+    872.0,
+    676.48,
+    91.522,
+    1
+  ],
+  "res://assets/custom/enemies/hollowhorn/hollowhorn_attack_2.png": [
+    899.0,
+    736.96,
+    91.522,
+    1
+  ],
+  "res://assets/custom/enemies/hollowhorn/hollowhorn_hurt.png": [
+    782.0,
+    949.76,
+    91.522,
+    1
+  ],
+  "res://assets/custom/enemies/hollowhorn/hollowhorn_special_1.png": [
+    802.5,
+    928.48,
+    91.522,
+    1
+  ],
+  "res://assets/custom/enemies/hollowhorn/hollowhorn_special_2.png": [
+    703.0,
+    1180.48,
+    91.522,
+    1
+  ],
+  "res://assets/custom/enemies/hollowhorn/hollowhorn_ability_1.png": [
+    721.0,
+    1090.88,
+    91.522,
+    1
+  ],
+  "res://assets/custom/enemies/hollowhorn/hollowhorn_ability_2.png": [
+    744.202,
+    842.694,
+    91.522,
+    1
+  ],
+  "res://assets/custom/enemies/hollowhorn/hollowhorn_death_1.png": [
+    803.0,
+    922.88,
+    91.522,
+    1
+  ],
+  "res://assets/custom/enemies/hollowhorn/hollowhorn_death_2.png": [
+    754.5,
+    1015.84,
+    91.522,
+    1
+  ],
+  "res://assets/custom/enemies/mirror_mantis/mirror_mantis_idle.png": [
+    793.5,
+    1053.92,
+    102.536,
+    1
+  ],
+  "res://assets/custom/enemies/mirror_mantis/mirror_mantis_attack_1.png": [
+    786.0,
+    1108.8,
+    102.536,
+    1
+  ],
+  "res://assets/custom/enemies/mirror_mantis/mirror_mantis_attack_2.png": [
+    905.0,
+    1086.4,
+    102.536,
+    1
+  ],
+  "res://assets/custom/enemies/mirror_mantis/mirror_mantis_hurt.png": [
+    764.5,
+    1215.2,
+    102.536,
+    1
+  ],
+  "res://assets/custom/enemies/mirror_mantis/mirror_mantis_special_1.png": [
+    810.0,
+    1173.76,
+    102.536,
+    1
+  ],
+  "res://assets/custom/enemies/mirror_mantis/mirror_mantis_special_2.png": [
+    763.0,
+    1310.4,
+    102.536,
+    1
+  ],
+  "res://assets/custom/enemies/mirror_mantis/mirror_mantis_ability_1.png": [
+    786.5,
+    1074.08,
+    102.536,
+    1
+  ],
+  "res://assets/custom/enemies/mirror_mantis/mirror_mantis_ability_2.png": [
+    788.5,
+    1092.0,
+    102.536,
+    1
+  ],
+  "res://assets/custom/enemies/mirror_mantis/mirror_mantis_death_1.png": [
+    775.5,
+    1381.28,
+    102.536,
+    1
+  ],
+  "res://assets/custom/enemies/mirror_mantis/mirror_mantis_death_2.png": [
+    758.0,
+    1368.67,
+    102.536,
+    1
+  ],
+  "res://assets/custom/enemies/silica_weaver/silica_weaver_idle.png": [
+    841.5,
+    1509.32,
+    109.673,
+    1
+  ],
+  "res://assets/custom/enemies/silica_weaver/silica_weaver_attack_1.png": [
+    843.0,
+    1569.46,
+    109.673,
+    1
+  ],
+  "res://assets/custom/enemies/silica_weaver/silica_weaver_attack_2.png": [
+    839.5,
+    1562.67,
+    109.673,
+    1
+  ],
+  "res://assets/custom/enemies/silica_weaver/silica_weaver_hurt.png": [
+    848.328,
+    1549.09,
+    109.673,
+    1
+  ],
+  "res://assets/custom/enemies/silica_weaver/silica_weaver_special_1.png": [
+    967.0,
+    1503.04,
+    109.673,
+    1
+  ],
+  "res://assets/custom/enemies/silica_weaver/silica_weaver_special_2.png": [
+    841.5,
+    1593.71,
+    109.607,
+    1
+  ],
+  "res://assets/custom/enemies/silica_weaver/silica_weaver_ability_1.png": [
+    830.5,
+    1574.31,
+    109.673,
+    1
+  ],
+  "res://assets/custom/enemies/silica_weaver/silica_weaver_ability_2.png": [
+    842.0,
+    1582.07,
+    109.673,
+    1
+  ],
+  "res://assets/custom/enemies/silica_weaver/silica_weaver_death_1.png": [
+    846.5,
+    1497.68,
+    109.673,
+    1
+  ],
+  "res://assets/custom/enemies/silica_weaver/silica_weaver_death_2.png": [
+    859.455,
+    1538.42,
+    109.673,
+    1
+  ],
+  "res://assets/custom/enemies/kobold_miner/kobold_miner_idle.png": [
+    766.5,
+    688.8,
+    123.984,
+    1
+  ],
+  "res://assets/custom/enemies/glowkeeper/glowkeeper_idle.png": [
+    745.5,
+    892.4,
+    160.632,
+    1
+  ],
+  "res://assets/custom/enemies/kobold_miner/kobold_miner_attack_1.png": [
+    996.0,
+    913.92,
+    129.211,
+    1
+  ],
+  "res://assets/custom/enemies/glowkeeper/glowkeeper_attack_1.png": [
+    890.5,
+    1006.88,
+    125.929,
+    1
+  ],
+  "res://assets/custom/enemies/kobold_miner/kobold_miner_hurt.png": [
+    1060.5,
+    1004.64,
+    126.533,
+    1
+  ],
+  "res://assets/custom/enemies/kobold_miner/kobold_miner_attack_2.png": [
+    770.0,
+    1431.72,
+    130.5,
+    1
+  ],
+  "res://assets/custom/enemies/glowkeeper/glowkeeper_attack_2.png": [
+    1325.0,
+    875.84,
+    128.083,
+    1
+  ],
+  "res://assets/custom/enemies/kobold_miner/kobold_miner_special_1.png": [
+    932.0,
+    1160.12,
+    129.266,
+    1
+  ],
+  "res://assets/custom/enemies/glowkeeper/glowkeeper_hurt.png": [
+    930.0,
+    927.36,
+    121.622,
+    1
+  ],
+  "res://assets/custom/enemies/kobold_miner/kobold_miner_special_2.png": [
+    861.5,
+    1478.28,
+    121.438,
+    1
+  ],
+  "res://assets/custom/enemies/glowkeeper/glowkeeper_special_1.png": [
+    863.5,
+    991.2,
+    127.878,
+    1
+  ],
+  "res://assets/custom/enemies/glowkeeper/glowkeeper_special_2.png": [
+    1068.0,
+    884.8,
+    139.957,
+    1
+  ],
+  "res://assets/custom/enemies/kobold_miner/kobold_miner_ability_1.png": [
+    986.0,
+    913.92,
+    143.985,
+    1
+  ],
+  "res://assets/custom/enemies/kobold_miner/kobold_miner_ability_2.png": [
+    846.0,
+    1194.07,
+    133.69,
+    1
+  ],
+  "res://assets/custom/enemies/glowkeeper/glowkeeper_ability_2.png": [
+    924.5,
+    883.68,
+    133.277,
+    1
+  ],
+  "res://assets/custom/enemies/kobold_miner/kobold_miner_death_1.png": [
+    793.5,
+    1397.77,
+    145.0,
+    1
+  ],
+  "res://assets/custom/enemies/kobold_miner/kobold_miner_death_2.png": [
+    890.0,
+    1601.47,
+    145.0,
+    1
+  ],
+  "res://assets/custom/enemies/glowkeeper/glowkeeper_death_1.png": [
+    887.0,
+    1101.12,
+    139.562,
+    1
+  ],
+  "res://assets/custom/enemies/glowkeeper/glowkeeper_death_2.png": [
+    844.0,
+    1462.72,
+    139.562,
+    1
+  ],
+  "res://assets/custom/enemies/glowkeeper/glowkeeper_ability_1.png": [
+    767.0,
+    862.4,
+    155.232,
+    1
+  ],
+  "res://assets/custom/enemies/cinderling/cinderling_idle.png": [
+    620.5,
+    666.4,
+    119.952,
+    1
+  ],
+  "res://assets/custom/enemies/cinderling/cinderling_attack_1.png": [
+    714.0,
+    728.0,
+    131.04,
+    1
+  ],
+  "res://assets/custom/enemies/cinderling/cinderling_attack_2.png": [
+    850.5,
+    657.44,
+    118.339,
+    1
+  ],
+  "res://assets/custom/enemies/cinderling/cinderling_hurt.png": [
+    567.0,
+    705.6,
+    127.008,
+    1
+  ],
+  "res://assets/custom/enemies/cinderling/cinderling_special_1.png": [
+    722.0,
+    860.16,
+    154.829,
+    1
+  ],
+  "res://assets/custom/enemies/cinderling/cinderling_special_2.png": [
+    999.5,
+    666.4,
+    119.952,
+    1
+  ],
+  "res://assets/custom/enemies/cinderling/cinderling_ability_1.png": [
+    763.5,
+    664.16,
+    119.549,
+    1
+  ],
+  "res://assets/custom/enemies/cinderling/cinderling_ability_2.png": [
+    867.0,
+    627.2,
+    112.896,
+    1
+  ],
+  "res://assets/custom/enemies/cinderling/cinderling_death_1.png": [
+    862.0,
+    864.64,
+    155.635,
+    1
+  ],
+  "res://assets/custom/enemies/cinderling/cinderling_death_2.png": [
+    670.5,
+    1065.06,
+    159.393,
+    1
+  ],
+  "res://assets/custom/enemies/slag_drudge/slag_drudge_idle.png": [
+    624.0,
+    1114.53,
+    84.302,
+    1
+  ],
+  "res://assets/custom/enemies/slag_drudge/slag_drudge_attack_1.png": [
+    657.5,
+    1296.89,
+    84.302,
+    1
+  ],
+  "res://assets/custom/enemies/slag_drudge/slag_drudge_attack_2.png": [
+    964.5,
+    883.68,
+    84.302,
+    1
+  ],
+  "res://assets/custom/enemies/slag_drudge/slag_drudge_hurt.png": [
+    674.0,
+    1173.76,
+    84.302,
+    1
+  ],
+  "res://assets/custom/enemies/slag_drudge/slag_drudge_special_1.png": [
+    883.0,
+    806.4,
+    84.302,
+    1
+  ],
+  "res://assets/custom/enemies/slag_drudge/slag_drudge_special_2.png": [
+    760.5,
+    1437.54,
+    84.302,
+    1
+  ],
+  "res://assets/custom/enemies/slag_drudge/slag_drudge_ability_1.png": [
+    676.5,
+    1070.88,
+    84.302,
+    1
+  ],
+  "res://assets/custom/enemies/slag_drudge/slag_drudge_ability_2.png": [
+    792.5,
+    939.68,
+    84.302,
+    1
+  ],
+  "res://assets/custom/enemies/slag_drudge/slag_drudge_death_1.png": [
+    768.0,
+    1245.48,
+    84.302,
+    1
+  ],
+  "res://assets/custom/enemies/slag_drudge/slag_drudge_death_2.png": [
+    879.5,
+    1667.43,
+    84.302,
+    1
+  ],
+  "res://assets/custom/enemies/chain_overseer/chain_overseer_idle.png": [
+    577.5,
+    675.36,
+    121.565,
+    1
+  ],
+  "res://assets/custom/enemies/chain_overseer/chain_overseer_attack_1.png": [
+    698.0,
+    1106.56,
+    91.579,
+    1
+  ],
+  "res://assets/custom/enemies/chain_overseer/chain_overseer_attack_2.png": [
+    1002.0,
+    806.4,
+    89.359,
+    1
+  ],
+  "res://assets/custom/enemies/chain_overseer/chain_overseer_hurt.png": [
+    527.0,
+    936.05,
+    134.501,
+    1
+  ],
+  "res://assets/custom/enemies/chain_overseer/chain_overseer_special_1.png": [
+    1015,
+    770,
+    92,
+    1
+  ],
+  "res://assets/custom/enemies/chain_overseer/chain_overseer_special_2.png": [
+    1220,
+    650,
+    92,
+    1
+  ],
+  "res://assets/custom/enemies/chain_overseer/chain_overseer_ability_1.png": [
+    705.5,
+    1055.36,
+    93.799,
+    1
+  ],
+  "res://assets/custom/enemies/chain_overseer/chain_overseer_ability_2.png": [
+    942.0,
+    1113.28,
+    93.429,
+    1
+  ],
+  "res://assets/custom/enemies/chain_overseer/chain_overseer_death_1.png": [
+    717.5,
+    1461.79,
+    109.203,
+    1
+  ],
+  "res://assets/custom/enemies/chain_overseer/chain_overseer_death_2.png": [
+    1171.5,
+    1283.9,
+    134.362,
+    1
+  ],
+  "res://assets/custom/enemies/branding_bailiff/branding_bailiff_idle.png": [
+    605.0,
+    712.95,
+    128.331,
+    1
+  ],
+  "res://assets/custom/enemies/branding_bailiff/branding_bailiff_attack_1.png": [
+    695.0,
+    1148.48,
+    104.136,
+    1
+  ],
+  "res://assets/custom/enemies/branding_bailiff/branding_bailiff_attack_2.png": [
+    823.0,
+    1461.79,
+    86.736,
+    1
+  ],
+  "res://assets/custom/enemies/branding_bailiff/branding_bailiff_hurt.png": [
+    883.0,
+    960.96,
+    87.0,
+    1
+  ],
+  "res://assets/custom/enemies/branding_bailiff/branding_bailiff_special_1.png": [
+    880.5,
+    1167.88,
+    87.703,
+    1
+  ],
+  "res://assets/custom/enemies/branding_bailiff/branding_bailiff_special_2.png": [
+    1001.0,
+    1128.96,
+    87.439,
+    1
+  ],
+  "res://assets/custom/enemies/branding_bailiff/branding_bailiff_ability_1.png": [
+    703.5,
+    836.64,
+    103.609,
+    1
+  ],
+  "res://assets/custom/enemies/branding_bailiff/branding_bailiff_ability_2.png": [
+    750.5,
+    906.08,
+    103.609,
+    1
+  ],
+  "res://assets/custom/enemies/branding_bailiff/branding_bailiff_death_1.png": [
+    933.0,
+    1032.64,
+    113.444,
+    1
+  ],
+  "res://assets/custom/enemies/branding_bailiff/branding_bailiff_death_2.png": [
+    1033.0,
+    1272.8,
+    144.561,
+    1
+  ],
+  "res://assets/custom/enemies/tribute_collector/tribute_collector_idle.png": [
+    528.0,
+    904.96,
+    139.959,
+    1
+  ],
+  "res://assets/custom/enemies/tribute_collector/tribute_collector_attack_1.png": [
+    864.0,
+    1072.96,
+    93.059,
+    1
+  ],
+  "res://assets/custom/enemies/tribute_collector/tribute_collector_attack_2.png": [
+    940.5,
+    1204.0,
+    92.781,
+    1
+  ],
+  "res://assets/custom/enemies/tribute_collector/tribute_collector_hurt.png": [
+    710.0,
+    978.88,
+    107.86,
+    1
+  ],
+  "res://assets/custom/enemies/tribute_collector/tribute_collector_special_1.png": [
+    724.5,
+    1145.76,
+    108.877,
+    1
+  ],
+  "res://assets/custom/enemies/tribute_collector/tribute_collector_special_2.png": [
+    845.5,
+    919.52,
+    92.504,
+    1
+  ],
+  "res://assets/custom/enemies/tribute_collector/tribute_collector_ability_1.png": [
+    737.5,
+    1255.18,
+    105.732,
+    1
+  ],
+  "res://assets/custom/enemies/tribute_collector/tribute_collector_ability_2.png": [
+    823.5,
+    1163.68,
+    101.014,
+    1
+  ],
+  "res://assets/custom/enemies/tribute_collector/tribute_collector_death_1.png": [
+    669.0,
+    1255.18,
+    132.269,
+    1
+  ],
+  "res://assets/custom/enemies/tribute_collector/tribute_collector_death_2.png": [
+    974.5,
+    1622.88,
+    159.569,
+    1
+  ],
+  "res://assets/custom/enemies/wandering_grimoire/wandering_grimoire_idle.png": [
+    677.5,
+    629.12,
+    81.786,
+    0.72
+  ],
+  "res://assets/custom/enemies/wandering_grimoire/wandering_grimoire_attack_1.png": [
+    778.0,
+    835.84,
+    108.659,
+    0.72
+  ],
+  "res://assets/custom/enemies/wandering_grimoire/wandering_grimoire_attack_2.png": [
+    935.0,
+    988.16,
+    128.461,
+    0.72
+  ],
+  "res://assets/custom/enemies/wandering_grimoire/wandering_grimoire_hurt.png": [
+    945.5,
+    608.64,
+    79.123,
+    0.72
+  ],
+  "res://assets/custom/enemies/wandering_grimoire/wandering_grimoire_special_1.png": [
+    799.5,
+    771.2,
+    100.256,
+    0.72
+  ],
+  "res://assets/custom/enemies/wandering_grimoire/wandering_grimoire_special_2.png": [
+    804.5,
+    890.24,
+    115.731,
+    0.72
+  ],
+  "res://assets/custom/enemies/wandering_grimoire/wandering_grimoire_ability_1.png": [
+    870.0,
+    533.76,
+    69.389,
+    0.72
+  ],
+  "res://assets/custom/enemies/wandering_grimoire/wandering_grimoire_ability_2.png": [
+    807.5,
+    878.72,
+    114.234,
+    0.72
+  ],
+  "res://assets/custom/enemies/wandering_grimoire/wandering_grimoire_death_1.png": [
+    1065.5,
+    733.34,
+    132.001,
+    1
+  ],
+  "res://assets/custom/enemies/wandering_grimoire/wandering_grimoire_death_2.png": [
+    851.5,
+    924.26,
+    166.367,
+    1
+  ],
+  "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_idle.png": [
+    730.5,
+    807.52,
+    143.912,
+    1
+  ],
+  "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_attack_1.png": [
+    999.0,
+    1010.24,
+    117.692,
+    1
+  ],
+  "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_attack_2.png": [
+    1015.5,
+    1058.4,
+    116.242,
+    1
+  ],
+  "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_hurt.png": [
+    797.0,
+    1092.22,
+    118.658,
+    1
+  ],
+  "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_special_1.png": [
+    892.5,
+    885.92,
+    123.008,
+    1
+  ],
+  "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_special_2.png": [
+    1049.5,
+    950.88,
+    120.713,
+    1
+  ],
+  "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_ability_1.png": [
+    1025.0,
+    999.04,
+    118.779,
+    1
+  ],
+  "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_ability_2.png": [
+    1032.5,
+    912.8,
+    120.592,
+    1
+  ],
+  "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_death_1.png": [
+    790.5,
+    1428.81,
+    142.489,
+    1
+  ],
+  "res://assets/custom/enemies/scrollbound_scribe/scrollbound_scribe_death_2.png": [
+    818.0,
+    1464.7,
+    222.333,
+    1
+  ],
+  "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_idle.png": [
+    678.0,
+    922.88,
+    98.727,
+    1
+  ],
+  "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_attack_1.png": [
+    898.5,
+    1112.16,
+    78.363,
+    1
+  ],
+  "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_attack_2.png": [
+    925.5,
+    1282.4,
+    78.284,
+    1
+  ],
+  "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_hurt.png": [
+    821.5,
+    1087.52,
+    79.79,
+    1
+  ],
+  "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_special_1.png": [
+    853.0,
+    1124.23,
+    79.948,
+    1
+  ],
+  "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_special_2.png": [
+    864.5,
+    1103.2,
+    78.68,
+    1
+  ],
+  "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_ability_1.png": [
+    865.0,
+    1254.4,
+    79.077,
+    1
+  ],
+  "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_ability_2.png": [
+    894.0,
+    1008.0,
+    79.631,
+    1
+  ],
+  "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_death_1.png": [
+    781.0,
+    1451.12,
+    97.86,
+    1
+  ],
+  "res://assets/custom/enemies/bookward_sentinel/bookward_sentinel_death_2.png": [
+    868.5,
+    1681.98,
+    145.198,
+    1
+  ],
+  "res://assets/custom/enemies/puffcap/puffcap_idle.png": [
+    804.0,
+    539.84,
+    97.171,
+    1
+  ],
+  "res://assets/custom/enemies/puffcap/puffcap_attack_1.png": [
+    871.5,
+    563.36,
+    101.405,
+    1
+  ],
+  "res://assets/custom/enemies/puffcap/puffcap_attack_2.png": [
+    846.5,
+    632.8,
+    113.904,
+    1
+  ],
+  "res://assets/custom/enemies/puffcap/puffcap_hurt.png": [
+    777.0,
+    456.96,
+    82.253,
+    1
+  ],
+  "res://assets/custom/enemies/puffcap/puffcap_special_1.png": [
+    834.5,
+    536.48,
+    96.566,
+    1
+  ],
+  "res://assets/custom/enemies/puffcap/puffcap_special_2.png": [
+    868.0,
+    542.08,
+    97.574,
+    1
+  ],
+  "res://assets/custom/enemies/puffcap/puffcap_ability_1.png": [
+    825.0,
+    495.04,
+    89.107,
+    1
+  ],
+  "res://assets/custom/enemies/puffcap/puffcap_ability_2.png": [
+    891.0,
+    804.16,
+    144.749,
+    1
+  ],
+  "res://assets/custom/enemies/puffcap/puffcap_death_1.png": [
+    824.0,
+    842.12,
+    151.582,
+    1
+  ],
+  "res://assets/custom/enemies/puffcap/puffcap_death_2.png": [
+    818.0,
+    1144.64,
+    184.574,
+    1
+  ],
+  "res://assets/custom/enemies/veilcap/veilcap_idle.png": [
+    691.0,
+    811.52,
+    105.498,
+    0.72
+  ],
+  "res://assets/custom/enemies/veilcap/veilcap_attack_1.png": [
+    682.0,
+    838.4,
+    108.992,
+    0.72
+  ],
+  "res://assets/custom/enemies/veilcap/veilcap_attack_2.png": [
+    704.0,
+    853.76,
+    110.989,
+    0.72
+  ],
+  "res://assets/custom/enemies/veilcap/veilcap_hurt.png": [
+    703.0,
+    802.56,
+    104.333,
+    0.72
+  ],
+  "res://assets/custom/enemies/veilcap/veilcap_special_1.png": [
+    708.5,
+    842.88,
+    109.574,
+    0.72
+  ],
+  "res://assets/custom/enemies/veilcap/veilcap_special_2.png": [
+    695.0,
+    839.68,
+    109.158,
+    0.72
+  ],
+  "res://assets/custom/enemies/veilcap/veilcap_ability_1.png": [
+    703.5,
+    828.8,
+    107.744,
+    0.72
+  ],
+  "res://assets/custom/enemies/veilcap/veilcap_ability_2.png": [
+    695.5,
+    831.36,
+    108.077,
+    0.72
+  ],
+  "res://assets/custom/enemies/veilcap/veilcap_death_1.png": [
+    951.0,
+    964.96,
+    156.305,
+    1
+  ],
+  "res://assets/custom/enemies/veilcap/veilcap_death_2.png": [
+    870.0,
+    1007.88,
+    163.257,
+    1
+  ],
+  "res://assets/custom/enemies/shellcap_snail/shellcap_snail_idle.png": [
+    825.0,
+    1211.84,
+    116.0,
+    1
+  ],
+  "res://assets/custom/enemies/shellcap_snail/shellcap_snail_attack_1.png": [
+    841.5,
+    1293.6,
+    119.909,
+    1
+  ],
+  "res://assets/custom/enemies/shellcap_snail/shellcap_snail_attack_2.png": [
+    825.0,
+    1346.24,
+    120.791,
+    1
+  ],
+  "res://assets/custom/enemies/shellcap_snail/shellcap_snail_hurt.png": [
+    833.5,
+    1244.32,
+    125.33,
+    1
+  ],
+  "res://assets/custom/enemies/shellcap_snail/shellcap_snail_special_1.png": [
+    800.0,
+    1420.16,
+    123.817,
+    1
+  ],
+  "res://assets/custom/enemies/shellcap_snail/shellcap_snail_special_2.png": [
+    919.0,
+    1196.16,
+    117.765,
+    1
+  ],
+  "res://assets/custom/enemies/shellcap_snail/shellcap_snail_ability_1.png": [
+    872.0,
+    1169.28,
+    123.439,
+    1
+  ],
+  "res://assets/custom/enemies/shellcap_snail/shellcap_snail_ability_2.png": [
+    803.5,
+    1226.4,
+    122.935,
+    1
+  ],
+  "res://assets/custom/enemies/shellcap_snail/shellcap_snail_death_1.png": [
+    768.0,
+    1390.98,
+    121.775,
+    1
+  ],
+  "res://assets/custom/enemies/shellcap_snail/shellcap_snail_death_2.png": [
+    765.5,
+    1424.93,
+    124.747,
+    1
+  ],
+  "res://assets/custom/enemies/rootbound_warden/rootbound_warden_idle.png": [
+    638.5,
+    982.8000000000001,
+    147.42000000000002,
+    0.94
+  ],
+  "res://assets/custom/enemies/rootbound_warden/rootbound_warden_attack_1.png": [
+    763.5,
+    1088.88,
+    163.33200000000002,
+    0.94
+  ],
+  "res://assets/custom/enemies/rootbound_warden/rootbound_warden_attack_2.png": [
+    975.5,
+    1113.8400000000001,
+    167.07600000000002,
+    0.94
+  ],
+  "res://assets/custom/enemies/rootbound_warden/rootbound_warden_hurt.png": [
+    679.5,
+    1066.0,
+    159.9,
+    0.94
+  ],
+  "res://assets/custom/enemies/rootbound_warden/rootbound_warden_special_1.png": [
+    729.0,
+    1033.76,
+    155.064,
+    0.94
+  ],
+  "res://assets/custom/enemies/rootbound_warden/rootbound_warden_special_2.png": [
+    827.0,
+    1127.3600000000001,
+    169.104,
+    0.94
+  ],
+  "res://assets/custom/enemies/rootbound_warden/rootbound_warden_ability_1.png": [
+    681.5,
+    1024.4,
+    153.66,
+    0.94
+  ],
+  "res://assets/custom/enemies/rootbound_warden/rootbound_warden_ability_2.png": [
+    786.5,
+    1115.92,
+    167.388,
+    0.94
+  ],
+  "res://assets/custom/enemies/rootbound_warden/rootbound_warden_death_1.png": [
+    771.0,
+    1318.72,
+    197.808,
+    0.94
+  ],
+  "res://assets/custom/enemies/rootbound_warden/rootbound_warden_death_2.png": [
+    873.5,
+    1700.4,
+    255.06,
+    0.94
+  ],
+  "res://assets/custom/enemies/prism_colossus/prism_colossus_idle.png": [
+    710.0,
+    793.4399999999999,
+    119.01599999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/prism_colossus/prism_colossus_attack_1.png": [
+    718.0,
+    786.4799999999999,
+    117.97199999999998,
+    0.65
+  ],
+  "res://assets/custom/enemies/prism_colossus/prism_colossus_attack_2.png": [
+    766.5,
+    860.14,
+    129.021,
+    0.65
+  ],
+  "res://assets/custom/enemies/prism_colossus/prism_colossus_hurt.png": [
+    711.0,
+    798.0799999999999,
+    119.71199999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/prism_colossus/prism_colossus_special_1.png": [
+    787.5,
+    800.9799999999999,
+    120.14699999999998,
+    0.65
+  ],
+  "res://assets/custom/enemies/prism_colossus/prism_colossus_special_2.png": [
+    770.0,
+    885.0799999999999,
+    132.76199999999997,
+    0.65
+  ],
+  "res://assets/custom/enemies/prism_colossus/prism_colossus_ability_1.png": [
+    710.5,
+    783.5799999999999,
+    117.53699999999998,
+    0.65
+  ],
+  "res://assets/custom/enemies/prism_colossus/prism_colossus_ability_2.png": [
+    713.0,
+    733.12,
+    109.968,
+    0.65
+  ],
+  "res://assets/custom/enemies/prism_colossus/prism_colossus_death_1.png": [
+    1198.5,
+    177.84,
+    26.676,
+    0.94
+  ],
+  "res://assets/custom/enemies/prism_colossus/prism_colossus_death_2.png": [
+    897.0,
+    1734.72,
+    260.20799999999997,
+    0.94
+  ],
+  "res://assets/custom/enemies/crystal_gorger/crystal_gorger_idle.png": [
+    756.0,
+    280.8,
+    42.12,
+    0.94
+  ],
+  "res://assets/custom/enemies/crystal_gorger/crystal_gorger_attack_1.png": [
+    748.0,
+    284.96000000000004,
+    42.74400000000001,
+    0.94
+  ],
+  "res://assets/custom/enemies/crystal_gorger/crystal_gorger_attack_2.png": [
+    719.0,
+    295.36,
+    44.304,
+    0.94
+  ],
+  "res://assets/custom/enemies/crystal_gorger/crystal_gorger_hurt.png": [
+    673.5,
+    225.68,
+    33.852,
+    0.94
+  ],
+  "res://assets/custom/enemies/crystal_gorger/crystal_gorger_special_1.png": [
+    1015.5,
+    770.64,
+    115.59599999999999,
+    0.94
+  ],
+  "res://assets/custom/enemies/crystal_gorger/crystal_gorger_special_2.png": [
+    758.0,
+    270.40000000000003,
+    40.56,
+    0.94
+  ],
+  "res://assets/custom/enemies/crystal_gorger/crystal_gorger_ability_1.png": [
+    742.0,
+    291.2,
+    43.68,
+    0.94
+  ],
+  "res://assets/custom/enemies/crystal_gorger/crystal_gorger_ability_2.png": [
+    979.0,
+    992.1600000000001,
+    148.824,
+    0.94
+  ],
+  "res://assets/custom/enemies/crystal_gorger/crystal_gorger_death_1.png": [
+    766.0,
+    1227.2,
+    184.08,
+    0.94
+  ],
+  "res://assets/custom/enemies/crystal_gorger/crystal_gorger_death_2.png": [
+    709.0,
+    191.36,
+    28.704,
+    0.94
+  ],
+  "res://assets/custom/enemies/spore_lantern_moth/spore_lantern_moth_idle.png": [
+    787.5,
+    836.9399999999999,
+    125.54099999999998,
+    0.65
+  ],
+  "res://assets/custom/enemies/spore_lantern_moth/spore_lantern_moth_attack_1.png": [
+    816.0,
+    817.8,
+    122.66999999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/spore_lantern_moth/spore_lantern_moth_attack_2.png": [
+    768.0,
+    868.8399999999999,
+    130.326,
+    0.65
+  ],
+  "res://assets/custom/enemies/spore_lantern_moth/spore_lantern_moth_hurt.png": [
+    794.0,
+    802.7199999999999,
+    120.40799999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/spore_lantern_moth/spore_lantern_moth_special_1.png": [
+    792.5,
+    839.26,
+    125.889,
+    0.65
+  ],
+  "res://assets/custom/enemies/spore_lantern_moth/spore_lantern_moth_special_2.png": [
+    796.0,
+    814.3199999999999,
+    122.14799999999998,
+    0.65
+  ],
+  "res://assets/custom/enemies/spore_lantern_moth/spore_lantern_moth_ability_1.png": [
+    777.0,
+    750.52,
+    112.57799999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/spore_lantern_moth/spore_lantern_moth_ability_2.png": [
+    785.5,
+    843.9,
+    126.585,
+    0.65
+  ],
+  "res://assets/custom/enemies/spore_lantern_moth/spore_lantern_moth_death_1.png": [
+    1030.5,
+    38.480000000000004,
+    5.772,
+    0.94
+  ],
+  "res://assets/custom/enemies/spore_lantern_moth/spore_lantern_moth_death_2.png": [
+    1056.0,
+    954.72,
+    143.208,
+    0.94
+  ],
+  "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_idle.png": [
+    1162.0,
+    709.28,
+    106.392,
+    0.94
+  ],
+  "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_attack_1.png": [
+    490.0,
+    921.44,
+    138.216,
+    0.94
+  ],
+  "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_attack_2.png": [
+    1246.5,
+    882.96,
+    132.444,
+    0.94
+  ],
+  "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_hurt.png": [
+    1147.0,
+    804.96,
+    120.744,
+    0.94
+  ],
+  "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_special_1.png": [
+    140.5,
+    173.68,
+    26.052,
+    0.94
+  ],
+  "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_special_2.png": [
+    1232.5,
+    910.0,
+    136.5,
+    0.94
+  ],
+  "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_ability_1.png": [
+    1160.0,
+    738.4,
+    110.75999999999999,
+    0.94
+  ],
+  "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_ability_2.png": [
+    1215.0,
+    946.4,
+    141.95999999999998,
+    0.94
+  ],
+  "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_death_1.png": [
+    1467.5,
+    764.4,
+    114.66,
+    0.94
+  ],
+  "res://assets/custom/enemies/oathbreaker_executioner/oathbreaker_executioner_death_2.png": [
+    1311.5,
+    1396.72,
+    209.508,
+    0.94
+  ],
+  "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_idle.png": [
+    512.0,
+    501.11999999999995,
+    75.16799999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_attack_1.png": [
+    747.5,
+    535.3399999999999,
+    80.30099999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_attack_2.png": [
+    928.0,
+    658.88,
+    98.832,
+    0.65
+  ],
+  "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_hurt.png": [
+    734.5,
+    643.2199999999999,
+    96.48299999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_special_1.png": [
+    522.0,
+    532.4399999999999,
+    79.86599999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_special_2.png": [
+    532.5,
+    509.82,
+    76.473,
+    0.65
+  ],
+  "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_ability_1.png": [
+    511.5,
+    534.18,
+    80.127,
+    0.65
+  ],
+  "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_ability_2.png": [
+    497.5,
+    533.02,
+    79.95299999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_death_1.png": [
+    770.0,
+    1410.0,
+    211.5,
+    0.94
+  ],
+  "res://assets/custom/enemies/mnemonic_archon/mnemonic_archon_death_2.png": [
+    894.0,
+    1603.6399999999999,
+    240.54599999999996,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/idle_user_20261109/Matriarch_Idle_frame_001.png": [
+    375,
+    462.5,
+    64.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/idle_user_20261109/Matriarch_Idle_frame_002.png": [
+    375,
+    462.5,
+    64.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/idle_user_20261109/Matriarch_Idle_frame_003.png": [
+    375,
+    462.5,
+    64.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/idle_user_20261109/Matriarch_Idle_frame_004.png": [
+    375,
+    462.5,
+    64.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/idle_user_20261109/Matriarch_Idle_frame_005.png": [
+    375,
+    462.5,
+    64.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/idle_user_20261109/Matriarch_Idle_frame_006.png": [
+    375,
+    462.5,
+    64.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/idle_user_20261109/Matriarch_Idle_frame_007.png": [
+    375,
+    462.5,
+    64.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/idle_user_20261109/Matriarch_Idle_frame_008.png": [
+    375,
+    462.5,
+    64.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_idle.png": [
+    900,
+    1110,
+    155.4,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_attack_1.png": [
+    1115,
+    790,
+    110.60000000000001,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_attack_2.png": [
+    900,
+    1240,
+    173.60000000000002,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_hurt.png": [
+    895,
+    1240,
+    173.60000000000002,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_special_1.png": [
+    850,
+    1310,
+    183.4,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_special_2.png": [
+    850,
+    1270,
+    177.8,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_ability_1.png": [
+    875,
+    1300,
+    182.00000000000003,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_ability_2.png": [
+    910,
+    1230,
+    172.20000000000002,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_heal_1.png": [
+    950,
+    1110,
+    155.4,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_heal_2.png": [
+    935,
+    1140,
+    159.60000000000002,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_run_1.png": [
+    990,
+    1000,
+    140.0,
+    0.73
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_run_2.png": [
+    720,
+    230,
+    32.2,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_run_3.png": [
+    990,
+    1000,
+    140.0,
+    0.73
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_run_4.png": [
+    1180,
+    520,
+    72.80000000000001,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_run_5.png": [
+    1230,
+    470,
+    65.80000000000001,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_death_1.png": [
+    950,
+    1140,
+    159.60000000000002,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_death_2.png": [
+    1150,
+    1440,
+    172.79999999999998,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_pollen_1.png": [
+    910,
+    1120,
+    156.8,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_pollen_2.png": [
+    910,
+    1120,
+    156.8,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_pollen_3.png": [
+    900,
+    1210,
+    169.4,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_ruinfall_1.png": [
+    1160,
+    680,
+    95.2,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_ruinfall_2.png": [
+    1160,
+    680,
+    95.2,
+    0.94
+  ],
+  "res://assets/custom/enemies/crownroot_matriarch/crownroot_matriarch_ruinfall_3.png": [
+    890,
+    1250,
+    175.00000000000003,
+    0.94
+  ],
+  "res://assets/custom/enemies/diarite_maw/idle_user_20261109/Maw_Idle_frame_001.png": [
+    484.42,
+    279.39,
+    17.65,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/idle_user_20261109/Maw_Idle_frame_002.png": [
+    484.42,
+    279.39,
+    17.65,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/idle_user_20261109/Maw_Idle_frame_003.png": [
+    484.42,
+    279.39,
+    17.65,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/idle_user_20261109/Maw_Idle_frame_004.png": [
+    484.42,
+    279.39,
+    17.65,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/idle_user_20261109/Maw_Idle_frame_005.png": [
+    484.42,
+    279.39,
+    17.65,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/idle_user_20261109/Maw_Idle_frame_006.png": [
+    484.42,
+    279.39,
+    17.65,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/idle_user_20261109/Maw_Idle_frame_007.png": [
+    484.42,
+    279.39,
+    17.65,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/idle_user_20261109/Maw_Idle_frame_008.png": [
+    484.42,
+    279.39,
+    17.65,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_idle.png": [
+    960.5,
+    553.95,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_attack_1.png": [
+    838.0,
+    502.2,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_hurt.png": [
+    852.0,
+    468.90000000000003,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_special_1.png": [
+    512.0,
+    283.5,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_special_2.png": [
+    512.0,
+    372.15000000000003,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_burrow_1.png": [
+    1095.0,
+    547.2,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_shard_cast_1.png": [
+    1284.0,
+    545.4,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_shard_cast_2.png": [
+    1152.0,
+    631.35,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_shard_cast_3.png": [
+    1313.0,
+    683.5500000000001,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_eruption_rise.png": [
+    511.5,
+    322.65000000000003,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_eruption_impact.png": [
+    494.0,
+    316.35,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_flash_cast_1.png": [
+    973.0,
+    551.7,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_flash_cast_2.png": [
+    936.0,
+    544.5,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_flash_cast_3.png": [
+    837.0,
+    521.1,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_attack_contact.png": [
+    1303.0,
+    681.3000000000001,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_death_1.png": [
+    1008.5,
+    682.2,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/diarite_maw/diarite_maw_death_2.png": [
+    1241.5,
+    679.95,
+    35,
+    0
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_idle.png": [
+    644.5,
+    1232.4,
+    177.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_attack_01.png": [
+    649.0,
+    1220.96,
+    176.1,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_attack_02.png": [
+    758.5,
+    1005.6800000000001,
+    145.04999999999998,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_hurt_01.png": [
+    713.5,
+    1061.8400000000001,
+    153.15,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_arm_01.png": [
+    772.0,
+    985.9200000000001,
+    142.2,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_arm_02.png": [
+    796.5,
+    924.5600000000001,
+    133.35,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_heal_01.png": [
+    706.0,
+    1129.44,
+    162.9,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_heal_02.png": [
+    1022.0,
+    449.28000000000003,
+    64.8,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_heal_03.png": [
+    835.5,
+    864.24,
+    124.64999999999999,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_retch_01.png": [
+    801.0,
+    902.72,
+    130.2,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_retch_02.png": [
+    723.0,
+    1071.2,
+    154.5,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_retch_03.png": [
+    1379.0,
+    807.0400000000001,
+    116.39999999999999,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_bloom_01.png": [
+    645.5,
+    1240.72,
+    178.95,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_bloom_02.png": [
+    625.5,
+    1290.64,
+    186.15,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_bloom_03.png": [
+    640.5,
+    1257.3600000000001,
+    181.35,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_reach_body_03.png": [
+    1778.5,
+    781.0400000000001,
+    112.64999999999999,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_reach_body_04.png": [
+    1840.5,
+    652.08,
+    94.05,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_reach_body_05.png": [
+    1840.0,
+    655.2,
+    94.5,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_death_v4_01.png": [
+    641.5,
+    1224.0800000000002,
+    176.54999999999998,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/glowcap_sovereign_death_v4_02.png": [
+    175.5,
+    227.76000000000002,
+    32.85,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/idle_user_20261101/glass_scorpion_idle_animation_frame_001.png": [
+    423.1,
+    449.7,
+    64.86,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/idle_user_20261101/glass_scorpion_idle_animation_frame_002.png": [
+    423.1,
+    449.7,
+    64.86,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/idle_user_20261101/glass_scorpion_idle_animation_frame_003.png": [
+    423.1,
+    449.7,
+    64.86,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/idle_user_20261101/glass_scorpion_idle_animation_frame_004.png": [
+    423.1,
+    449.7,
+    64.86,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/idle_user_20261101/glass_scorpion_idle_animation_frame_005.png": [
+    423.1,
+    449.7,
+    64.86,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/idle_user_20261101/glass_scorpion_idle_animation_frame_006.png": [
+    423.1,
+    449.7,
+    64.86,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/idle_user_20261101/glass_scorpion_idle_animation_frame_007.png": [
+    423.1,
+    449.7,
+    64.86,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/idle_user_20261101/glass_scorpion_idle_animation_frame_008.png": [
+    423.1,
+    449.7,
+    64.86,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_idle.png": [
+    1015.0,
+    1075.3600000000001,
+    155.1,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_attack1.png": [
+    1223.5,
+    254.8,
+    36.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_attack2.png": [
+    860.5,
+    693.6800000000001,
+    100.05,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_hurt.png": [
+    999.0,
+    1102.4,
+    159.0,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_special1.png": [
+    1046.0,
+    1010.88,
+    145.79999999999998,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_special2.png": [
+    1261.0,
+    567.84,
+    81.89999999999999,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_special3.png": [
+    1170.5,
+    756.08,
+    109.05,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_ability1.png": [
+    984.0,
+    1129.44,
+    162.9,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_ability2.png": [
+    795.5,
+    758.1600000000001,
+    109.35,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_ability3.png": [
+    997.0,
+    1102.4,
+    159.0,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_death1.png": [
+    842.5,
+    920.4,
+    132.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_death2.png": [
+    875.0,
+    988.0,
+    142.5,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_laser1.png": [
+    912.5,
+    922.48,
+    133.04999999999998,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_laser2.png": [
+    828.0,
+    671.84,
+    96.89999999999999,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_laser3_revision.png": [
+    1025.5,
+    1053.52,
+    151.95,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_screech1.png": [
+    1029.5,
+    1051.44,
+    151.65,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_screech2.png": [
+    1278.5,
+    525.2,
+    75.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/glass_scorpion/glass_scorpion_screech3.png": [
+    953.5,
+    878.8000000000001,
+    126.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/briarjaw_v2/briarjaw_idle.png": [
+    850.0,
+    1048.95,
+    151.18,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw_v2/briarjaw_attack_1.png": [
+    761.5,
+    1323.0,
+    151.18,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw_v2/briarjaw_attack_2.png": [
+    792.5,
+    1242.0,
+    151.18,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw_v2/briarjaw_hurt.png": [
+    706.0,
+    1410.75,
+    151.18,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw_v2/briarjaw_special_1.png": [
+    842.0,
+    1084.05,
+    151.18,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw_v2/briarjaw_special_2.png": [
+    825.5,
+    1152.9,
+    151.18,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw_v2/briarjaw_ability_1.png": [
+    805.0,
+    1205.55,
+    151.18,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw_v2/briarjaw_ability_2.png": [
+    805.5,
+    912.6,
+    119.66,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw_v2/briarjaw_death_1.png": [
+    881.0,
+    978.75,
+    151.18,
+    1
+  ],
+  "res://assets/custom/enemies/briarjaw_v2/briarjaw_death_2.png": [
+    800.0,
+    1210.95,
+    151.18,
+    1
+  ],
+  "res://assets/custom/enemies/runehollow/runehollow_idle.png": [
+    671.5,
+    936.7199999999999,
+    156.12,
+    0.65
+  ],
+  "res://assets/custom/enemies/runehollow/runehollow_attack_1.png": [
+    664.5,
+    939.5999999999999,
+    156.6,
+    0.65
+  ],
+  "res://assets/custom/enemies/runehollow/runehollow_attack_2.png": [
+    667.5,
+    943.92,
+    157.32,
+    0.65
+  ],
+  "res://assets/custom/enemies/runehollow/runehollow_hurt.png": [
+    674.5,
+    936.7199999999999,
+    156.12,
+    0.65
+  ],
+  "res://assets/custom/enemies/runehollow/runehollow_special_1.png": [
+    663.5,
+    939.5999999999999,
+    156.6,
+    0.65
+  ],
+  "res://assets/custom/enemies/runehollow/runehollow_special_2.png": [
+    950.5,
+    821.52,
+    136.92,
+    0.65
+  ],
+  "res://assets/custom/enemies/runehollow/runehollow_ability_1.png": [
+    667.5,
+    948.24,
+    158.04,
+    0.65
+  ],
+  "res://assets/custom/enemies/runehollow/runehollow_ability_2.png": [
+    663.0,
+    928.8,
+    154.79999999999998,
+    0.65
+  ],
+  "res://assets/custom/enemies/runehollow/runehollow_death_1.png": [
+    677.5,
+    938.16,
+    156.35999999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/runehollow/runehollow_death_2.png": [
+    771.5,
+    1092.24,
+    182.04,
+    0.82
+  ],
+  "res://assets/custom/enemies/shardbound_pilgrim/shardbound_pilgrim_idle.png": [
+    728.0,
+    660,
+    105.60000000000001,
+    0.65
+  ],
+  "res://assets/custom/enemies/shardbound_pilgrim/shardbound_pilgrim_attack_1.png": [
+    740.0,
+    994,
+    159.04,
+    0.65
+  ],
+  "res://assets/custom/enemies/shardbound_pilgrim/shardbound_pilgrim_attack_2.png": [
+    972.5,
+    999,
+    159.84,
+    0.65
+  ],
+  "res://assets/custom/enemies/shardbound_pilgrim/shardbound_pilgrim_hurt.png": [
+    750.5,
+    679,
+    108.64,
+    0.65
+  ],
+  "res://assets/custom/enemies/shardbound_pilgrim/shardbound_pilgrim_special_1.png": [
+    748.0,
+    754,
+    120.64,
+    0.65
+  ],
+  "res://assets/custom/enemies/shardbound_pilgrim/shardbound_pilgrim_special_2.png": [
+    735.0,
+    690,
+    110.4,
+    0.65
+  ],
+  "res://assets/custom/enemies/shardbound_pilgrim/shardbound_pilgrim_ability_1.png": [
+    680.5,
+    849,
+    135.84,
+    0.65
+  ],
+  "res://assets/custom/enemies/shardbound_pilgrim/shardbound_pilgrim_ability_2.png": [
+    792.5,
+    957,
+    153.12,
+    0.65
+  ],
+  "res://assets/custom/enemies/shardbound_pilgrim/shardbound_pilgrim_death_1.png": [
+    714.5,
+    845,
+    135.2,
+    0.65
+  ],
+  "res://assets/custom/enemies/shardbound_pilgrim/shardbound_pilgrim_death_2.png": [
+    784.5,
+    1441,
+    230.56,
+    0.65
+  ],
+  "res://assets/custom/enemies/errant_quill/errant_quill_idle.png": [
+    720.5,
+    522.0976498702134,
+    92.1348793888612,
+    0.52
+  ],
+  "res://assets/custom/enemies/errant_quill/errant_quill_attack_1.png": [
+    748.0,
+    500.07423768876555,
+    88.24839488625274,
+    0.52
+  ],
+  "res://assets/custom/enemies/errant_quill/errant_quill_attack_2.png": [
+    774.5,
+    595.3424271795183,
+    105.06042832579735,
+    0.52
+  ],
+  "res://assets/custom/enemies/errant_quill/errant_quill_hurt.png": [
+    657.0,
+    530.2622385197724,
+    93.57568915054807,
+    0.52
+  ],
+  "res://assets/custom/enemies/errant_quill/errant_quill_special_1.png": [
+    720.5,
+    532.5951051220806,
+    93.98737149213186,
+    0.52
+  ],
+  "res://assets/custom/enemies/errant_quill/errant_quill_special_2.png": [
+    769.5,
+    465.16001289878733,
+    82.087061099786,
+    0.52
+  ],
+  "res://assets/custom/enemies/errant_quill/errant_quill_ability_1.png": [
+    656.5,
+    481.6441728081011,
+    84.99603049554726,
+    0.52
+  ],
+  "res://assets/custom/enemies/errant_quill/errant_quill_ability_2.png": [
+    817.5,
+    481.2740533209743,
+    84.93071529193664,
+    0.52
+  ],
+  "res://assets/custom/enemies/errant_quill/errant_quill_death_1.png": [
+    717.0,
+    471.18909537467016,
+    83.15101683082415,
+    0.52
+  ],
+  "res://assets/custom/enemies/errant_quill/errant_quill_death_2.png": [
+    653.5,
+    452.3541241107458,
+    79.82719837248455,
+    0.52
+  ],
+  "res://assets/custom/enemies/diarite_burrower/diarite_burrower_idle.png": [
+    768.5,
+    994.3199999999999,
+    165.72,
+    0.82
+  ],
+  "res://assets/custom/enemies/diarite_burrower/diarite_burrower_attack_1.png": [
+    786.5,
+    1056.24,
+    176.04,
+    0.82
+  ],
+  "res://assets/custom/enemies/diarite_burrower/diarite_burrower_attack_2.png": [
+    771.0,
+    1090.08,
+    181.68,
+    0.82
+  ],
+  "res://assets/custom/enemies/diarite_burrower/diarite_burrower_hurt.png": [
+    787.0,
+    1029.6,
+    171.6,
+    0.82
+  ],
+  "res://assets/custom/enemies/diarite_burrower/diarite_burrower_special_1.png": [
+    777.5,
+    1057.68,
+    176.28,
+    0.82
+  ],
+  "res://assets/custom/enemies/diarite_burrower/diarite_burrower_special_2.png": [
+    882.0,
+    910.0799999999999,
+    151.68,
+    0.82
+  ],
+  "res://assets/custom/enemies/diarite_burrower/diarite_burrower_ability_1.png": [
+    769.0,
+    1067.04,
+    177.84,
+    0.82
+  ],
+  "res://assets/custom/enemies/diarite_burrower/diarite_burrower_ability_2.png": [
+    772.0,
+    1082.8799999999999,
+    180.48,
+    0.82
+  ],
+  "res://assets/custom/enemies/diarite_burrower/diarite_burrower_death_1.png": [
+    767.5,
+    1062.0,
+    177.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/diarite_burrower/diarite_burrower_death_2.png": [
+    768.0,
+    1059.84,
+    176.64,
+    0.82
+  ],
+  "res://assets/custom/enemies/sporeback_hopper/sporeback_hopper_idle.png": [
+    794.5,
+    921.15,
+    160.2,
+    0.78
+  ],
+  "res://assets/custom/enemies/sporeback_hopper/sporeback_hopper_attack_1.png": [
+    784.5,
+    988.7699999999999,
+    171.95999999999998,
+    0.78
+  ],
+  "res://assets/custom/enemies/sporeback_hopper/sporeback_hopper_attack_2.png": [
+    765.0,
+    1039.1399999999999,
+    180.72,
+    0.78
+  ],
+  "res://assets/custom/enemies/sporeback_hopper/sporeback_hopper_hurt.png": [
+    796.5,
+    999.81,
+    173.88,
+    0.78
+  ],
+  "res://assets/custom/enemies/sporeback_hopper/sporeback_hopper_special_1.png": [
+    787.5,
+    1003.9499999999999,
+    174.6,
+    0.78
+  ],
+  "res://assets/custom/enemies/sporeback_hopper/sporeback_hopper_special_2.png": [
+    783.5,
+    1020.5099999999999,
+    177.48,
+    0.78
+  ],
+  "res://assets/custom/enemies/sporeback_hopper/sporeback_hopper_ability_1.png": [
+    797.5,
+    972.2099999999999,
+    169.07999999999998,
+    0.78
+  ],
+  "res://assets/custom/enemies/sporeback_hopper/sporeback_hopper_ability_2.png": [
+    791.5,
+    987.3899999999999,
+    171.72,
+    0.78
+  ],
+  "res://assets/custom/enemies/sporeback_hopper/sporeback_hopper_death_1.png": [
+    793.5,
+    990.15,
+    172.2,
+    0.78
+  ],
+  "res://assets/custom/enemies/sporeback_hopper/sporeback_hopper_death_2.png": [
+    798.0,
+    974.28,
+    169.44,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_candidate.png": [
+    590.0,
+    591.5,
+    91.0,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_attack_1.png": [
+    673.0,
+    798.2,
+    122.80000000000001,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_attack_2.png": [
+    682.5,
+    859.95,
+    132.3,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_hurt.png": [
+    694.5,
+    841.75,
+    129.5,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_special_1.png": [
+    683.5,
+    824.85,
+    126.9,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_special_2.png": [
+    678.5,
+    830.0500000000001,
+    127.7,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_ability_1.png": [
+    680.5,
+    823.5500000000001,
+    126.7,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_ability_2.png": [
+    674.0,
+    828.1,
+    127.4,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_death_1.png": [
+    688.5,
+    783.25,
+    120.5,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_handler_death_2.png": [
+    885.5,
+    1135.55,
+    174.70000000000002,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_hellhound_candidate.png": [
+    788.0,
+    939.9,
+    144.6,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_dog_run_1.png": [
+    773.5,
+    978.25,
+    150.5,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_dog_run_2.png": [
+    766.5,
+    983.45,
+    151.3,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_dog_bite_1.png": [
+    780.0,
+    971.1,
+    149.4,
+    0.78
+  ],
+  "res://assets/custom/enemies/kingdom_houndmaster/kingdom_houndmaster_dog_bite_2.png": [
+    778.5,
+    979.5500000000001,
+    150.70000000000002,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_idle.png": [
+    634.0,
+    790.4,
+    121.60000000000001,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_attack_1.png": [
+    1330,
+    1123.2,
+    172.8,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_attack_2.png": [
+    1330,
+    1119.3,
+    172.20000000000002,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_hurt.png": [
+    675.5,
+    713.0500000000001,
+    109.7,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_special_1.png": [
+    635.0,
+    793.0,
+    122.0,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_special_2.png": [
+    724.0,
+    916.5,
+    141.0,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_ability_1.png": [
+    634.0,
+    796.9,
+    122.60000000000001,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_ability_2.png": [
+    640.0,
+    791.7,
+    121.80000000000001,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_death_1.png": [
+    678.0,
+    734.5,
+    113.0,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_death_2.png": [
+    897.5,
+    1121.25,
+    172.5,
+    0.78
+  ],
+  "res://assets/custom/enemies/diarite_cart_kobold/diarite_cart_kobold_cart.png": [
+    766.5,
+    922.35,
+    141.9,
+    0.78
+  ],
+  "res://assets/custom/enemies/magma_ant/magma_ant_idle.png": [
+    632.0,
+    884.16,
+    147.35999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/magma_ant/magma_ant_attack_1.png": [
+    630.5,
+    889.1999999999999,
+    148.2,
+    0.82
+  ],
+  "res://assets/custom/enemies/magma_ant/magma_ant_attack_2.png": [
+    628.5,
+    887.76,
+    147.96,
+    0.82
+  ],
+  "res://assets/custom/enemies/magma_ant/magma_ant_hurt.png": [
+    657.0,
+    851.04,
+    141.84,
+    0.82
+  ],
+  "res://assets/custom/enemies/magma_ant/magma_ant_special_1.png": [
+    627.0,
+    892.8,
+    148.79999999999998,
+    0.82
+  ],
+  "res://assets/custom/enemies/magma_ant/magma_ant_special_2.png": [
+    632.5,
+    889.1999999999999,
+    148.2,
+    0.82
+  ],
+  "res://assets/custom/enemies/magma_ant/magma_ant_ability_1.png": [
+    631.0,
+    884.16,
+    147.35999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/magma_ant/magma_ant_ability_2.png": [
+    630.0,
+    889.92,
+    148.32,
+    0.82
+  ],
+  "res://assets/custom/enemies/magma_ant/magma_ant_death_1.png": [
+    630.0,
+    878.4,
+    146.4,
+    0.82
+  ],
+  "res://assets/custom/enemies/magma_ant/magma_ant_death_2.png": [
+    631.5,
+    894.9599999999999,
+    149.16,
+    0.82
+  ],
+  "res://assets/custom/enemies/forgechain_golem/forgechain_golem_idle.png": [
+    440,
+    468.0,
+    78.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/forgechain_golem/forgechain_golem_attack_1.png": [
+    580,
+    468.0,
+    78.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/forgechain_golem/forgechain_golem_attack_2.png": [
+    865,
+    468.0,
+    78.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/forgechain_golem/forgechain_golem_hurt.png": [
+    420,
+    468.0,
+    78.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/forgechain_golem/forgechain_golem_special_1.png": [
+    490,
+    468.0,
+    78.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/forgechain_golem/forgechain_golem_special_2.png": [
+    800,
+    468.0,
+    78.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/forgechain_golem/forgechain_golem_ability_1.png": [
+    430,
+    468.0,
+    78.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/forgechain_golem/forgechain_golem_ability_2.png": [
+    430,
+    468.0,
+    78.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/forgechain_golem/forgechain_golem_death_1.png": [
+    430,
+    468.0,
+    78.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/forgechain_golem/forgechain_golem_death_2.png": [
+    430,
+    468.0,
+    78.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_idle.png": [
+    550,
+    432.0,
+    72.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_attack_1.png": [
+    550,
+    432.0,
+    72.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_attack_2.png": [
+    550,
+    432.0,
+    72.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_hurt.png": [
+    550,
+    432.0,
+    72.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_special_1.png": [
+    550,
+    432.0,
+    72.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_special_2.png": [
+    550,
+    432.0,
+    72.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_ability_1.png": [
+    550,
+    432.0,
+    72.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_ability_2.png": [
+    550,
+    432.0,
+    72.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_death_1.png": [
+    512.5,
+    725.04,
+    120.83999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/sunbound_devotee/sunbound_devotee_death_2.png": [
+    760.5,
+    1082.1599999999999,
+    180.35999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/censer_priest/censer_priest_idle.png": [
+    600,
+    410.4,
+    68.39999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/censer_priest/censer_priest_attack_1.png": [
+    600,
+    410.4,
+    68.39999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/censer_priest/censer_priest_attack_2.png": [
+    600,
+    410.4,
+    68.39999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/censer_priest/censer_priest_hurt.png": [
+    600,
+    410.4,
+    68.39999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/censer_priest/censer_priest_special_1.png": [
+    600,
+    410.4,
+    68.39999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/censer_priest/censer_priest_special_2.png": [
+    600,
+    410.4,
+    68.39999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/censer_priest/censer_priest_ability_1.png": [
+    600,
+    410.4,
+    68.39999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/censer_priest/censer_priest_ability_2.png": [
+    600,
+    410.4,
+    68.39999999999999,
+    0.82
+  ],
+  "res://assets/custom/enemies/censer_priest/censer_priest_death_1.png": [
+    509.0,
+    701.28,
+    116.88,
+    0.82
+  ],
+  "res://assets/custom/enemies/censer_priest/censer_priest_death_2.png": [
+    769.0,
+    1082.8799999999999,
+    180.48,
+    0.82
+  ],
+  "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_idle.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.82
+  ],
+  "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_attack_1.png": [
+    656.0,
+    472.32,
+    81.86880000000001,
+    0.82
+  ],
+  "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_attack_2.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.82
+  ],
+  "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_hurt.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.82
+  ],
+  "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_special_1.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.82
+  ],
+  "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_special_2.png": [
+    768.0,
+    552.96,
+    95.8464,
+    0.82
+  ],
+  "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_ability_1.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.82
+  ],
+  "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_ability_2.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.82
+  ],
+  "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_death_1.png": [
+    656.0,
+    767.52,
+    133.0368,
+    0.82
+  ],
+  "res://assets/custom/enemies/dawnwing_guardian/dawnwing_guardian_death_2.png": [
+    768.0,
+    898.56,
+    155.75039999999998,
+    0.82
+  ],
+  "res://assets/custom/enemies/halo_cantor/halo_cantor_idle.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.6
+  ],
+  "res://assets/custom/enemies/halo_cantor/halo_cantor_attack_1.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.6
+  ],
+  "res://assets/custom/enemies/halo_cantor/halo_cantor_attack_2.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.6
+  ],
+  "res://assets/custom/enemies/halo_cantor/halo_cantor_hurt.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.6
+  ],
+  "res://assets/custom/enemies/halo_cantor/halo_cantor_special_1.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.6
+  ],
+  "res://assets/custom/enemies/halo_cantor/halo_cantor_special_2.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.6
+  ],
+  "res://assets/custom/enemies/halo_cantor/halo_cantor_ability_1.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.6
+  ],
+  "res://assets/custom/enemies/halo_cantor/halo_cantor_ability_2.png": [
+    512.0,
+    368.64,
+    63.8976,
+    0.6
+  ],
+  "res://assets/custom/enemies/halo_cantor/halo_cantor_death_1.png": [
+    512.0,
+    599.04,
+    103.8336,
+    0.82
+  ],
+  "res://assets/custom/enemies/halo_cantor/halo_cantor_death_2.png": [
+    768.0,
+    898.56,
+    155.75039999999998,
+    0.82
+  ],
+  "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_idle.png": [
+    765,
+    360.0,
+    62.400000000000006,
+    0.82
+  ],
+  "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_attack_1.png": [
+    680,
+    577.5,
+    100.10000000000001,
+    0.82
+  ],
+  "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_attack_2.png": [
+    800,
+    607.5,
+    105.3,
+    0.82
+  ],
+  "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_hurt.png": [
+    755,
+    517.5,
+    89.7,
+    0.82
+  ],
+  "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_special_1.png": [
+    635,
+    603.75,
+    104.65,
+    0.82
+  ],
+  "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_special_2.png": [
+    800,
+    693.75,
+    120.25,
+    0.82
+  ],
+  "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_ability_1.png": [
+    500,
+    412.5,
+    71.5,
+    0.82
+  ],
+  "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_ability_2.png": [
+    765,
+    367.5,
+    63.7,
+    0.82
+  ],
+  "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_death_1.png": [
+    805,
+    405.0,
+    70.2,
+    0.82
+  ],
+  "res://assets/custom/enemies/sun_sworn_champion/sun_sworn_champion_death_2.png": [
+    800,
+    1057.5,
+    183.3,
+    0.82
+  ],
+  "res://assets/custom/enemies/first_seraph/hover_flap_user_20261101/Seraph_Hover_Flap_frame_001.png": [
+    320,
+    170,
+    27.625,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/hover_flap_user_20261101/Seraph_Hover_Flap_frame_002.png": [
+    320,
+    170,
+    27.625,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/hover_flap_user_20261101/Seraph_Hover_Flap_frame_003.png": [
+    320,
+    170,
+    27.625,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/hover_flap_user_20261101/Seraph_Hover_Flap_frame_004.png": [
+    320,
+    170,
+    27.625,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/hover_flap_user_20261101/Seraph_Hover_Flap_frame_005.png": [
+    320,
+    170,
+    27.625,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/hover_flap_user_20261101/Seraph_Hover_Flap_frame_006.png": [
+    320,
+    170,
+    27.625,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/hover_flap_user_20261101/Seraph_Hover_Flap_frame_007.png": [
+    320,
+    170,
+    27.625,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/hover_flap_user_20261101/Seraph_Hover_Flap_frame_008.png": [
+    320,
+    170,
+    27.625,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_idle.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_attack_1.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_attack_2.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_hurt.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_special_1.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_special_2.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_special_3.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_ray_1.png": [
+    512,
+    460,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_ray_2.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_ray_3.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_ability_1.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_ability_2.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_ability_3.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_theft_1.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_theft_2.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_theft_3.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_death_1.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/first_seraph/first_seraph_death_2.png": [
+    768,
+    400,
+    65,
+    0.55
+  ],
+  "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_idle.png": [
+    650,
+    403.2,
+    67.2,
+    0.65
+  ],
+  "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_attack_1.png": [
+    1015,
+    561.6,
+    93.6,
+    0.65
+  ],
+  "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_attack_2.png": [
+    1070,
+    619.1999999999999,
+    103.2,
+    0.65
+  ],
+  "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_hurt.png": [
+    650,
+    396.0,
+    66.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_special_1.png": [
+    660,
+    446.4,
+    74.39999999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_special_2.png": [
+    1030,
+    532.8,
+    88.8,
+    0.65
+  ],
+  "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_ability_1.png": [
+    650,
+    410.4,
+    68.39999999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_ability_2.png": [
+    650,
+    410.4,
+    68.39999999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_death_1.png": [
+    650,
+    403.2,
+    67.2,
+    0.65
+  ],
+  "res://assets/custom/enemies/crooked_cardguard/crooked_cardguard_death_2.png": [
+    880,
+    1008.0,
+    168.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/hurryhare/hurryhare_idle.png": [
+    550,
+    525.6,
+    87.6,
+    0.65
+  ],
+  "res://assets/custom/enemies/hurryhare/hurryhare_attack_1.png": [
+    650,
+    568.8,
+    94.8,
+    0.65
+  ],
+  "res://assets/custom/enemies/hurryhare/hurryhare_attack_2.png": [
+    620,
+    576,
+    96,
+    0.65
+  ],
+  "res://assets/custom/enemies/hurryhare/hurryhare_hurt.png": [
+    550,
+    540.0,
+    90.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/hurryhare/hurryhare_special_1.png": [
+    600,
+    612.0,
+    102.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/hurryhare/hurryhare_special_2.png": [
+    580,
+    612.0,
+    102.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/hurryhare/hurryhare_ability_1.png": [
+    550,
+    525.6,
+    87.6,
+    0.65
+  ],
+  "res://assets/custom/enemies/hurryhare/hurryhare_ability_2.png": [
+    530,
+    525.6,
+    87.6,
+    0.65
+  ],
+  "res://assets/custom/enemies/hurryhare/hurryhare_death_1.png": [
+    550,
+    525.6,
+    87.6,
+    0.65
+  ],
+  "res://assets/custom/enemies/hurryhare/hurryhare_death_2.png": [
+    885,
+    1008.0,
+    168.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/teapot_trickster/teapot_trickster_idle.png": [
+    700,
+    468.0,
+    78.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/teapot_trickster/teapot_trickster_attack_1.png": [
+    700,
+    468.0,
+    78.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/teapot_trickster/teapot_trickster_attack_2.png": [
+    700,
+    468.0,
+    78.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/teapot_trickster/teapot_trickster_hurt.png": [
+    700,
+    468.0,
+    78.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/teapot_trickster/teapot_trickster_special_1.png": [
+    700,
+    468.0,
+    78.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/teapot_trickster/teapot_trickster_special_2.png": [
+    775,
+    468.0,
+    78.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/teapot_trickster/teapot_trickster_ability_1.png": [
+    700,
+    468.0,
+    78.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/teapot_trickster/teapot_trickster_ability_2.png": [
+    700,
+    468.0,
+    78.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/teapot_trickster/teapot_trickster_death_1.png": [
+    700,
+    468.0,
+    78.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/teapot_trickster/teapot_trickster_death_2.png": [
+    700,
+    756.0,
+    126.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_idle.png": [
+    750,
+    612.0,
+    102.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_attack_1.png": [
+    750,
+    612.0,
+    102.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_attack_2.png": [
+    750,
+    612.0,
+    102.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_hurt.png": [
+    750,
+    612.0,
+    102.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_special_1.png": [
+    750,
+    612.0,
+    102.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_special_2.png": [
+    750,
+    612.0,
+    102.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_ability_1.png": [
+    750,
+    612.0,
+    102.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_ability_2.png": [
+    750,
+    612.0,
+    102.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_death_1.png": [
+    750,
+    360.0,
+    60.0,
+    0.65
+  ],
+  "res://assets/custom/enemies/cheshire_topiary/cheshire_topiary_death_2.png": [
+    750,
+    216.0,
+    36.0,
+    0.82
+  ],
+  "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_idle.png": [
+    591.0,
+    841.68,
+    101.0016,
+    0.65
+  ],
+  "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_attack_1.png": [
+    591.0,
+    841.68,
+    101.0016,
+    0.65
+  ],
+  "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_attack_2.png": [
+    591.0,
+    830.88,
+    99.70559999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_hurt.png": [
+    591.0,
+    838.0799999999999,
+    100.5696,
+    0.65
+  ],
+  "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_special_1.png": [
+    512.0,
+    725.04,
+    87.00479999999999,
+    0.65
+  ],
+  "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_special_2.png": [
+    591.0,
+    845.28,
+    101.4336,
+    0.65
+  ],
+  "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_ability_1.png": [
+    591.0,
+    836.64,
+    100.3968,
+    0.65
+  ],
+  "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_ability_2.png": [
+    591.0,
+    846.7199999999999,
+    101.60639999999998,
+    0.65
+  ],
+  "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_death_1.png": [
+    591.0,
+    846.0,
+    101.52,
+    0.65
+  ],
+  "res://assets/custom/enemies/duchess_of_doors/duchess_of_doors_death_2.png": [
+    768.0,
+    1285.2,
+    154.224,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_idle.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/idle_user_20261124/frame_001.png": [
+    319.671296,
+    424.276371,
+    50.912169,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/idle_user_20261124/frame_002.png": [
+    319.671296,
+    424.276371,
+    50.912169,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/idle_user_20261124/frame_003.png": [
+    319.671296,
+    424.276371,
+    50.912169,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/idle_user_20261124/frame_004.png": [
+    319.671296,
+    424.276371,
+    50.912169,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/idle_user_20261124/frame_005.png": [
+    319.671296,
+    424.276371,
+    50.912169,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/idle_user_20261124/frame_006.png": [
+    319.671296,
+    424.276371,
+    50.912169,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/idle_user_20261124/frame_007.png": [
+    319.671296,
+    424.276371,
+    50.912169,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/idle_user_20261124/frame_008.png": [
+    319.671296,
+    424.276371,
+    50.912169,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_attack_1.png": [
+    611.5,
+    856.1,
+    102.73,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_attack_2.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_hurt.png": [
+    610.0,
+    854.0,
+    102.48,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_ability_1.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_ability_2.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_ability_3.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_special_1.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_special_2.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_special_3.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_death_1.png": [
+    701.0,
+    981.4,
+    117.77,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_of_impossible_garden_death_2.png": [
+    701.0,
+    981.4,
+    117.77,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_penalty_1.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_penalty_2.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/queen_of_impossible_garden/queen_penalty_3.png": [
+    609.0,
+    852.6,
+    102.31,
+    0.65
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/idle_user_20261105/glowcap_sovereign_idle_frame_01.png": [
+    325.83333333333337,
+    600.4,
+    86.59615384615385,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/idle_user_20261105/glowcap_sovereign_idle_frame_02.png": [
+    325.83333333333337,
+    600.4,
+    86.59615384615385,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/idle_user_20261105/glowcap_sovereign_idle_frame_03.png": [
+    325.83333333333337,
+    600.4,
+    86.59615384615385,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/idle_user_20261105/glowcap_sovereign_idle_frame_04.png": [
+    325.83333333333337,
+    600.4,
+    86.59615384615385,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/idle_user_20261105/glowcap_sovereign_idle_frame_05.png": [
+    325.83333333333337,
+    600.4,
+    86.59615384615385,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/idle_user_20261105/glowcap_sovereign_idle_frame_06.png": [
+    325.83333333333337,
+    600.4,
+    86.59615384615385,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/idle_user_20261105/glowcap_sovereign_idle_frame_07.png": [
+    325.83333333333337,
+    600.4,
+    86.59615384615385,
+    0.94
+  ],
+  "res://assets/custom/enemies/glowcap_sovereign/idle_user_20261105/glowcap_sovereign_idle_frame_08.png": [
+    325.83333333333337,
+    600.4,
+    86.59615384615385,
+    0.94
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_idle.png": [
+    594.5,
+    556.5,
+    139.16666666666666,
+    0.6
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_attack_1.png": [
+    576.5,
+    533.5,
+    137.60416666666666,
+    0.6
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_attack_2.png": [
+    607.0,
+    561.0,
+    127.29166666666667,
+    0.6
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_hurt.png": [
+    579.5,
+    543.5,
+    128.95833333333334,
+    0.6
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_special_1.png": [
+    590.0,
+    516.0,
+    130.3125,
+    0.6
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_special_2.png": [
+    577.0,
+    541.0,
+    131.875,
+    0.6
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_ability_1.png": [
+    589.5,
+    528.5,
+    136.875,
+    0.6
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_ability_2.png": [
+    586.5,
+    538.5,
+    135.83333333333334,
+    0.6
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_ability_3.png": [
+    600.5,
+    515.5,
+    130.52083333333331,
+    0.6
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_death_1.png": [
+    589.5,
+    493.5,
+    131.14583333333331,
+    0.6
+  ],
+  "res://assets/custom/enemies/the_unwritten/the_unwritten_death_2.png": [
+    768.5,
+    963.95,
+    149.7979797979798,
+    0.6
+  ],
+  "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_idle.png": [
+    765.0,
+    1002,
+    150.29999999999998,
+    0.94
+  ],
+  "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_attack_1.png": [
+    834.5,
+    1315,
+    197.25,
+    0.94
+  ],
+  "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_attack_2.png": [
+    884.5,
+    1211,
+    181.65,
+    0.94
+  ],
+  "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_hurt.png": [
+    943.5,
+    1067,
+    160.04999999999998,
+    0.94
+  ],
+  "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_special_1.png": [
+    792.5,
+    1245,
+    186.75,
+    0.94
+  ],
+  "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_special_2.png": [
+    783.0,
+    1438,
+    215.7,
+    0.94
+  ],
+  "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_ability_1.png": [
+    787.0,
+    1392,
+    208.79999999999998,
+    0.94
+  ],
+  "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_ability_2.png": [
+    846.5,
+    1223,
+    183.45,
+    0.94
+  ],
+  "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_death_1.png": [
+    756.0,
+    1328,
+    199.2,
+    0.94
+  ],
+  "res://assets/custom/enemies/diarite_clawstalker/diarite_clawstalker_death_2.png": [
+    766.5,
+    1411,
+    211.65,
+    0.94
+  ],
+  "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_idle.png": [
+    520,
+    560,
+    75,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_attack_1.png": [
+    840,
+    1050,
+    120,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_attack_2.png": [
+    840,
+    1050,
+    120,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_hurt.png": [
+    520,
+    560,
+    75,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_special_1.png": [
+    840,
+    1050,
+    120,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_special_2.png": [
+    840,
+    1050,
+    120,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_ability_1.png": [
+    520,
+    560,
+    75,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_ability_2.png": [
+    520,
+    560,
+    75,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_death_1.png": [
+    520,
+    800,
+    100,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_rifleman/echelon_rifleman_death_2.png": [
+    1060,
+    1800,
+    180,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_breacher/echelon_breacher_idle.png": [
+    533,
+    547,
+    77,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_breacher/echelon_breacher_attack_1.png": [
+    583,
+    556,
+    78,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_breacher/echelon_breacher_attack_2.png": [
+    1065,
+    412,
+    60,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_breacher/echelon_breacher_hurt.png": [
+    502,
+    575,
+    81,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_breacher/echelon_breacher_special_1.png": [
+    563,
+    574,
+    80,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_breacher/echelon_breacher_special_2.png": [
+    1042,
+    412,
+    60,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_breacher/echelon_breacher_ability_1.png": [
+    538,
+    544,
+    76,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_breacher/echelon_breacher_ability_2.png": [
+    550,
+    562,
+    79,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_breacher/echelon_breacher_death_1.png": [
+    650,
+    850,
+    119,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_breacher/echelon_breacher_death_2.png": [
+    880,
+    1650,
+    231,
+    0.82
+  ],
+  "res://assets/custom/enemies/echelon_drone/echelon_drone_idle.png": [
+    768,
+    850,
+    90,
+    0.45
+  ],
+  "res://assets/custom/enemies/echelon_drone/echelon_drone_attack_1.png": [
+    768,
+    850,
+    90,
+    0.45
+  ],
+  "res://assets/custom/enemies/echelon_drone/echelon_drone_attack_2.png": [
+    768,
+    850,
+    90,
+    0.45
+  ],
+  "res://assets/custom/enemies/echelon_drone/echelon_drone_hurt.png": [
+    768,
+    850,
+    90,
+    0.45
+  ],
+  "res://assets/custom/enemies/echelon_drone/echelon_drone_special_1.png": [
+    768,
+    850,
+    90,
+    0.45
+  ],
+  "res://assets/custom/enemies/echelon_drone/echelon_drone_special_2.png": [
+    768,
+    850,
+    90,
+    0.45
+  ],
+  "res://assets/custom/enemies/echelon_drone/echelon_drone_ability_1.png": [
+    768,
+    850,
+    90,
+    0.45
+  ],
+  "res://assets/custom/enemies/echelon_drone/echelon_drone_ability_2.png": [
+    768,
+    850,
+    90,
+    0.45
+  ],
+  "res://assets/custom/enemies/echelon_drone/echelon_drone_death_1.png": [
+    768,
+    850,
+    90,
+    0.45
+  ],
+  "res://assets/custom/enemies/echelon_drone/echelon_drone_death_2.png": [
+    768,
+    850,
+    90,
+    0.45
+  ],
+  "res://assets/custom/enemies/echelon_war_machine/echelon_war_machine_idle.png": [
+    794,
+    1265,
+    152,
+    0.78
+  ],
+  "res://assets/custom/enemies/echelon_war_machine/echelon_war_machine_attack_1.png": [
+    794,
+    1273,
+    153,
+    0.78
+  ],
+  "res://assets/custom/enemies/echelon_war_machine/echelon_war_machine_attack_2.png": [
+    798,
+    1291,
+    155,
+    0.78
+  ],
+  "res://assets/custom/enemies/echelon_war_machine/echelon_war_machine_hurt.png": [
+    793,
+    1345,
+    161,
+    0.78
+  ],
+  "res://assets/custom/enemies/echelon_war_machine/echelon_war_machine_special_1.png": [
+    782,
+    1461,
+    175,
+    0.78
+  ],
+  "res://assets/custom/enemies/echelon_war_machine/echelon_war_machine_special_2.png": [
+    772,
+    1441,
+    173,
+    0.78
+  ],
+  "res://assets/custom/enemies/echelon_war_machine/echelon_war_machine_ability_1.png": [
+    799,
+    1300,
+    156,
+    0.78
+  ],
+  "res://assets/custom/enemies/echelon_war_machine/echelon_war_machine_ability_2.png": [
+    795,
+    1270,
+    152,
+    0.78
+  ],
+  "res://assets/custom/enemies/echelon_war_machine/echelon_war_machine_death_1.png": [
+    819,
+    1367,
+    164,
+    0.78
+  ],
+  "res://assets/custom/enemies/echelon_war_machine/echelon_war_machine_death_2.png": [
+    943,
+    1546,
+    186,
+    0.78
+  ],
+  "res://assets/custom/enemies/echelon_tactical_enforcer/echelon_tactical_enforcer_idle.png": [
+    749.0,
+    977,
+    418.56,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_tactical_enforcer/echelon_tactical_enforcer_attack_1.png": [
+    775.5,
+    984,
+    439.2,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_tactical_enforcer/echelon_tactical_enforcer_attack_2.png": [
+    762.0,
+    981,
+    431.04,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_tactical_enforcer/echelon_tactical_enforcer_hurt.png": [
+    703.0,
+    993,
+    448.32,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_tactical_enforcer/echelon_tactical_enforcer_special_1.png": [
+    767.0,
+    988,
+    412.8,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_tactical_enforcer/echelon_tactical_enforcer_special_2.png": [
+    750.0,
+    978,
+    418.56,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_tactical_enforcer/echelon_tactical_enforcer_ability_1.png": [
+    578.0,
+    1236,
+    368.64,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_tactical_enforcer/echelon_tactical_enforcer_ability_2.png": [
+    749.5,
+    980,
+    419.04,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_tactical_enforcer/echelon_tactical_enforcer_death_1.png": [
+    740.5,
+    1003,
+    351.84,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_tactical_enforcer/echelon_tactical_enforcer_death_2.png": [
+    1141.5,
+    661,
+    956.64,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_idle.png": [
+    525,
+    1450,
+    430,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_attack_1.png": [
+    705,
+    1448,
+    470,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_attack_2.png": [
+    760,
+    1009,
+    820,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_hurt.png": [
+    560,
+    1488,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_special_1.png": [
+    550,
+    1455,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_special_2.png": [
+    535,
+    1469,
+    470,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_special_3.png": [
+    760,
+    1009,
+    820,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_ability_1.png": [
+    520,
+    1479,
+    405,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_ability_2.png": [
+    520,
+    1492,
+    660,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_ability_3.png": [
+    550,
+    1473,
+    490,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_death_1.png": [
+    520,
+    1445,
+    420,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_death_2.png": [
+    574,
+    1303,
+    500,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_hunt_1.png": [
+    550,
+    1449,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_hunt_2.png": [
+    615,
+    1429,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_hunt_3.png": [
+    785,
+    1268,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_ambush_1.png": [
+    512,
+    1480,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_ambush_2.png": [
+    397,
+    1434,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_ambush_3.png": [
+    443,
+    1291,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_entrance_1.png": [
+    520,
+    1298,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/echelon_specter/echelon_specter_entrance_2.png": [
+    535,
+    1294,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_idle.png": [
+    510,
+    1500,
+    260,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_attack_1.png": [
+    620,
+    918,
+    370,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_attack_2.png": [
+    1060,
+    930,
+    350,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_hurt.png": [
+    735,
+    925,
+    280,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_death_1.png": [
+    620,
+    1235,
+    360,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_death_2.png": [
+    670,
+    1278,
+    340,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_cast_1.png": [
+    510,
+    1500,
+    260,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_cast_2.png": [
+    510,
+    1500,
+    260,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_cast_3.png": [
+    510,
+    1500,
+    260,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_thrust_1.png": [
+    1000,
+    982,
+    300,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_thrust_2.png": [
+    1000,
+    972,
+    300,
+    1
+  ],
+  "res://assets/custom/enemies/black_kingdom_ruler/black_kingdom_ruler_thrust_3.png": [
+    1230,
+    850,
+    300,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/idle.png": [
+    500,
+    1308,
+    450,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/idle_user_20261124/frame_001.png": [
+    264.180198,
+    647.524752,
+    222.772277,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/idle_user_20261124/frame_002.png": [
+    264.180198,
+    647.524752,
+    222.772277,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/idle_user_20261124/frame_003.png": [
+    264.180198,
+    647.524752,
+    222.772277,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/idle_user_20261124/frame_004.png": [
+    264.180198,
+    647.524752,
+    222.772277,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/idle_user_20261124/frame_005.png": [
+    264.180198,
+    647.524752,
+    222.772277,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/idle_user_20261124/frame_006.png": [
+    264.180198,
+    647.524752,
+    222.772277,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/idle_user_20261124/frame_007.png": [
+    264.180198,
+    647.524752,
+    222.772277,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/idle_user_20261124/frame_008.png": [
+    264.180198,
+    647.524752,
+    222.772277,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/attack_1.png": [
+    565,
+    1190,
+    585,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/attack_2.png": [
+    1020,
+    1012,
+    650,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/hurt.png": [
+    505,
+    1288,
+    480,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/death.png": [
+    505,
+    1288,
+    480,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/attack_3.png": [
+    880,
+    1014,
+    615,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/special_1.png": [
+    740,
+    914,
+    302,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/special_2.png": [
+    760,
+    875,
+    267,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/special_3.png": [
+    955,
+    852,
+    306,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/low_back_approved.png": [
+    690,
+    884,
+    338,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/low_front_approved.png": [
+    940,
+    882,
+    338,
+    1
+  ],
+  "res://assets/custom/enemies/blackflame_conqueror/high_finish_candidate.png": [
+    830,
+    1016,
+    310,
+    1
+  ],
+  "res://assets/custom/enemies/last_crucible/last_crucible_idle.png": [
+    362.5,
+    2273.8,
+    345.0,
+    0.77
+  ],
+  "res://assets/custom/enemies/last_crucible/last_crucible_attack_1.png": [
+    611.0,
+    1390.71,
+    570.0,
+    0.77
+  ],
+  "res://assets/custom/enemies/last_crucible/last_crucible_attack_2.png": [
+    586.5,
+    1340.08,
+    552.6,
+    0.77
+  ],
+  "res://assets/custom/enemies/last_crucible/last_crucible_hurt.png": [
+    596.5,
+    1344.19,
+    540.6,
+    0.77
+  ],
+  "res://assets/custom/enemies/last_crucible/last_crucible_falling.png": [
+    649.0,
+    1179.0,
+    769.6,
+    1
+  ],
+  "res://assets/custom/enemies/last_crucible/last_crucible_impact.png": [
+    644.5,
+    1147.0,
+    919.2,
+    1
+  ],
+  "res://assets/custom/enemies/last_crucible/last_crucible_wreck.png": [
+    776.5,
+    965.0,
+    1079.2,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_idle.png": [
+    559.0,
+    1288.0,
+    950,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/idle_user_20261124/frame_001.png": [
+    303.200628,
+    643.901097,
+    474.927051,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/idle_user_20261124/frame_002.png": [
+    303.200628,
+    643.901097,
+    474.927051,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/idle_user_20261124/frame_003.png": [
+    303.200628,
+    643.901097,
+    474.927051,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/idle_user_20261124/frame_004.png": [
+    303.200628,
+    643.901097,
+    474.927051,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/idle_user_20261124/frame_005.png": [
+    303.200628,
+    643.901097,
+    474.927051,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/idle_user_20261124/frame_006.png": [
+    303.200628,
+    643.901097,
+    474.927051,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/idle_user_20261124/frame_007.png": [
+    303.200628,
+    643.901097,
+    474.927051,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/idle_user_20261124/frame_008.png": [
+    303.200628,
+    643.901097,
+    474.927051,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_attack_1.png": [
+    536.0,
+    1279.0,
+    938,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_attack_2.png": [
+    641.5,
+    1231.0,
+    789,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_hurt.png": [
+    563.5,
+    1290.0,
+    875,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_rise.png": [
+    655.5,
+    1163.0,
+    1018.4,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_smoke_death.png": [
+    750.5,
+    992,
+    1030.03,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_remains.png": [
+    895.5,
+    742,
+    1357.05,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_rise_2.png": [
+    574.0,
+    1266,
+    638,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_fireball_cast.png": [
+    559.0,
+    1288.0,
+    950,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_fireball_windup.png": [
+    559.0,
+    1288.0,
+    950,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_fireball_swing.png": [
+    559.0,
+    1288.0,
+    950,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_fireball_follow.png": [
+    559.0,
+    1288.0,
+    950,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_flood_lower.png": [
+    559.0,
+    1288.0,
+    950,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_temper_brace.png": [
+    559.0,
+    1288.0,
+    950,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_temper_set.png": [
+    559.0,
+    1288.0,
+    950,
+    1
+  ],
+  "res://assets/custom/enemies/foundry_heart/foundry_heart_flood_ground.png": [
+    559.0,
+    1288.0,
+    950,
+    1
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_idle.png": [
+    510,
+    900,
+    112.5,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_attack_1.png": [
+    485,
+    920,
+    115.0,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_attack_2.png": [
+    824,
+    985,
+    123.125,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_hurt.png": [
+    480,
+    920,
+    115.0,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_special_1.png": [
+    715,
+    1140,
+    142.5,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_special_2.png": [
+    1092,
+    555,
+    69.375,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_ability_1.png": [
+    510,
+    900,
+    112.5,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_ability_2.png": [
+    510,
+    900,
+    112.5,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_death_1.png": [
+    825,
+    1365,
+    170.625,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_death_2.png": [
+    1080,
+    1940,
+    242.5,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_slagbelch_1_brace.png": [
+    551,
+    678,
+    84.75,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_slagbelch_2_charge.png": [
+    570,
+    975,
+    121.875,
+    0.8
+  ],
+  "res://assets/custom/enemies/clinker_wyvern/clinker_wyvern_slagbelch_3_release.png": [
+    570,
+    975,
+    121.875,
+    0.8
+  ],
+  "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_idle.png": [
+    745,
+    628,
+    72.22,
+    0.82
+  ],
+  "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_attack_1.png": [
+    701,
+    759,
+    87.29,
+    0.82
+  ],
+  "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_attack_2.png": [
+    805,
+    692,
+    79.58,
+    0.82
+  ],
+  "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_hurt.png": [
+    739,
+    632,
+    72.68,
+    0.82
+  ],
+  "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_special_1.png": [
+    616,
+    1138,
+    130.87,
+    0.82
+  ],
+  "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_special_2.png": [
+    708,
+    735,
+    84.53,
+    0.82
+  ],
+  "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_ability_1.png": [
+    675,
+    829,
+    95.34,
+    0.82
+  ],
+  "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_ability_2.png": [
+    685,
+    612,
+    70.38,
+    0.82
+  ],
+  "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_death_1.png": [
+    559,
+    975,
+    112.12,
+    0.82
+  ],
+  "res://assets/custom/enemies/abyssal_hulk/abyssal_hulk_death_2.png": [
+    884,
+    1696,
+    195.04,
+    0.82
+  ],
+  "res://assets/custom/enemies/black_flash/idle.png": [542, 478, 150, 1],
+  "res://assets/custom/enemies/black_flash/attack_1.png": [695, 1186, 150, 1],
+  "res://assets/custom/enemies/black_flash/windup_single_20261201.png": [695, 1186, 150, 1],
+  "res://assets/custom/enemies/black_flash/attack_2.png": [508, 1019, 150, 1],
+  "res://assets/custom/enemies/black_flash/attack_3.png": [712, 1237, 150, 1],
+  "res://assets/custom/enemies/black_flash/attack_4.png": [538, 1012, 150, 1],
+  "res://assets/custom/enemies/black_flash/hurt.png": [514, 588, 150, 1],
+  "res://assets/custom/enemies/black_flash/storm_reprisal_cast.png": [555, 455, 150, 1],
+  "res://assets/custom/enemies/black_flash/stormbreak_charge.png": [
+    546,
+    478,
+    150,
+    1
+  ],
+  "res://assets/custom/enemies/black_flash/stormbreak_loaded.png": [
+    557,
+    725,
+    150,
+    1
+  ],
+  "res://assets/custom/enemies/black_flash/stormbreak_release.png": [
+    545,
+    910,
+    150,
+    1
+  ],
+  "res://assets/custom/enemies/black_flash/stormbreak_call.png": [465, 455, 150, 1],
+  "res://assets/custom/enemies/black_flash/stormbreak_loaded.png": [625, 509, 150, 1],
+  "res://assets/custom/enemies/black_flash/stormbreak_release.png": [601, 475, 150, 1],
+  "res://assets/custom/enemies/obsessed_fan/obsessed_fan_idle.png": [
+    511,
+    786,
+    90,
+    0.87
+  ],
+  "res://assets/custom/enemies/obsessed_fan/obsessed_fan_attack_1.png": [
+    520,
+    1078,
+    97,
+    0.87
+  ],
+  "res://assets/custom/enemies/obsessed_fan/obsessed_fan_attack_2.png": [
+    843,
+    1469,
+    97,
+    0.87
+  ],
+  "res://assets/custom/enemies/obsessed_fan/obsessed_fan_special_1.png": [
+    744,
+    1407,
+    104,
+    0.87
+  ],
+  "res://assets/custom/enemies/obsessed_fan/obsessed_fan_special_2.png": [
+    659,
+    1051,
+    95,
+    0.87
+  ],
+  "res://assets/custom/enemies/obsessed_fan/obsessed_fan_ability_1.png": [
+    532,
+    964,
+    101,
+    0.87
+  ],
+  "res://assets/custom/enemies/obsessed_fan/obsessed_fan_ability_2.png": [
+    446,
+    706,
+    78,
+    0.87
+  ],
+  "res://assets/custom/enemies/obsessed_fan/obsessed_fan_hurt.png": [
+    404,
+    594,
+    94,
+    0.87
+  ],
+  "res://assets/custom/enemies/obsessed_fan/obsessed_fan_death_1.png": [
+    880,
+    1084,
+    104,
+    0.87
+  ],
+  "res://assets/custom/enemies/obsessed_fan/obsessed_fan_death_2.png": [
+    940,
+    1726,
+    137,
+    0.87
+  ],
+  "res://assets/custom/enemies/paparazzi/paparazzi_idle.png": [
+    522,
+    901,
+    90,
+    0.87
+  ],
+  "res://assets/custom/enemies/paparazzi/paparazzi_attack_1.png": [
+    448,
+    303,
+    86,
+    0.87
+  ],
+  "res://assets/custom/enemies/paparazzi/paparazzi_attack_2.png": [
+    759,
+    241,
+    68,
+    0.87
+  ],
+  "res://assets/custom/enemies/paparazzi/paparazzi_special_1.png": [
+    476,
+    653,
+    92,
+    0.87
+  ],
+  "res://assets/custom/enemies/paparazzi/paparazzi_special_2.png": [
+    586,
+    1081,
+    90,
+    0.87
+  ],
+  "res://assets/custom/enemies/paparazzi/paparazzi_ability_1.png": [
+    481,
+    684,
+    87,
+    0.87
+  ],
+  "res://assets/custom/enemies/paparazzi/paparazzi_ability_2.png": [
+    523,
+    807,
+    89,
+    0.87
+  ],
+  "res://assets/custom/enemies/paparazzi/paparazzi_hurt.png": [
+    433,
+    805,
+    87,
+    0.87
+  ],
+  "res://assets/custom/enemies/paparazzi/paparazzi_death_1.png": [
+    688,
+    1420,
+    104,
+    0.87
+  ],
+  "res://assets/custom/enemies/paparazzi/paparazzi_death_2.png": [
+    925,
+    1840,
+    130,
+    0.87
+  ],
+  "res://assets/custom/enemies/mascot/mascot_idle.png": [
+    418,
+    818,
+    91,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_attack_1.png": [
+    515,
+    1080,
+    91,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_attack_2.png": [
+    560,
+    916,
+    91,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_special_1.png": [
+    516,
+    945,
+    94,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_special_2.png": [
+    570,
+    1112,
+    102,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_ability_1.png": [
+    639,
+    980,
+    90,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_ability_2.png": [
+    465,
+    970,
+    90,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_hurt.png": [
+    675,
+    418,
+    86,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_death_1.png": [
+    625,
+    1250,
+    109,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_death_2.png": [
+    904,
+    1750,
+    144,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_enraged_idle.png": [
+    518,
+    897,
+    87,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_enraged_attack_1.png": [
+    699,
+    1130,
+    96,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_enraged_attack_2.png": [
+    803,
+    995,
+    82,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_enraged_special_1.png": [
+    487,
+    910,
+    90,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_enraged_special_2.png": [
+    589,
+    887,
+    88,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_enraged_ability_1.png": [
+    482,
+    831,
+    84,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_enraged_ability_2.png": [
+    704,
+    1430,
+    105,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_enraged_hurt.png": [
+    724,
+    395,
+    80,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_enraged_death_1.png": [
+    629,
+    1345,
+    106,
+    0.88
+  ],
+  "res://assets/custom/enemies/mascot/mascot_enraged_death_2.png": [
+    911,
+    1791,
+    133,
+    0.88
+  ],
+  "res://assets/custom/enemies/security_enforcer/security_enforcer_idle.png": [
+    490,
+    782,
+    86,
+    0.88
+  ],
+  "res://assets/custom/enemies/security_enforcer/security_enforcer_attack_1.png": [
+    622,
+    1200,
+    92,
+    0.88
+  ],
+  "res://assets/custom/enemies/security_enforcer/security_enforcer_attack_2.png": [
+    1110,
+    1192,
+    89,
+    0.88
+  ],
+  "res://assets/custom/enemies/security_enforcer/security_enforcer_special_1.png": [
+    571,
+    1190,
+    95,
+    0.88
+  ],
+  "res://assets/custom/enemies/security_enforcer/security_enforcer_special_2.png": [
+    1178,
+    1240,
+    87,
+    0.88
+  ],
+  "res://assets/custom/enemies/security_enforcer/security_enforcer_ability_1.png": [
+    474,
+    532,
+    83,
+    0.88
+  ],
+  "res://assets/custom/enemies/security_enforcer/security_enforcer_ability_2.png": [
+    769,
+    1220,
+    92,
+    0.88
+  ],
+  "res://assets/custom/enemies/security_enforcer/security_enforcer_hurt.png": [
+    523,
+    308,
+    90,
+    0.88
+  ],
+  "res://assets/custom/enemies/security_enforcer/security_enforcer_death_1.png": [
+    690,
+    1360,
+    106,
+    0.88
+  ],
+  "res://assets/custom/enemies/security_enforcer/security_enforcer_death_2.png": [
+    1101,
+    2230,
+    167,
+    0.88
+  ],
+  "res://assets/custom/enemies/number_one_fan/number_one_fan_idle.png": [
+    484,
+    908,
+    100,
+    0.88
+  ],
+  "res://assets/custom/enemies/number_one_fan/number_one_fan_attack_1.png": [
+    725,
+    1370,
+    103,
+    0.88
+  ],
+  "res://assets/custom/enemies/number_one_fan/number_one_fan_attack_2.png": [
+    1034,
+    1320,
+    104,
+    0.88
+  ],
+  "res://assets/custom/enemies/number_one_fan/number_one_fan_special_1.png": [
+    480,
+    903,
+    105,
+    0.88
+  ],
+  "res://assets/custom/enemies/number_one_fan/number_one_fan_special_2.png": [
+    450,
+    896,
+    105,
+    0.88
+  ],
+  "res://assets/custom/enemies/number_one_fan/number_one_fan_ability_1.png": [
+    627,
+    1155,
+    99,
+    0.88
+  ],
+  "res://assets/custom/enemies/number_one_fan/number_one_fan_ability_2.png": [
+    577,
+    908,
+    102,
+    0.88
+  ],
+  "res://assets/custom/enemies/number_one_fan/number_one_fan_hurt.png": [
+    586,
+    1062,
+    99,
+    0.88
+  ],
+  "res://assets/custom/enemies/number_one_fan/number_one_fan_death_1.png": [
+    741,
+    1460,
+    128,
+    0.88
+  ],
+  "res://assets/custom/enemies/number_one_fan/number_one_fan_death_2.png": [
+    1112,
+    2224,
+    167,
+    0.88
+  ],
+  "res://assets/custom/enemies/lyra/lyra_idle.png": [
+    487,
+    636,
+    93,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_lift.png": [
+    469,
+    984,
+    100,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_attack_1.png": [
+    417,
+    842,
+    101,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_attack_2.png": [
+    930,
+    1180,
+    113,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_hurt.png": [
+    546,
+    690,
+    96,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_ability_1.png": [
+    484,
+    634,
+    93,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_ability_2.png": [
+    487,
+    635,
+    93,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_ultimate_1.png": [
+    480,
+    617,
+    95,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_ultimate_2.png": [
+    502,
+    648,
+    95,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_ultimate_3.png": [
+    584,
+    888,
+    95,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_cry.png": [
+    520,
+    405,
+    95,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_idle.png": [
+    507,
+    636,
+    93,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_lift.png": [
+    469,
+    984,
+    100,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_attack_1.png": [
+    417,
+    842,
+    101,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_attack_2.png": [
+    930,
+    1180,
+    113,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_hurt.png": [
+    546,
+    690,
+    96,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_ability_1.png": [
+    484,
+    634,
+    93,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_ability_2.png": [
+    487,
+    635,
+    93,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_ultimate_1.png": [
+    480,
+    617,
+    95,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_ultimate_2.png": [
+    502,
+    648,
+    95,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_ultimate_3.png": [
+    584,
+    888,
+    95,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_cry.png": [
+    520,
+    405,
+    95,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_shock.png": [
+    482,
+    636,
+    93,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_heel.png": [
+    494,
+    636,
+    93,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_knee.png": [
+    494,
+    636,
+    93,
+    0.92
+  ],
+  "res://assets/custom/enemies/lyra/lyra_enraged_slam.png": [
+    482,
+    636,
+    93,
+    0.92
+  ]
+}

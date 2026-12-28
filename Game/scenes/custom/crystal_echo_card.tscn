@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/custom/soul_selection_card.tscn" id="1_base"]
+[ext_resource type="Texture2D" path="res://assets/custom/cards/soul_crystal/crystal_echo.png" id="2_art"]
+
+[node name="CrystalEchoCard" instance=ExtResource("1_base")]
+
+[node name="CardFace" parent="." index="0"]
+texture = ExtResource("2_art")
+
+[node name="Lettering" parent="CardFace" index="0"]
+card_title = "Crystal Echo"
+card_type = "SKILL"

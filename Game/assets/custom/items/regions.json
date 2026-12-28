@@ -1,0 +1,336 @@
+{
+  "res://assets/custom/items/warden_sabre.png": [
+    26,
+    8,
+    1310,
+    1109
+  ],
+  "res://assets/custom/items/warden_cuirass.png": [
+    91,
+    47,
+    1137,
+    1116
+  ],
+  "res://assets/custom/items/warden_treads.png": [
+    69,
+    34,
+    1211,
+    1114
+  ],
+  "res://assets/custom/items/warden_band.png": [
+    122,
+    128,
+    1127,
+    960
+  ],
+  "res://assets/custom/items/warden_pendant.png": [
+    170,
+    28,
+    876,
+    1220
+  ],
+  "res://assets/custom/items/warden_helm.png": [
+    130,
+    9,
+    1060,
+    1226
+  ],
+  "res://assets/custom/items/ember_sabre.png": [
+    30,
+    48,
+    1204,
+    1138
+  ],
+  "res://assets/custom/items/warden_gauntlets.png": [
+    153,
+    57,
+    1231,
+    893
+  ],
+  "res://assets/custom/items/ember_gauntlets.png": [
+    69,
+    12,
+    1117,
+    1194
+  ],
+  "res://assets/custom/items/ember_treads.png": [
+    89,
+    13,
+    1145,
+    1182
+  ],
+  "res://assets/custom/items/ember_band.png": [
+    176,
+    82,
+    964,
+    1068
+  ],
+  "res://assets/custom/items/ember_cuirass.png": [
+    194,
+    17,
+    901,
+    1200
+  ],
+  "res://assets/custom/items/ember_helm.png": [
+    256,
+    10,
+    870,
+    1179
+  ],
+  "res://assets/custom/items/ember_pendant.png": [
+    210,
+    89,
+    835,
+    1103
+  ],
+  "res://assets/custom/events/researcher/scroll_common.png": [
+    47,
+    15,
+    1169,
+    1229
+  ],
+  "res://assets/custom/events/researcher/scroll_uncommon.png": [
+    46,
+    15,
+    1173,
+    1231
+  ],
+  "res://assets/custom/events/researcher/scroll_rare.png": [
+    38,
+    11,
+    1185,
+    1231
+  ],
+  "res://assets/custom/events/researcher/scroll_epic.png": [
+    55,
+    14,
+    1181,
+    1228
+  ],
+  "res://assets/custom/events/researcher/fire_gem.png": [
+    277,
+    19,
+    719,
+    1210
+  ],
+  "res://assets/custom/events/researcher/enchant_icon.png": [
+    19,
+    17,
+    1219,
+    1217
+  ],
+  "res://assets/custom/events/researcher/disenchant_icon.png": [
+    50,
+    17,
+    1194,
+    1196
+  ],
+  "res://assets/custom/items/blacksteel_warpick.png": [
+    168,
+    22,
+    1049,
+    1214
+  ],
+  "res://assets/custom/items/blacksteel_brigandine.png": [
+    148,
+    51,
+    1102,
+    1140
+  ],
+  "res://assets/custom/items/blacksteel_gauntlets.png": [
+    20,
+    17,
+    1496,
+    980
+  ],
+  "res://assets/custom/items/blacksteel_sabatons.png": [
+    71,
+    60,
+    1206,
+    1096
+  ],
+  "res://assets/custom/items/blacksteel_visor.png": [
+    190,
+    22,
+    973,
+    1208
+  ],
+  "res://assets/custom/items/blacksteel_knot.png": [
+    100,
+    36,
+    1129,
+    1128
+  ],
+  "res://assets/custom/items/blacksteel_oath.png": [
+    67,
+    13,
+    1121,
+    1216
+  ],
+  "res://assets/custom/events/researcher/wind_gem.png": [
+    277,
+    17,
+    722,
+    1214
+  ],
+  "res://assets/custom/items/essence_of_corruption_20261113.png": [
+    267,
+    34,
+    736,
+    1202
+  ],
+  "res://assets/custom/items/unravel_orb_20261125.png": [
+    156,
+    98,
+    1002,
+    1032
+  ],
+  "res://assets/custom/items/wind_crosswind_glaive.png": [
+    90,
+    24,
+    1151,
+    1212
+  ],
+  "res://assets/custom/items/wind_windward_mantle.png": [
+    9,
+    23,
+    1223,
+    1210
+  ],
+  "res://assets/custom/items/wind_slipstream_gloves.png": [
+    58,
+    79,
+    1145,
+    1089
+  ],
+  "res://assets/custom/items/wind_updraft_hood.png": [
+    120,
+    42,
+    1008,
+    1192
+  ],
+  "res://assets/custom/items/wind_leeward_boots.png": [
+    87,
+    75,
+    1136,
+    1055
+  ],
+  "res://assets/custom/items/wind_squall_signet.png": [
+    38,
+    64,
+    1176,
+    1155
+  ],
+  "res://assets/custom/items/wind_vane_pendant.png": [
+    81,
+    35,
+    1094,
+    1166
+  ],
+  "res://assets/custom/events/drowned_caravan/crate.png": [
+    174,
+    173,
+    884,
+    913
+  ],
+  "res://assets/custom/items/water_breakers_crook.png": [
+    88,
+    17,
+    1121,
+    1216
+  ],
+  "res://assets/custom/items/water_medusa_mantle.png": [
+    17,
+    28,
+    1221,
+    1209
+  ],
+  "res://assets/custom/items/water_undertow_grips.png": [
+    15,
+    73,
+    1282,
+    1041
+  ],
+  "res://assets/custom/items/water_nautilus_helm.png": [
+    18,
+    9,
+    1220,
+    1243
+  ],
+  "res://assets/custom/items/water_reefrunner_boots.png": [
+    52,
+    13,
+    1139,
+    1213
+  ],
+  "res://assets/custom/items/water_surfbreak_band.png": [
+    251,
+    8,
+    799,
+    1173
+  ],
+  "res://assets/custom/items/water_fallglass.png": [
+    215,
+    23,
+    826,
+    1226
+  ],
+  "res://assets/custom/items/fracture_splinter.png": [127, 112, 999, 1035],
+  "res://assets/custom/soul_link/gift.png": [93, 55, 1070, 1166],
+  "res://assets/custom/items/origin_shard.png": [372, 201, 543, 852],
+  "res://assets/custom/items/soul_crystal_wraithwheel.png": [
+    15,
+    22,
+    1213,
+    1202
+  ],
+  "res://assets/custom/items/soul_crystal_requiem.png": [
+    11,
+    29,
+    1232,
+    1204
+  ],
+  "res://assets/custom/items/soul_crystal_keepsake.png": [
+    15,
+    49,
+    1225,
+    1160
+  ],
+  "res://assets/custom/items/soul_crystal_vigil.png": [
+    31,
+    15,
+    1195,
+    1208
+  ],
+  "res://assets/custom/items/soul_crystal_hush.png": [
+    57,
+    111,
+    1140,
+    1037
+  ],
+  "res://assets/custom/items/soul_crystal_lacuna.png": [
+    124,
+    16,
+    1008,
+    1218
+  ],
+  "res://assets/custom/items/soul_crystal_vessel.png": [
+    240,
+    12,
+    774,
+    1231
+  ],
+  "res://assets/custom/events/researcher/soul_crystal_gem.png": [
+    261,
+    15,
+    746,
+    1223
+  ],
+  "res://assets/custom/events/last_encore/vip_ticket.png": [5, 51, 1758, 793],
+  "res://assets/custom/events/researcher/water_gem.png": [
+    269,
+    17,
+    738,
+    1219
+  ]
+}

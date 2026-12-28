@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://dy3fdpsyll4ne"
+path="res://.godot/imported/abyssal_surge.efkefc-c0d9b83864e3ba28c169b6b69d9c66bf.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/abyssal_surge/effekseer/abyssal_surge.efkefc"
+dest_files=["res://.godot/imported/abyssal_surge.efkefc-c0d9b83864e3ba28c169b6b69d9c66bf.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

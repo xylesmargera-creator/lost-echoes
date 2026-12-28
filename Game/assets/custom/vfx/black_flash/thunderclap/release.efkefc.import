@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://cikd2lxg3yc7j"
+path="res://.godot/imported/release.efkefc-82c79c87be1e9f4740b1324c806fdab5.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_flash/thunderclap/release.efkefc"
+dest_files=["res://.godot/imported/release.efkefc-82c79c87be1e9f4740b1324c806fdab5.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

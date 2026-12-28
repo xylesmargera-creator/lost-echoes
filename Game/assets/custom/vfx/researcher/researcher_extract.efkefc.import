@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://ctdq4266mk54v"
+path="res://.godot/imported/researcher_extract.efkefc-98ece8167df970cfd6991167a5e424f7.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/researcher/researcher_extract.efkefc"
+dest_files=["res://.godot/imported/researcher_extract.efkefc-98ece8167df970cfd6991167a5e424f7.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

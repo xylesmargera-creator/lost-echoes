@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://c8xu1m6hspitq"
+path="res://.godot/imported/molten_boil.efkefc-0cdbc7cc230e07ea93f600f5ea85efd6.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/foundry_heart_molten_flood/molten_boil.efkefc"
+dest_files=["res://.godot/imported/molten_boil.efkefc-0cdbc7cc230e07ea93f600f5ea85efd6.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

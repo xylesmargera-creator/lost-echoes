@@ -1,0 +1,38 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/custom/environments/wonderland/wonderland_ground.png" id="1_texture"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/NCombatPlatformLayer.cs" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/custom/environments/wonderland/wonderland_foreground.png" id="3_bank"]
+[ext_resource type="Shader" path="res://shaders/custom/scenery_cutout.gdshader" id="4_cutout"]
+
+[sub_resource type="ShaderMaterial" id="PlatformMaterial"]
+shader = ExtResource("4_cutout")
+shader_parameter/silhouette = false
+
+[sub_resource type="ShaderMaterial" id="BankMaterial"]
+shader = ExtResource("4_cutout")
+shader_parameter/silhouette = true
+
+[node name="WonderlandForeground" type="Control"]
+mouse_filter = 2
+
+[node name="WonderlandPlatform" type="TextureRect" parent="."]
+material = SubResource("PlatformMaterial")
+mouse_filter = 2
+texture = ExtResource("1_texture")
+texture_filter = 2
+expand_mode = 1
+script = ExtResource("2_script")
+SurfaceRatio = 0.6153029
+EdgeOverscan = 8.0
+
+[node name="WonderlandNearBank" type="TextureRect" parent="."]
+material = SubResource("BankMaterial")
+mouse_filter = 2
+texture = ExtResource("3_bank")
+texture_filter = 2
+expand_mode = 1
+script = ExtResource("2_script")
+BottomAnchored = true
+HeightFactor = 0.75
+EdgeOverscan = 8.0

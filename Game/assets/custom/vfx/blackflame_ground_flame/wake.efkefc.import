@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://bmgcxe8v1bwvi"
+path="res://.godot/imported/wake.efkefc-d401001016ebbf89520ad84b219ae5d2.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/blackflame_ground_flame/wake.efkefc"
+dest_files=["res://.godot/imported/wake.efkefc-d401001016ebbf89520ad84b219ae5d2.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

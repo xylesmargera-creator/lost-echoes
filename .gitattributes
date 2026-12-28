@@ -1,0 +1,11 @@
+# Preserve the exported game files byte for byte, including Godot import metadata.
+* -text
+
+# Store large binaries separately from the Git history.
+*.exe filter=lfs diff=lfs merge=lfs -text
+*.ctex filter=lfs diff=lfs merge=lfs -text
+*.fontdata filter=lfs diff=lfs merge=lfs -text
+*.ogv filter=lfs diff=lfs merge=lfs -text
+*.bank filter=lfs diff=lfs merge=lfs -text
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+*.mp3str filter=lfs diff=lfs merge=lfs -text

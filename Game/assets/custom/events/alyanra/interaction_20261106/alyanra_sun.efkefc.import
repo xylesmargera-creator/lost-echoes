@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://df1eejb1j0abw"
+path="res://.godot/imported/alyanra_sun.efkefc-caa4cdd2a3e66d19128d2d7fee5c611d.res"
+
+[deps]
+
+source_file="res://assets/custom/events/alyanra/interaction_20261106/alyanra_sun.efkefc"
+dest_files=["res://.godot/imported/alyanra_sun.efkefc-caa4cdd2a3e66d19128d2d7fee5c611d.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

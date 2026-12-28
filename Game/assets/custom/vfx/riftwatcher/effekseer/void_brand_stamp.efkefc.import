@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://37jhho7q0rfx"
+path="res://.godot/imported/void_brand_stamp.efkefc-5965c2d044cb5e350815f51d7e903778.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/riftwatcher/effekseer/void_brand_stamp.efkefc"
+dest_files=["res://.godot/imported/void_brand_stamp.efkefc-5965c2d044cb5e350815f51d7e903778.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

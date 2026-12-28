@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://mkghhqlner6d"
+path="res://.godot/imported/crescent_back.efkefc-0c71da0f3ee2c29797d93416d490b6e4.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/nexus_nebula_banks/crescent_back.efkefc"
+dest_files=["res://.godot/imported/crescent_back.efkefc-0c71da0f3ee2c29797d93416d490b6e4.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

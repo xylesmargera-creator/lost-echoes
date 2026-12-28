@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://c8ffi4dnobvqf"
+path="res://.godot/imported/book_emblem.efkefc-cfca16773d2107a09e7bacc80b1b02fa.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/the_unwritten/effekseer/book_emblem.efkefc"
+dest_files=["res://.godot/imported/book_emblem.efkefc-cfca16773d2107a09e7bacc80b1b02fa.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

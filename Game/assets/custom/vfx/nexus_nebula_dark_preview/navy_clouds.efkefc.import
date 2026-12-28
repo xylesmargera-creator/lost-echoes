@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://h0ekqvrs1cb4"
+path="res://.godot/imported/navy_clouds.efkefc-ec985008a898d47371bcf1cf5287d70d.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/nexus_nebula_dark_preview/navy_clouds.efkefc"
+dest_files=["res://.godot/imported/navy_clouds.efkefc-ec985008a898d47371bcf1cf5287d70d.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

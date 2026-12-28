@@ -1,0 +1,55 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://assets/custom/vfx/soul_badges/award.gd" id="1_award"]
+[ext_resource type="Shader" path="res://shaders/custom/soul_badge_light.gdshader" id="2_light"]
+[ext_resource type="Shader" path="res://shaders/custom/soul_badge_emblem.gdshader" id="3_art"]
+[ext_resource type="Script" path="res://assets/custom/vfx/soul_badges/particles.gd" id="4_fx"]
+[ext_resource type="Texture2D" path="res://assets/custom/vfx/abyssal_map_nova/textures/spark.png" id="5_spark"]
+[ext_resource type="Texture2D" path="res://assets/custom/vfx/abyssal_map_nova/textures/soft_light.png" id="6_light"]
+[ext_resource type="Texture2D" path="res://assets/custom/soul_link/bond.png" id="7_bond"]
+[ext_resource type="Texture2D" path="res://assets/custom/soul_link/resonance.png" id="8_resonance"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_light"]
+resource_local_to_scene = true
+shader = ExtResource("2_light")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bond"]
+resource_local_to_scene = true
+shader = ExtResource("3_art")
+shader_parameter/winged = false
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_resonance"]
+resource_local_to_scene = true
+shader = ExtResource("3_art")
+shader_parameter/winged = true
+
+[node name="Badge" type="Control"]
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture_filter = 4
+script = ExtResource("1_award")
+
+[node name="Glow" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_light")
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+
+[node name="Trails" type="Node2D" parent="."]
+position = Vector2(960, 432)
+script = ExtResource("4_fx")
+dot = ExtResource("5_spark")
+glow = ExtResource("6_light")
+
+[node name="Bond" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_bond")
+texture = ExtResource("7_bond")
+
+[node name="Resonance" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_resonance")
+texture = ExtResource("8_resonance")
+
+[node name="Award" type="Control" parent="."]
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2

@@ -1,0 +1,15 @@
+[remap]
+
+importer="effekseer.resource"
+type="Resource"
+uid="uid://1ytbvog4uh7y"
+path="res://.godot/imported/water_shell.efkmodel-c20fdeffd3271aa6aa42a1e152e426e7.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/mai_water_shield/water_shell.efkmodel"
+dest_files=["res://.godot/imported/water_shell.efkmodel-c20fdeffd3271aa6aa42a1e152e426e7.res"]
+
+[params]
+
+compress=true

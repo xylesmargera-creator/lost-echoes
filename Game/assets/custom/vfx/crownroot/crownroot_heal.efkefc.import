@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://c4nk84dvombau"
+path="res://.godot/imported/crownroot_heal.efkefc-d3b5ada5f27e62489d6b8465b4e7629b.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/crownroot/crownroot_heal.efkefc"
+dest_files=["res://.godot/imported/crownroot_heal.efkefc-d3b5ada5f27e62489d6b8465b4e7629b.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

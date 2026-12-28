@@ -1,0 +1,36 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/custom/environments/last_encore/last_encore_platform.png" id="deck"]
+[ext_resource type="Texture2D" path="res://assets/custom/environments/last_encore/last_encore_foreground.png" id="crowd"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/NCombatPlatformLayer.cs" id="layer"]
+[ext_resource type="Shader" path="res://shaders/custom/scenery_cutout.gdshader" id="cutout"]
+[ext_resource type="Script" path="res://scenes/backgrounds/last_encore_encounter/last_encore_stage.gd" id="stage"]
+
+[sub_resource type="ShaderMaterial" id="original_colors"]
+shader = ExtResource("cutout")
+shader_parameter/silhouette = false
+
+[node name="LastEncoreForeground" type="Control"]
+mouse_filter = 2
+script = ExtResource("stage")
+
+[node name="SpeakerDeck" type="TextureRect" parent="."]
+material = SubResource("original_colors")
+mouse_filter = 2
+texture = ExtResource("deck")
+texture_filter = 4
+expand_mode = 1
+script = ExtResource("layer")
+SurfaceRatio = 0.581296493
+EdgeOverscan = 8.0
+
+[node name="Fans" type="TextureRect" parent="."]
+material = SubResource("original_colors")
+mouse_filter = 2
+texture = ExtResource("crowd")
+texture_filter = 4
+expand_mode = 1
+script = ExtResource("layer")
+BottomAnchored = true
+HeightFactor = 0.75
+EdgeOverscan = 8.0

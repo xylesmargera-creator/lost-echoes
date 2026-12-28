@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://b1pwixvmmxlag"
+path="res://.godot/imported/void_brand_crumble.efkefc-d15b7147bda3eb1311d720470a18bd99.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/riftwatcher/effekseer/void_brand_crumble.efkefc"
+dest_files=["res://.godot/imported/void_brand_crumble.efkefc-d15b7147bda3eb1311d720470a18bd99.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

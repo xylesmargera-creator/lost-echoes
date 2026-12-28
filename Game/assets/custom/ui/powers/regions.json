@@ -1,0 +1,918 @@
+{
+  "safeguard": [134, 43, 985, 1184],
+  "crystal_echo": [55, 58, 1148, 1154],
+  "soul_reprise": [160, 81, 934, 1101],
+  "soul_crystal": [166, 29, 958, 1195],
+  "tidal_echo": [179, 258, 1199, 549], 
+  "gale": [
+    243,
+    190,
+    1093,
+    658
+  ],
+  "moss_grasp": [
+    122,
+    104,
+    1014,
+    1044
+  ],
+  "spiked_shards": [
+    97,
+    108,
+    1054,
+    1068
+  ],
+  "open_maw": [
+    79,
+    82,
+    1197,
+    1048
+  ],
+  "mirror_guard": [
+    89,
+    42,
+    1356,
+    931
+  ],
+  "frail": [
+    169,
+    41,
+    916,
+    1173
+  ],
+  "retaliate": [
+    210,
+    134,
+    859,
+    961
+  ],
+  "ignite": [
+    33,
+    86,
+    1183,
+    1144
+  ],
+  "blind": [
+    118,
+    82,
+    1074,
+    1078
+  ],
+  "diarite_fervor": [
+    138,
+    70,
+    1050,
+    1131
+  ],
+  "diarite_plating": [
+    143,
+    48,
+    1064,
+    1034
+  ],
+  "momentum": [
+    205,
+    175,
+    959,
+    890
+  ],
+  "searing_shell": [
+    136,
+    202,
+    1008,
+    892
+  ],
+  "echo_strength": [
+    142,
+    30,
+    1023,
+    1155
+  ],
+  "weakness": [
+    168,
+    202,
+    932,
+    878
+  ],
+  "page_reprisal": [
+    169,
+    153,
+    962,
+    975
+  ],
+  "sealed_hand": [
+    147,
+    126,
+    1075,
+    1013
+  ],
+  "bookward": [
+    177,
+    177,
+    933,
+    891
+  ],
+  "spore_rot": [
+    85,
+    131,
+    1065,
+    1014
+  ],
+  "sporeguard": [
+    174,
+    219,
+    941,
+    800
+  ],
+  "heat": [
+    125,
+    19,
+    1024,
+    1192
+  ],
+  "banked_heat": [
+    239,
+    153,
+    812,
+    961
+  ],
+  "root_bastion": [
+    62,
+    119,
+    1132,
+    998
+  ],
+  "prism_red": [
+    98,
+    28,
+    1120,
+    1116
+  ],
+  "prism_blue": [
+    224,
+    134,
+    835,
+    965
+  ],
+  "prism_yellow": [
+    183,
+    120,
+    889,
+    1008
+  ],
+  "prism_ward": [
+    177,
+    118,
+    900,
+    995
+  ],
+  "crystal_reserve": [
+    170,
+    87,
+    974,
+    1039
+  ],
+  "gorged_force": [
+    221,
+    103,
+    887,
+    1000
+  ],
+  "lingering_spores": [
+    95,
+    165,
+    1065,
+    932
+  ],
+  "lantern_intangible": [
+    119,
+    123,
+    1136,
+    897
+  ],
+  "execution_warning": [
+    64,
+    53,
+    1203,
+    1094
+  ],
+  "bleeding": [
+    293,
+    75,
+    734,
+    1037
+  ],
+  "attack_interdict": [
+    104,
+    90,
+    1087,
+    1070
+  ],
+  "skill_interdict": [
+    120,
+    103,
+    1048,
+    1073
+  ],
+  "falling_crown": [
+    190,
+    48,
+    923,
+    1076
+  ],
+  "root_nursery": [
+    75,
+    88,
+    1132,
+    1067
+  ],
+  "mourning_pollen": [
+    157,
+    55,
+    966,
+    1116
+  ],
+  "ruinfall": [
+    177,
+    72,
+    928,
+    1110
+  ],
+  "shaken": [
+    277,
+    266,
+    744,
+    754
+  ],
+  "diarite_volley": [
+    94,
+    151,
+    1076,
+    960
+  ],
+  "energy_debt": [
+    207,
+    55,
+    921,
+    1149
+  ],
+  "block_debt": [
+    167,
+    83,
+    983,
+    1085
+  ],
+  "card_block_lock": [
+    165,
+    46,
+    956,
+    1170
+  ],
+  "toxic_exhaust": [
+    143,
+    129,
+    983,
+    975
+  ],
+  "reaching_root": [
+    59,
+    31,
+    1162,
+    1182
+  ],
+  "sap_renewal": [
+    189,
+    141,
+    944,
+    1007
+  ],
+  "glowcap_poison": [
+    54,
+    184,
+    1165,
+    953
+  ],
+  "glass_laser_charge": [
+    79,
+    43,
+    1126,
+    1118
+  ],
+  "glass_mirror_carapace": [
+    110,
+    86,
+    1149,
+    1063
+  ],
+  "fractured_vitality": [
+    201,
+    269,
+    852,
+    736
+  ],
+  "glass_piercing_pincers": [
+    37,
+    23,
+    1201,
+    1231
+  ],
+  "antler_charge_counter": [
+    94,
+    49,
+    1128,
+    1169
+  ],
+  "shardbound_reflection": [
+    53,
+    53,
+    1157,
+    1147
+  ],
+  "erratic_ink": [
+    184,
+    151,
+    927,
+    969
+  ],
+  "crystal_bracing": [
+    121,
+    47,
+    1088,
+    1130
+  ],
+  "disturbed_spores": [
+    38,
+    70,
+    1260,
+    1064
+  ],
+  "hound_release": [
+    86,
+    49,
+    1190,
+    1069
+  ],
+  "cart_interrupt": [
+    82,
+    146,
+    1092,
+    960
+  ],
+  "molten_fangs": [
+    172,
+    209,
+    910,
+    835
+  ],
+  "scorching_incense": [
+    205,
+    89,
+    944,
+    1089
+  ],
+  "dawnwing_guard": [
+    118,
+    34,
+    1066,
+    1155
+  ],
+  "sunburn": [
+    26,
+    18,
+    1178,
+    1203
+  ],
+  "sun_sworn_sacrifice": [
+    34,
+    45,
+    1176,
+    1127
+  ],
+  "sun_sworn_radiance": [
+    29,
+    24,
+    1217,
+    1142
+  ],
+  "seraph_healing_mirror": [
+    97,
+    18,
+    1092,
+    1162
+  ],
+  "seraph_stolen_light": [
+    54,
+    27,
+    1174,
+    1156
+  ],
+  "seraph_wave_counter": [
+    27,
+    50,
+    1199,
+    1145
+  ],
+  "seraph_ray_counter": [
+    76,
+    26,
+    1155,
+    1201
+  ],
+  "vulnerable": [
+    124,
+    49,
+    1039,
+    1152
+  ],
+  "boon_keen_edge": [
+    119,
+    41,
+    1085,
+    1139
+  ],
+  "boon_steadfast_guard": [
+    186,
+    129,
+    1001,
+    995
+  ],
+  "affliction_blunted_strikes": [
+    156,
+    55,
+    1087,
+    1034
+  ],
+  "affliction_faltering_guard": [
+    203,
+    119,
+    909,
+    998
+  ],
+  "affliction_exhaustion_toll": [
+    128,
+    48,
+    1028,
+    1149
+  ],
+  "boon_second_current": [
+    87,
+    119,
+    1133,
+    999
+  ],
+  "boon_fracture_screen": [
+    97,
+    179,
+    1054,
+    900
+  ],
+  "affliction_fading_memory": [
+    153,
+    100,
+    1081,
+    925
+  ],
+  "affliction_hesitant_start": [
+    318,
+    52,
+    733,
+    1068
+  ],
+  "affliction_brittle_shell": [
+    114,
+    32,
+    1037,
+    1186
+  ],
+  "affliction_thin_veil": [
+    132,
+    63,
+    999,
+    1128
+  ],
+  "folded_guard": [
+    161,
+    134,
+    990,
+    934
+  ],
+  "borrowed_time": [
+    76,
+    12,
+    1012,
+    1171
+  ],
+  "burnt": [
+    275,
+    159,
+    679,
+    977
+  ],
+  "fire_wall_guard": [
+    160,
+    53,
+    1007,
+    1163
+  ],
+  "vanishing_grin": [
+    155,
+    191,
+    993,
+    854
+  ],
+  "which_way": [
+    201,
+    242,
+    852,
+    785
+  ],
+  "giant_key_counter": [
+    345,
+    102,
+    823,
+    825
+  ],
+  "queen_court_guard": [
+    46,
+    25,
+    1443,
+    991
+  ],
+  "queen_rule_skill": [
+    167,
+    90,
+    1054,
+    955
+  ],
+  "queen_rule_draw": [
+    297,
+    15,
+    972,
+    940
+  ],
+  "queen_rule_attack": [
+    80,
+    47,
+    1168,
+    1095
+  ],
+  "queen_royal_empower": [
+    407,
+    11,
+    714,
+    997
+  ],
+  "queen_royal_ward": [
+    165,
+    36,
+    999,
+    1164
+  ],
+  "queen_card_exchange": [
+    152,
+    115,
+    1251,
+    761
+  ],
+  "queen_exchange_empower": [
+    183,
+    16,
+    956,
+    1179
+  ],
+  "queen_card_shuffle": [
+    90,
+    55,
+    1143,
+    1090
+  ],
+  "unwritten_edict": [
+    45,
+    82,
+    1226,
+    1066
+  ],
+  "unwritten_revision": [
+    97,
+    93,
+    1101,
+    1054
+  ],
+  "scorch": [
+    412,
+    68,
+    698,
+    851
+  ],
+  "clawstalker_brace": [
+    182,
+    75,
+    1166,
+    879
+  ],
+  "clawstalker_crush_warning": [
+    360,
+    131,
+    818,
+    762
+  ],
+  "aerial": [
+    155,
+    137,
+    916,
+    957
+  ],
+  "updraft": [
+    21,
+    33,
+    1221,
+    1203
+  ],
+  "abyssal_flurry": [
+    40,
+    125,
+    1187,
+    938
+  ],
+  "abyssal_laser": [
+    18,
+    30,
+    1516,
+    983
+  ],
+  "abyssal_slam": [
+    100,
+    25,
+    1112,
+    1213
+  ],
+  "luminaria_eye": [
+    171,
+    4,
+    954,
+    1201
+  ],
+  "abyssal_guard": [
+    0,
+    35,
+    1206,
+    1219
+  ],
+  "abyssal_back_attack": [
+    237,
+    66,
+    1297,
+    758
+  ],
+  "abyssal_surrounded": [
+    42,
+    172,
+    1170,
+    916
+  ],
+  "drone_piercing_warning": [
+    197,
+    207,
+    927,
+    833
+  ],
+  "echelon_laser_counter": [
+    180,
+    188,
+    1204,
+    660
+  ],
+  "echelon_block_erosion": [
+    157,
+    75,
+    946,
+    1032
+  ],
+  "echelon_specter_overload": [
+    80,
+    76,
+    1110,
+    1145
+  ],
+  "spectre_hunt_mark": [
+    102,
+    71,
+    1045,
+    1145
+  ],
+  "spectre_hunt_guard": [
+    120,
+    116,
+    1011,
+    1048
+  ],
+  "spectre_ambush_counter": [
+    169,
+    262,
+    939,
+    769
+  ],
+  "off_balance": [
+    169,
+    124,
+    930,
+    1009
+  ],
+  "ruler_slash_counter": [
+    173,
+    224,
+    953,
+    815
+  ],
+  "ruler_binding": [
+    203,
+    47,
+    851,
+    1167
+  ],
+  "ruler_thrust_counter": [
+    220,
+    145,
+    1005,
+    903
+  ],
+  "ruler_vitality_curse": [
+    156,
+    285,
+    926,
+    727
+  ],
+  "ruler_bulwark": [
+    231,
+    186,
+    777,
+    887
+  ],
+  "blood_tithe": [
+    125,
+    120,
+    1033,
+    1058
+  ],
+  "shayla_double_wind_20261120": [
+    365,
+    218,
+    806,
+    624
+  ],
+  "blackflame": [
+    246,
+    85,
+    784,
+    1091
+  ],
+  "blackflame_aegis": [
+    213,
+    57,
+    821,
+    1151
+  ],
+  "black_ember": [
+    367,
+    166,
+    486,
+    904
+  ],
+  "blackflame_wave_counter": [
+    159,
+    71,
+    1009,
+    1053
+  ],
+  "blackflame_wave_counter_v2": [
+    69,
+    34,
+    1100,
+    1208
+  ],
+  "blackflame_renewal": [
+    175,
+    102,
+    878,
+    1075
+  ],
+  "crucible_charge": [128, 167, 951, 920],
+  "molten_coating": [175, 151, 903, 973],
+  "molten_blows": [193, 70, 824, 1030],
+  "slagbound": [207, 179, 894, 859],
+  "tempered_armor": [157, 131, 998, 947],
+  "tempered_strike": [168, 83, 928, 1096],
+  "vent_the_blast": [
+    162,
+    114,
+    989,
+    990
+  ],
+  "kilnmarked": [
+    208,
+    87,
+    795,
+    1088
+  ],
+  "overpressure": [
+    96,
+    57,
+    1117,
+    1112
+  ],
+  "riftwatcher_mark": [88, 27, 1111, 1202],
+  "drench": [79, 117, 1098, 1018],
+  "tide": [156, 213, 925, 871],
+  "flow": [175, 193, 881, 894],
+  "storm_reprisal": [276, 101, 661, 1039],
+  "lightning_struck": [132, 54, 975, 1163],
+  "stormbreak": [164, 166, 970, 961],
+  "thunderclap": [278, 139, 687, 1011],
+  "lightning_field": [178, 146, 877, 897],
+  "lightning_field_v2": [43, 72, 1177, 994],
+  "blackshock": [199, 52, 914, 1159],
+  "fractured": [17, 316, 1223, 677],
+  "reflection_fracture": [209, 33, 833, 1182],
+  "dawn_imprint": [256, 87, 802, 1008],
+  "stolen_shot": [84, 9, 1054, 1237],
+  "mascot_enraged": [
+    58,
+    89,
+    1141,
+    1116
+  ],
+  "crew_cover": [
+    126,
+    35,
+    1001,
+    1205
+  ],
+  "love_and_devotion": [
+    36,
+    86,
+    1182,
+    1120
+  ],
+  "passionate_cheer": [
+    16,
+    15,
+    1225,
+    1230
+  ],
+  "lyra_solo_performance": [
+    0,
+    12,
+    1224,
+    1242
+  ],
+  "lyra_perfect_duet": [
+    40,
+    19,
+    1200,
+    1215
+  ],
+  "lyra_hold_the_note": [
+    43,
+    46,
+    1162,
+    1208
+  ],
+  "lyra_acoustic_performance": [
+    26,
+    27,
+    1202,
+    1227
+  ],
+  "lyra_expensive_taste": [
+    0,
+    8,
+    1254,
+    1246
+  ],
+  "lyra_clean_performance": [
+    0,
+    0,
+    1251,
+    1254
+  ],
+  "lyra_freestyle": [
+    9,
+    0,
+    1235,
+    1254
+  ],
+  "lyra_grand_gesture": [
+    0,
+    55,
+    1242,
+    1166
+  ],
+  "lyra_roses": [
+    104,
+    178,
+    1044,
+    938
+  ],
+  "lyra_enraged": [141, 11, 997, 1152],
+  "oblivion_edge": [141, 57, 994, 1172]
+}

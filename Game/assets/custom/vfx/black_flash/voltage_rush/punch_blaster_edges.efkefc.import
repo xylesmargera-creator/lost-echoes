@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://0axle0bl4sae"
+path="res://.godot/imported/punch_blaster_edges.efkefc-20cc523d7b8998dc328df771ca1c4983.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_flash/voltage_rush/punch_blaster_edges.efkefc"
+dest_files=["res://.godot/imported/punch_blaster_edges.efkefc-20cc523d7b8998dc328df771ca1c4983.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

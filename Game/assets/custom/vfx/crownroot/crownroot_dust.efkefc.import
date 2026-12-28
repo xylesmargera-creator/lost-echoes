@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://dn42tmhdhdleu"
+path="res://.godot/imported/crownroot_dust.efkefc-d3097f1867fe748eb51256349f090389.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/crownroot/crownroot_dust.efkefc"
+dest_files=["res://.godot/imported/crownroot_dust.efkefc-d3097f1867fe748eb51256349f090389.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

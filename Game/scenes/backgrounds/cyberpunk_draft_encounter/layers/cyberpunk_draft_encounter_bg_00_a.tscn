@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/custom/environments/cyberpunk_draft/cyberpunk_distance_connected_v2.png" id="1"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/NCombatSceneryLayer.cs" id="2"]
+
+[node name="CyberpunkDistance" type="TextureRect"]
+mouse_filter = 2
+texture = ExtResource("1")
+expand_mode = 1
+script = ExtResource("2")

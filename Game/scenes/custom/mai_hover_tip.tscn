@@ -1,0 +1,104 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="FontVariation" path="res://themes/kreon_bold_glyph_space_one.tres" id="1_bold"]
+[ext_resource type="FontVariation" path="res://themes/kreon_regular_glyph_space_one.tres" id="2_regular"]
+[ext_resource type="Script" path="res://addons/mega_text/MegaLabel.cs" id="3_label"]
+[ext_resource type="Script" path="res://addons/mega_text/MegaRichTextLabel.cs" id="4_rich"]
+
+[sub_resource type="StyleBoxFlat" id="Style_panel"]
+bg_color = Color(0.045, 0.061, 0.12, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.42, 0.45, 0.77, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_left = 8
+corner_radius_bottom_right = 8
+shadow_color = Color(0.012, 0.016, 0.04, 0.6)
+shadow_size = 9
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxLine" id="Style_divider"]
+color = Color(0.39, 0.47, 0.72, 0.65)
+thickness = 1
+
+[sub_resource type="StyleBoxFlat" id="Style_inset"]
+bg_color = Color(0.08, 0.095, 0.18, 0.65)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_left = 5
+corner_radius_bottom_right = 5
+
+[sub_resource type="StyleBoxEmpty" id="Style_empty"]
+
+[node name="HoverTip" type="MarginContainer"]
+custom_minimum_size = Vector2(360, 0)
+mouse_filter = 2
+
+[node name="Bg" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Style_panel")
+
+[node name="Padding" type="MarginContainer" parent="Bg"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="Content" type="VBoxContainer" parent="Bg/Padding"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Heading" type="HBoxContainer" parent="Bg/Padding/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Bg/Padding/Content/Heading"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_fonts/font = ExtResource("1_bold")
+theme_override_font_sizes/font_size = 25
+theme_override_colors/font_color = Color(0.88, 0.85, 1, 1)
+text = "Card description"
+script = ExtResource("3_label")
+AutoSizeEnabled = false
+
+[node name="Icon" type="TextureRect" parent="Bg/Padding/Content/Heading"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(26, 26)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Divider" type="HSeparator" parent="Bg/Padding/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/separator = SubResource("Style_divider")
+
+[node name="Description" type="RichTextLabel" parent="Bg/Padding/Content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(316, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("2_regular")
+theme_override_fonts/bold_font = ExtResource("1_bold")
+theme_override_font_sizes/normal_font_size = 23
+theme_override_font_sizes/bold_font_size = 23
+theme_override_colors/default_color = Color(0.91, 0.93, 0.99, 1)
+theme_override_constants/line_separation = 3
+bbcode_enabled = true
+fit_content = true
+text = "Effect description"
+script = ExtResource("4_rich")
+AutoSizeEnabled = false

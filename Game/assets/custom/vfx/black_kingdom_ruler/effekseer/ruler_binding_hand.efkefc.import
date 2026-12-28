@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://goijp0gc5ogy"
+path="res://.godot/imported/ruler_binding_hand.efkefc-63db76e13fd1b9e5ac85aec433eeb781.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_kingdom_ruler/effekseer/ruler_binding_hand.efkefc"
+dest_files=["res://.godot/imported/ruler_binding_hand.efkefc-63db76e13fd1b9e5ac85aec433eeb781.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

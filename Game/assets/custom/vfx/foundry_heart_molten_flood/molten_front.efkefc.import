@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://b57spthlxc7t7"
+path="res://.godot/imported/molten_front.efkefc-76e3fe29a917db98c66af42febe60485.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/foundry_heart_molten_flood/molten_front.efkefc"
+dest_files=["res://.godot/imported/molten_front.efkefc-76e3fe29a917db98c66af42febe60485.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

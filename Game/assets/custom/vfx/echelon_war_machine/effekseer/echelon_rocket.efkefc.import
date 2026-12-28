@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://bdl8fe4khadqj"
+path="res://.godot/imported/echelon_rocket.efkefc-5bb8eb9f48f3b313adf274e5a6b46415.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/echelon_war_machine/effekseer/echelon_rocket.efkefc"
+dest_files=["res://.godot/imported/echelon_rocket.efkefc-5bb8eb9f48f3b313adf274e5a6b46415.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

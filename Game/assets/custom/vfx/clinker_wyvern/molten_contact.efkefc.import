@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://cvh1mf2o0ckr4"
+path="res://.godot/imported/molten_contact.efkefc-8e681051e2f314a9d67a4d432634c35e.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/clinker_wyvern/molten_contact.efkefc"
+dest_files=["res://.godot/imported/molten_contact.efkefc-8e681051e2f314a9d67a4d432634c35e.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://bgpnkr3wo7bd2"
+path="res://.godot/imported/sunflare_arc.efkefc-53e45ff448dfa8f8eb5478dc4aa9be67.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/first_seraph/effekseer/sunflare_arc.efkefc"
+dest_files=["res://.godot/imported/sunflare_arc.efkefc-53e45ff448dfa8f8eb5478dc4aa9be67.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

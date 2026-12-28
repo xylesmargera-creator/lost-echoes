@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://assets/custom/vfx/treasure_rewards/presentation.gd" id="1"]
+
+[node name="TreasureEffects" type="Node2D"]
+script = ExtResource("1")

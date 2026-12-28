@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://ddjtx2nns5fht"
+path="res://.godot/imported/punch_dark_blaster.efkefc-c6e94c40e75ce5d7a90cffa8b7734473.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_flash/voltage_rush/punch_dark_blaster.efkefc"
+dest_files=["res://.godot/imported/punch_dark_blaster.efkefc-c6e94c40e75ce5d7a90cffa8b7734473.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

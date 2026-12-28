@@ -1,0 +1,15 @@
+[remap]
+
+importer="effekseer.resource"
+type="Resource"
+uid="uid://dhkgdasn5png6"
+path="res://.godot/imported/water_current.efkmodel-1b5fba450bb852a72010ad9203f91d9e.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/mai_water_shield/water_current.efkmodel"
+dest_files=["res://.godot/imported/water_current.efkmodel-1b5fba450bb852a72010ad9203f91d9e.res"]
+
+[params]
+
+compress=true

@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://c55f1a0iianvu"
+path="res://.godot/imported/void_brand_stare.efkefc-5b39c2c4d9e6a9c235b5ee61acd372a7.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/riftwatcher/effekseer/void_brand_stare.efkefc"
+dest_files=["res://.godot/imported/void_brand_stare.efkefc-5b39c2c4d9e6a9c235b5ee61acd372a7.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

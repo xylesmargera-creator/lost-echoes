@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://c7bqkypmat68g"
+path="res://.godot/imported/echelon_beam.efkefc-0b0f2e42dc45d2d8f53ac59825a361b9.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/echelon_war_machine/effekseer/echelon_beam.efkefc"
+dest_files=["res://.godot/imported/echelon_beam.efkefc-0b0f2e42dc45d2d8f53ac59825a361b9.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

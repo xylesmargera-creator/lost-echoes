@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://n7unht8wd5dg"
+path="res://.godot/imported/break_spray.efkefc-84bb06d9a5e7d96cd04b844ef512da87.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/mai_water_shield_refraction/break_spray.efkefc"
+dest_files=["res://.godot/imported/break_spray.efkefc-84bb06d9a5e7d96cd04b844ef512da87.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

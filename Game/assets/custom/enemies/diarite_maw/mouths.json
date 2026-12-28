@@ -1,0 +1,104 @@
+{
+  "diarite_maw_idle": [
+    384.4,
+    621.81,
+    954.8,
+    291.87
+  ],
+  "diarite_maw_attack_1": [
+    396.8,
+    558.36,
+    942.4,
+    304.56
+  ],
+  "diarite_maw_hurt": [
+    434.0,
+    507.6,
+    954.8,
+    279.18
+  ],
+  "diarite_maw_special_1": [
+    520,
+    1354,
+    520,
+    870
+  ],
+  "diarite_maw_special_2": [
+    520,
+    1380,
+    520,
+    870
+  ],
+  "diarite_maw_burrow_1": [
+    614.4,
+    788.48,
+    1121.28,
+    215.04
+  ],
+  "diarite_maw_shard_cast_1": [
+    505,
+    642,
+    1105.92,
+    215.04
+  ],
+  "diarite_maw_shard_cast_2": [
+    298,
+    636,
+    1075.2,
+    204.8
+  ],
+  "diarite_maw_shard_cast_3": [
+    290,
+    482,
+    1121.28,
+    204.8
+  ],
+  "diarite_maw_eruption_rise": [
+    512,
+    322,
+    512.0,
+    276.48
+  ],
+  "diarite_maw_eruption_impact": [
+    495,
+    328,
+    491.5,
+    288.0
+  ],
+  "diarite_maw_flash_cast_1": [
+    334.8,
+    888.3,
+    843.2,
+    279.18
+  ],
+  "diarite_maw_flash_cast_2": [
+    372.0,
+    609.12,
+    868.0,
+    279.18
+  ],
+  "diarite_maw_flash_cast_3": [
+    421.6,
+    545.67,
+    868.0,
+    228.42
+  ],
+  "diarite_maw_attack_contact": [
+    430.08,
+    573.44,
+    1136.64,
+    225.28
+  ],
+  "diarite_maw_death_1": [
+    368.64,
+    706.56,
+    1044.48,
+    225.28
+  ],
+  "diarite_maw_death_2": [
+    414.72,
+    778.24,
+    1029.12,
+    225.28
+  ]
+}

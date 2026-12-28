@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://bh5fveos1kvio"
+path="res://.godot/imported/fireball_wake.efkefc-5a2b15925083df22232f9f2e26448996.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/foundry_heart_fireball/fireball_wake.efkefc"
+dest_files=["res://.godot/imported/fireball_wake.efkefc-5a2b15925083df22232f9f2e26448996.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

@@ -1,0 +1,6 @@
+{
+  "FIRE_STRIKE.title": "Fire Strike",
+  "FIRE_STRIKE.description": "Deal {Damage:diff()} damage. Apply {Ignite:diff()} [gold]Ignite[/gold].",
+  "FIRE_WALL.title": "Fire Wall",
+  "FIRE_WALL.description": "Gain {Block:diff()} [gold]Block[/gold]. Until your next turn, apply {Ignite:diff()} [gold]Ignite[/gold] to enemies that hit you with Attacks."
+}

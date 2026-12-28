@@ -1,0 +1,257 @@
+[
+  {
+    "Id": "mai",
+    "OpeningFilm": "res://assets/custom/intro/mai.ogv",
+    "Name": "Mai",
+    "Theme": "Fire",
+    "Color": "f59969",
+    "PortraitRegion": [
+      0.085,
+      0,
+      0.83,
+      0.83
+    ],
+    "ArtworkCenter": 0.735,
+    "ImpactAnchors": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.515,
+        0.5
+      ]
+    ],
+    "AttackTimeScale": 1,
+    "Wallpaper": "res://assets/custom/characters/mai/selector_wallpaper.png",
+    "Portrait": "res://assets/custom/ui/top_bar/mai_portrait.png",
+    "Visuals": "res://scenes/custom/mai_visuals.tscn",
+    "Idle": "res://assets/mai_preview/mai/idle_01.png",
+    "Animations": {
+      "idle": [
+        "res://assets/mai_preview/mai/idle_01.png",
+        "res://assets/mai_preview/mai/idle_02.png",
+        "res://assets/mai_preview/mai/idle_03.png",
+        "res://assets/mai_preview/mai/idle_04.png",
+        "res://assets/mai_preview/mai/idle_05.png",
+        "res://assets/mai_preview/mai/idle_06.png",
+        "res://assets/mai_preview/mai/idle_07.png",
+        "res://assets/mai_preview/mai/idle_08.png"
+      ],
+      "attack": [
+        "res://assets/mai_preview/mai/attack_01.png",
+        "res://assets/mai_preview/mai/attack_02.png",
+        "res://assets/mai_preview/mai/attack_03.png",
+        "res://assets/mai_preview/mai/attack_04.png",
+        "res://assets/mai_preview/mai/attack_05.png"
+      ],
+      "death": [
+        "res://assets/mai_preview/mai/death_01.png",
+        "res://assets/mai_preview/mai/death_02.png",
+        "res://assets/mai_preview/mai/death_03.png",
+        "res://assets/mai_preview/mai/death_04.png",
+        "res://assets/mai_preview/mai/death_05.png"
+      ],
+      "hit": [
+        "res://assets/mai_preview/mai/hit_01.png"
+      ]
+    },
+    "Impacts": [
+      "res://assets/custom/characters/mai/impacts/01.png",
+      "res://assets/custom/characters/mai/impacts/02.png"
+    ],
+    "Companion": []
+  },
+  {
+    "Id": "shayla",
+    "OpeningFilm": "res://assets/custom/intro/shayla.ogv",
+    "Name": "Shayla",
+    "Theme": "Wind",
+    "Color": "b1eaa4",
+    "PortraitRegion": [
+      0.18,
+      0.09,
+      0.76,
+      0.83
+    ],
+    "ArtworkCenter": 0.745,
+    "ImpactAnchors": [
+      [
+        0.586,
+        0.574
+      ],
+      [
+        0.586,
+        0.574
+      ]
+    ],
+    "AttackTimeScale": 1.35,
+    "Wallpaper": "res://assets/custom/characters/shayla/selector_wallpaper.png",
+    "Portrait": "res://assets/custom/characters/shayla/shayla_hud_portrait_20261107.png",
+    "Visuals": "res://scenes/custom/characters/shayla_visuals.tscn",
+    "Idle": "res://assets/custom/characters/shayla/idle_user_v1/shayla_idle_01.png",
+    "Animations": {
+      "idle": [
+        "res://assets/custom/characters/shayla/idle_user_v1/shayla_idle_01.png",
+        "res://assets/custom/characters/shayla/idle_user_v1/shayla_idle_02.png",
+        "res://assets/custom/characters/shayla/idle_user_v1/shayla_idle_03.png",
+        "res://assets/custom/characters/shayla/idle_user_v1/shayla_idle_04.png",
+        "res://assets/custom/characters/shayla/idle_user_v1/shayla_idle_05.png",
+        "res://assets/custom/characters/shayla/idle_user_v1/shayla_idle_06.png",
+        "res://assets/custom/characters/shayla/idle_user_v1/shayla_idle_07.png",
+        "res://assets/custom/characters/shayla/idle_user_v1/shayla_idle_08.png"
+      ],
+      "attack": [
+        "res://assets/custom/characters/shayla/attack_wind_20261107/shayla_attack_01.png",
+        "res://assets/custom/characters/shayla/attack_wind_20261107/shayla_attack_02.png",
+        "res://assets/custom/characters/shayla/attack_wind_20261107/shayla_attack_03.png",
+        "res://assets/custom/characters/shayla/attack_wind_20261107/shayla_attack_04.png",
+        "res://assets/custom/characters/shayla/attack_wind_20261107/shayla_attack_05.png"
+      ],
+      "death": [
+        "res://assets/custom/characters/shayla/death_fall_v5/shayla_death_01.png",
+        "res://assets/custom/characters/shayla/death_fall_v5/shayla_death_02.png",
+        "res://assets/custom/characters/shayla/death_fall_v5/shayla_death_03.png",
+        "res://assets/custom/characters/shayla/death_fall_v5/shayla_death_04.png",
+        "res://assets/custom/characters/shayla/death_fall_v5/shayla_death_05.png"
+      ],
+      "hit": [
+        "res://assets/custom/characters/shayla/hit/shayla_hit_01.png"
+      ]
+    },
+    "Impacts": [
+      "res://assets/custom/characters/shayla/impacts/01.png",
+      "res://assets/custom/characters/shayla/impacts/02.png"
+    ],
+    "Companion": []
+  },
+  {
+    "Id": "lorel",
+    "Name": "Lorel",
+    "Theme": "Lightning",
+    "Color": "f7dc8b",
+    "PortraitRegion": [
+      0.59,
+      0.025,
+      0.3,
+      0.533
+    ],
+    "ArtworkCenter": 0.74,
+    "ImpactAnchors": [
+      [
+        0.536,
+        0.574
+      ],
+      [
+        0.536,
+        0.574
+      ]
+    ],
+    "AttackTimeScale": 1,
+    "Wallpaper": "res://assets/custom/characters/lorel/selector_wallpaper.png",
+    "Portrait": "res://assets/custom/characters/lorel/selector_wallpaper.png",
+    "Visuals": "res://scenes/custom/characters/lorel_visuals.tscn",
+    "Idle": "res://assets/custom/characters/lorel/idle_user_v2/lorel_idle_01.png",
+    "Animations": {
+      "idle": [
+        "res://assets/custom/characters/lorel/idle_user_v2/lorel_idle_01.png",
+        "res://assets/custom/characters/lorel/idle_user_v2/lorel_idle_02.png",
+        "res://assets/custom/characters/lorel/idle_user_v2/lorel_idle_03.png",
+        "res://assets/custom/characters/lorel/idle_user_v2/lorel_idle_04.png",
+        "res://assets/custom/characters/lorel/idle_user_v2/lorel_idle_05.png",
+        "res://assets/custom/characters/lorel/idle_user_v2/lorel_idle_06.png",
+        "res://assets/custom/characters/lorel/idle_user_v2/lorel_idle_07.png",
+        "res://assets/custom/characters/lorel/idle_user_v2/lorel_idle_08.png"
+      ],
+      "attack": [
+        "res://assets/custom/characters/lorel/attack/lorel_attack_01.png",
+        "res://assets/custom/characters/lorel/attack/lorel_attack_02.png",
+        "res://assets/custom/characters/lorel/attack/lorel_attack_03.png",
+        "res://assets/custom/characters/lorel/attack/lorel_attack_04.png",
+        "res://assets/custom/characters/lorel/attack/lorel_attack_05.png"
+      ],
+      "death": [
+        "res://assets/custom/characters/lorel/death/lorel_death_01.png",
+        "res://assets/custom/characters/lorel/death/lorel_death_02.png",
+        "res://assets/custom/characters/lorel/death/lorel_death_03.png",
+        "res://assets/custom/characters/lorel/death/lorel_death_04.png",
+        "res://assets/custom/characters/lorel/death/lorel_death_05.png"
+      ],
+      "hit": [
+        "res://assets/custom/characters/lorel/hit/lorel_hit_01.png"
+      ]
+    },
+    "Impacts": [
+      "res://assets/custom/characters/lorel/impacts/01.png",
+      "res://assets/custom/characters/lorel/impacts/02.png"
+    ],
+    "Companion": []
+  },
+  {
+    "Id": "user",
+    "Name": "Us'er",
+    "Theme": "Virtual",
+    "Color": "7be1df",
+    "PortraitRegion": [
+      0.59,
+      0.025,
+      0.3,
+      0.533
+    ],
+    "ArtworkCenter": 0.735,
+    "ImpactAnchors": [
+      [
+        0.491,
+        0.491
+      ],
+      [
+        0.5,
+        0.512
+      ]
+    ],
+    "AttackTimeScale": 1.6666666666666667,
+    "Wallpaper": "res://assets/custom/characters/user/selector_wallpaper.png",
+    "Portrait": "res://assets/custom/characters/user/selector_wallpaper.png",
+    "Visuals": "res://scenes/custom/characters/user_visuals.tscn",
+    "Idle": "res://assets/custom/characters/user/idle_user_v1/user_idle_01.png",
+    "Animations": {
+      "idle": [
+        "res://assets/custom/characters/user/idle_user_v1/user_idle_01.png",
+        "res://assets/custom/characters/user/idle_user_v1/user_idle_02.png",
+        "res://assets/custom/characters/user/idle_user_v1/user_idle_03.png",
+        "res://assets/custom/characters/user/idle_user_v1/user_idle_04.png",
+        "res://assets/custom/characters/user/idle_user_v1/user_idle_05.png",
+        "res://assets/custom/characters/user/idle_user_v1/user_idle_06.png",
+        "res://assets/custom/characters/user/idle_user_v1/user_idle_07.png",
+        "res://assets/custom/characters/user/idle_user_v1/user_idle_08.png"
+      ],
+      "attack": [
+        "res://assets/custom/characters/user/attack/user_attack_01.png",
+        "res://assets/custom/characters/user/attack/user_attack_02.png",
+        "res://assets/custom/characters/user/attack/user_attack_03.png",
+        "res://assets/custom/characters/user/attack/user_attack_04.png",
+        "res://assets/custom/characters/user/attack/user_attack_05.png"
+      ],
+      "death": [
+        "res://assets/custom/characters/user/death/user_death_01.png",
+        "res://assets/custom/characters/user/death/user_death_02.png",
+        "res://assets/custom/characters/user/death/user_death_03.png",
+        "res://assets/custom/characters/user/death/user_death_04.png",
+        "res://assets/custom/characters/user/death/user_death_05.png"
+      ],
+      "hit": [
+        "res://assets/custom/characters/user/hit/user_hit_01.png"
+      ]
+    },
+    "Impacts": [
+      "res://assets/custom/characters/user/impacts/01.png",
+      "res://assets/custom/characters/user/impacts/02.png"
+    ],
+    "Companion": [
+      "res://assets/custom/characters/user/pet_idle/user_pet_idle_01.png",
+      "res://assets/custom/characters/user/pet_idle/user_pet_idle_02.png",
+      "res://assets/custom/characters/user/pet_idle/user_pet_idle_03.png",
+      "res://assets/custom/characters/user/pet_idle/user_pet_idle_04.png"
+    ]
+  }
+]

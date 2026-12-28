@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://b0v3mcfenkmdl"
+path="res://.godot/imported/mai_water_shield.efkefc-3f88324bcf9a79e4bfdca8fb80960ffc.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/mai_water_shield/mai_water_shield.efkefc"
+dest_files=["res://.godot/imported/mai_water_shield.efkefc-3f88324bcf9a79e4bfdca8fb80960ffc.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

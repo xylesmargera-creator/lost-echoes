@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://f3ufjabxbs25"
+path="res://.godot/imported/echelon_flash.efkefc-9927802b29e3e432deb14fa41469b60d.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/echelon_war_machine/effekseer/echelon_flash.efkefc"
+dest_files=["res://.godot/imported/echelon_flash.efkefc-9927802b29e3e432deb14fa41469b60d.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

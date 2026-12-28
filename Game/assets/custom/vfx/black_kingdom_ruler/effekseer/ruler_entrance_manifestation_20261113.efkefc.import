@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://dgqjlwtgaowo3"
+path="res://.godot/imported/ruler_entrance_manifestation_20261113.efkefc-4c68a871f49a1e11e348cc0d24c93493.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_kingdom_ruler/effekseer/ruler_entrance_manifestation_20261113.efkefc"
+dest_files=["res://.godot/imported/ruler_entrance_manifestation_20261113.efkefc-4c68a871f49a1e11e348cc0d24c93493.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

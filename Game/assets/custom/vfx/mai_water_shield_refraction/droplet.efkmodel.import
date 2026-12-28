@@ -1,0 +1,15 @@
+[remap]
+
+importer="effekseer.resource"
+type="Resource"
+uid="uid://bxybjll7f3b7b"
+path="res://.godot/imported/droplet.efkmodel-3b171a79fabbe95fb8c4f8eae2d88ee5.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/mai_water_shield_refraction/droplet.efkmodel"
+dest_files=["res://.godot/imported/droplet.efkmodel-3b171a79fabbe95fb8c4f8eae2d88ee5.res"]
+
+[params]
+
+compress=true

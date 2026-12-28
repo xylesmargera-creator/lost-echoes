@@ -1,0 +1,15 @@
+[remap]
+
+importer="effekseer.resource"
+type="Resource"
+uid="uid://g2oi037wot1u"
+path="res://.godot/imported/charcoal_0.efkmodel-2d236c9ad96a52727254a5c87ceafae5.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/nexus_nebula_dark_preview/charcoal_0.efkmodel"
+dest_files=["res://.godot/imported/charcoal_0.efkmodel-2d236c9ad96a52727254a5c87ceafae5.res"]
+
+[params]
+
+compress=true

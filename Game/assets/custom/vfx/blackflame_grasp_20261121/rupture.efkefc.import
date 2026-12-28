@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://hys1smwy1efk"
+path="res://.godot/imported/rupture.efkefc-2bcebc4b6783d0cac9f5ca52fee0ba88.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/blackflame_grasp_20261121/rupture.efkefc"
+dest_files=["res://.godot/imported/rupture.efkefc-2bcebc4b6783d0cac9f5ca52fee0ba88.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

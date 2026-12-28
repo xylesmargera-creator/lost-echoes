@@ -1,0 +1,15 @@
+[remap]
+
+importer="effekseer.resource"
+type="Resource"
+uid="uid://bc6iucdw1ychb"
+path="res://.godot/imported/mote.efkmodel-5a67a6bdcbe7dd3a318ce6d5e876296b.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/nexus_nebula_banks/mote.efkmodel"
+dest_files=["res://.godot/imported/mote.efkmodel-5a67a6bdcbe7dd3a318ce6d5e876296b.res"]
+
+[params]
+
+compress=true

@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://dhbgnbxlho5sf"
+path="res://.godot/imported/echelon_smoke.efkefc-329244aa9d70df511c41c675bba0f4fd.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/echelon_war_machine/effekseer/echelon_smoke.efkefc"
+dest_files=["res://.godot/imported/echelon_smoke.efkefc-329244aa9d70df511c41c675bba0f4fd.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

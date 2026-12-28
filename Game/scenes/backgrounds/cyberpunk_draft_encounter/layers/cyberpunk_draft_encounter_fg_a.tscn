@@ -1,0 +1,38 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/custom/environments/cyberpunk_draft/cyberpunk_ground_broader_20261110.png" id="1"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/NCombatPlatformLayer.cs" id="2"]
+[ext_resource type="Texture2D" path="res://assets/custom/environments/cyberpunk_draft/cyberpunk_foreground.png" id="3"]
+[ext_resource type="Shader" path="res://shaders/custom/scenery_cutout.gdshader" id="4"]
+
+[sub_resource type="ShaderMaterial" id="platform"]
+shader = ExtResource("4")
+shader_parameter/silhouette = false
+
+[sub_resource type="ShaderMaterial" id="foreground"]
+shader = ExtResource("4")
+shader_parameter/silhouette = true
+
+[node name="CyberpunkForeground" type="Control"]
+mouse_filter = 2
+
+[node name="CyberpunkBridge" type="TextureRect" parent="."]
+material = SubResource("platform")
+mouse_filter = 2
+texture = ExtResource("1")
+texture_filter = 2
+expand_mode = 1
+script = ExtResource("2")
+SurfaceRatio = 0.6780021
+EdgeOverscan = 8.0
+
+[node name="CyberpunkNearSilhouette" type="TextureRect" parent="."]
+material = SubResource("foreground")
+mouse_filter = 2
+texture = ExtResource("3")
+texture_filter = 2
+expand_mode = 1
+script = ExtResource("2")
+BottomAnchored = true
+HeightFactor = 0.75
+EdgeOverscan = 8.0

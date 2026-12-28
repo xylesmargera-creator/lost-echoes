@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://bmrwovdbjapjx"
+path="res://.godot/imported/abyssal_eye_pulse.efkefc-6f31ae53e3d5d61dcdfcc0de0ab292a5.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/luminaria_eye/effekseer/abyssal_eye_pulse.efkefc"
+dest_files=["res://.godot/imported/abyssal_eye_pulse.efkefc-6f31ae53e3d5d61dcdfcc0de0ab292a5.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

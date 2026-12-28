@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://dlfwhjxbp7qyd"
+path="res://.godot/imported/soft_aura.efkefc-441ab1ea49f30296cce6bf91e3944426.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/blackflame_cast_aura_soft_20261121/soft_aura.efkefc"
+dest_files=["res://.godot/imported/soft_aura.efkefc-441ab1ea49f30296cce6bf91e3944426.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

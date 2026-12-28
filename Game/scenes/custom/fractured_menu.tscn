@@ -1,0 +1,35 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://src/Core/CustomPreview/NFracturedMenu.cs" id="1_host"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/fractured_menu_domain.gd" id="2_world"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/fractured_menu_break.gd" id="3_break"]
+[ext_resource type="AudioStream" path="res://assets/custom/audio/events/fractured_mirror/crack_contact.wav" id="4_sfx"]
+[ext_resource type="AudioStream" path="res://assets/custom/audio/events/fractured_mirror/crack_fracture.wav" id="5_sfx"]
+[ext_resource type="AudioStream" path="res://assets/custom/audio/events/fractured_mirror/nova_roll.wav" id="6_sfx"]
+[ext_resource type="AudioStream" path="res://assets/custom/audio/events/fractured_mirror/large_pane_shatter_20261120.wav" id="7_sfx"]
+
+[node name="FracturedDomain" type="Node2D"]
+visible = false
+script = ExtResource("1_host")
+
+[node name="World" type="Node2D" parent="."]
+script = ExtResource("2_world")
+
+[node name="Glass" type="Node2D" parent="."]
+script = ExtResource("3_break")
+
+[node name="Contact" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_sfx")
+bus = &"SFX"
+
+[node name="Fracture" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_sfx")
+bus = &"SFX"
+
+[node name="Rumble" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_sfx")
+bus = &"SFX"
+
+[node name="Shatter" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_sfx")
+bus = &"SFX"

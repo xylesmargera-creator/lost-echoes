@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://c3roirnl7ayle"
+path="res://.godot/imported/sky_catch.efkefc-2a764b4a8db3c2b9e1443922c8217333.res"
+
+[deps]
+
+source_file="res://assets/custom/vfx/black_flash/stormbreak/sky_catch.efkefc"
+dest_files=["res://.godot/imported/sky_catch.efkefc-2a764b4a8db3c2b9e1443922c8217333.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

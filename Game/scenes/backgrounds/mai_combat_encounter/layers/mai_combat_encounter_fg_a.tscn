@@ -1,0 +1,38 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/custom/environments/goblin_forest_cel/stone_bridge.png" id="1_texture"]
+[ext_resource type="Script" path="res://src/Core/CustomPreview/NCombatPlatformLayer.cs" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/custom/environments/goblin_forest_cel/foreground_silhouette.png" id="3_bank"]
+[ext_resource type="Shader" path="res://shaders/custom/scenery_cutout.gdshader" id="4_cutout"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bridge"]
+shader = ExtResource("4_cutout")
+shader_parameter/silhouette = false
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_silhouette"]
+shader = ExtResource("4_cutout")
+shader_parameter/silhouette = true
+
+[node name="ForestPlatformForeground" type="Control"]
+mouse_filter = 2
+
+[node name="StoneBridgePlatform" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_bridge")
+mouse_filter = 2
+texture = ExtResource("1_texture")
+texture_filter = 2
+expand_mode = 1
+script = ExtResource("2_script")
+SurfaceRatio = 0.55472901
+EdgeOverscan = 8.0
+
+[node name="NearForestBank" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_silhouette")
+mouse_filter = 2
+texture = ExtResource("3_bank")
+texture_filter = 2
+expand_mode = 1
+script = ExtResource("2_script")
+BottomAnchored = true
+HeightFactor = 0.75
+EdgeOverscan = 8.0
