@@ -1,11 +1,25 @@
 [gd_scene load_steps=6 format=3 uid="uid://ndwy1wbj7rwk"]
 
 [ext_resource type="Script" uid="uid://ft4nggjxatv3" path="res://src/Core/Nodes/GodotExtensions/NSlider.cs" id="1_x8j1o"]
-[ext_resource type="Texture2D" uid="uid://bydu5n4y1b5o" path="res://images/ui/combat/health_bar_bg.png" id="2_ia0fi"]
-[ext_resource type="Texture2D" uid="uid://ta0irxtri5jj" path="res://images/ui/combat/health_bar.png" id="3_5fkxi"]
 [ext_resource type="Texture2D" path="res://images/atlases/ui_atlas.sprites/scrollbar_train_large.tres" id="4_rkiua"]
 
 [sub_resource type="Theme" id="Theme_8ls4l"]
+
+[sub_resource type="StyleBoxFlat" id="SliderBorder"]
+bg_color = Color(0, 0, 0, 0.360784)
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_right = 7
+corner_radius_bottom_left = 7
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="SliderFill"]
+bg_color = Color(0.25, 0.31, 0.32, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+corner_detail = 1
 
 [node name="Slider" type="Range"]
 _import_path = NodePath("")
@@ -79,9 +93,8 @@ allow_greater = false
 allow_lesser = false
 script = ExtResource("1_x8j1o")
 
-[node name="SlideAreaBorder" type="NinePatchRect" parent="."]
-self_modulate = Color(0, 0, 0, 0.360784)
-texture_repeat = 1
+[node name="SlideAreaBorder" type="Panel" parent="."]
+mouse_filter = 2
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
@@ -93,15 +106,10 @@ offset_right = 2.5
 offset_bottom = 7.5
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_ia0fi")
-patch_margin_left = 9
-patch_margin_right = 9
+theme_override_styles/panel = SubResource("SliderBorder")
 
-[node name="SlideAreaFill" type="NinePatchRect" parent="."]
-self_modulate = Color(0.360784, 0.45098, 0.458824, 1)
-clip_children = 2
-texture_filter = 2
-texture_repeat = 1
+[node name="SlideAreaFill" type="Panel" parent="."]
+mouse_filter = 2
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
@@ -111,9 +119,7 @@ offset_top = -5.0
 offset_bottom = 5.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("3_5fkxi")
-patch_margin_left = 6
-patch_margin_right = 6
+theme_override_styles/panel = SubResource("SliderFill")
 
 [node name="Handle" type="Control" parent="."]
 unique_name_in_owner = true
