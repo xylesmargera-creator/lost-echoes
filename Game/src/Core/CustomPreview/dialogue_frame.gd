@@ -2,13 +2,20 @@ extends Node2D
 # A single clock for both panes. Each piece draws in its own host's local
 # coordinates so the portrait clip, layout editor and story interlude still work.
 const SKY = preload("res://shaders/custom/dialogue_sky.gdshader")
-enum Layer { DIALOGUE, SKY_BACK, PORTRAIT_RIM, NAME }
+enum Layer { DIALOGUE, SKY_BACK, PORTRAIT_RIM, NAME, TEXT_SKY }
 var layer := Layer.DIALOGUE
 var host: Control
 var sky: ShaderMaterial
 var back: Node2D
 var rim_layer: Node2D
 var name_layer: Node2D
+var text_field: Node2D
+var lights: Array[Node2D]=[]
+var halos: Array[Node2D]=[]
+var last_size=Vector2.ZERO
+var last_tint=Color.TRANSPARENT
+var last_pulse=-1.
+var last_width=-1.
 var speaker: Label
 var words: RichTextLabel
 var face: TextureRect
@@ -62,7 +69,17 @@ func setup(portrait: Panel, panel: Panel, title: Label, body: RichTextLabel):
     rng.seed=835927
     for i in 121:
         dots.append(Vector4(rng.randf(),rng.randf(),rng.randf_range(.27,1.16),rng.randf_range(.0,TAU)))
-    back.dots=dots
+    # Keep the existing paint order: arcs, constellation, border and glint.
+    text_field=part(self,panel,Layer.TEXT_SKY)
+    text_field.show_behind_parent=true
+    for i in 85:
+        if i%12==1:halos.append(retain(back,draw_halo,10.,true))
+        lights.append(retain(back,draw_point,i,true))
+    for i in range(86,121):
+        lights.append(retain(text_field,draw_point,i,false))
+    var caption_light=retain(name_layer,draw_halo,31.,true)
+    caption_light.position=Vector2(-26,29)
+    halos.append(caption_light)
     set_process(false)
 
 func speak(portrait,editor_open):
@@ -120,14 +137,34 @@ func refresh():
                 var lift=7.*(1.-appear)
                 face.position.y+=lift-face_lift
                 face_lift=lift
-    name_layer.lab_width=speaker.get_theme_font("font").get_string_size(speaker.text,HORIZONTAL_ALIGNMENT_LEFT,-1,speaker.get_theme_font_size("font_size")).x
+    var size=host.size
+    var changed_size=size!=last_size
+    var changed_color=tint!=last_tint
+    var trim_changed=changed_color or pulse!=last_pulse
+    var width=speaker.get_theme_font("font").get_string_size(speaker.text,HORIZONTAL_ALIGNMENT_LEFT,-1,speaker.get_theme_font_size("font_size")).x
+    name_layer.lab_width=width
     for part_node in [self,back,rim_layer,name_layer]:
         part_node.modulate=part_node.host.self_modulate
         part_node.tm=tm
         part_node.pulse=pulse
         part_node.tint=tint
         part_node.blank=blank
-        part_node.queue_redraw()
+    update_lights(changed_size)
+    # The end mark and orbit keep moving between lines. The other trim
+    # only changes during the entrance or a layout/color adjustment.
+    queue_redraw()
+    back.queue_redraw()
+    if trim_changed or rim_layer.host.size!=rim_layer.last_size:
+        rim_layer.last_size=rim_layer.host.size
+        rim_layer.queue_redraw()
+    if trim_changed or width!=last_width:name_layer.queue_redraw()
+    if changed_size or changed_color:
+        text_field.tint=tint
+        text_field.queue_redraw()
+    last_width=width
+    last_size=size
+    last_tint=tint
+    last_pulse=pulse
     for mat in [sky,back.sky]:
         mat.set_shader_parameter("tint",Vector3(tint.r,tint.g,tint.b))
         mat.set_shader_parameter("light",pulse)
@@ -139,12 +176,12 @@ func _draw():
     var bounds=Rect2(Vector2.ZERO,host.size)
     match layer:
         Layer.DIALOGUE:
-            text_sky(bounds)
             rim(bounds,false)
             end_mark(bounds)
         Layer.SKY_BACK:
-            stars(bounds)
             cosmos(bounds)
+        Layer.TEXT_SKY:
+            text_sky(bounds)
         Layer.PORTRAIT_RIM:
             rim(bounds,true)
         Layer.NAME:
@@ -177,11 +214,14 @@ func lamp(center,r,col):
         draw_circle(center,r*f,Color(col,col.a*(.018+.25*pow(1.-f,2))),true,-1,true)
 
 func star(pt,r,c):
+    paint_star(self,pt,r,c)
+
+func paint_star(piece: Node2D,pt,r,c):
     var v=Vector2(0,r)
     var h=Vector2(r*.71,0)
     var a=Vector2(.115,.16)*r
     var b=Vector2(-a.x,a.y)
-    poly([pt-v,pt-b,pt+h,pt+a,pt+v,pt+b,pt-h,pt-a],c)
+    piece.draw_colored_polygon(PackedVector2Array([pt-v,pt-b,pt+h,pt+a,pt+v,pt+b,pt-h,pt-a]),c)
 
 func jewel(pt,w,h,c):
     var x=Vector2(w,0)
@@ -191,20 +231,60 @@ func jewel(pt,w,h,c):
     poly([pt+x,pt+y,pt],c.darkened(.42))
     poly([pt+y,pt-x,pt],c.darkened(.16))
 
-func stars(bounds):
-    draw_set_transform(bounds.position)
+# Retain the antialiased vector commands in internal canvas children.
+# A moving point needs a transform and tint, not a new tessellation.
+func retain(parent: Node2D, paint: Callable, value, behind: bool) -> Node2D:
+    var piece=Node2D.new()
+    piece.show_behind_parent=behind
+    piece.draw.connect(paint.bind(value,piece))
+    parent.add_child(piece,false,Node.INTERNAL_MODE_BACK)
+    return piece
+
+func draw_halo(radius: float, piece: Node2D):
+    for i in 10:
+        var f=1.-i*.096
+        piece.draw_circle(Vector2.ZERO,radius*f,Color(Color.WHITE,.018+.25*pow(1.-f,2)),true,-1,true)
+
+func text_point(i: int) -> Vector2:
+    var d=dots[i]
+    return Vector2(host.size.x-20-348*d.x,19+d.y*(host.size.y-38))
+
+func draw_point(i: int, piece: Node2D):
+    if (i<85 and i%12==1) or (i>=86 and i%10==0):
+        paint_star(piece,Vector2.ZERO,1. if i<85 else 5.1,Color.WHITE)
+    else:
+        piece.draw_circle(Vector2.ZERO,dots[i].z,Color.WHITE,true,-1,true)
+    if i>86:
+        var delta=text_point(i-1)-text_point(i)
+        if delta.length()<97:
+            piece.draw_line(Vector2.ZERO,delta,Color(Color.WHITE,.18),1.,true)
+
+func update_lights(resized: bool):
+    var col=tint.lerp(frost,.64)
+    var span=back.host.size-Vector2(34,28)
+    var halo=0
     for i in 85:
         var z=dots[i]
         var p=Vector2(z.x,fposmod(z.y-tm*(.007+.014*z.z),1.0))
         var intensity=(.53+.46*sin(z.w+tm*z.z*1.35))*smoothstep(.0,.13,min(p.y,1.-p.y))
-        var center=Vector2(17,15)+p*(bounds.size-Vector2(34,28))
-        var col=tint.lerp(frost,.64)
+        var point=lights[i]
+        point.position=Vector2(17,15)+p*span
         if i%12==1:
-            lamp(center,10,Color(tint,.21*intensity))
-            star(center,2.1+3.45*intensity,Color(col,intensity))
+            halos[halo].position=point.position
+            halos[halo].self_modulate=Color(tint,.21*intensity)
+            halo+=1
+            point.scale=Vector2.ONE*(2.1+3.45*intensity)
+            point.self_modulate=Color(col,intensity)
         else:
-            draw_circle(center,z.z,Color(col,intensity*(.63+.24*z.z)),true,-1,true)
-    draw_set_transform(Vector2.ZERO)
+            point.self_modulate=Color(col,intensity*(.63+.24*z.z))
+    halos[halo].self_modulate=Color(tint,.30+pulse*.27)
+    for i in range(86,121):
+        var point=lights[i-1]
+        if resized:
+            point.position=text_point(i)
+            point.queue_redraw()
+        var d=dots[i]
+        point.self_modulate=Color(tint,(.32+.25*sin(tm+d.w))*(1.-d.x))
 
 func cosmos(portrait):
     draw_set_transform(portrait.get_center())
@@ -253,15 +333,6 @@ func text_sky(panel):
     var o=Vector2(w-99,h*.51)
     for radius in [83,90,134,182]:
         draw_arc(o,radius,PI-.38,PI+.44,29,Color(tint,.085),1.,true)
-    var last=Vector2.ZERO
-    for i in range(86,121):
-        var d=dots[i]
-        var p=Vector2(w-20-348*d.x,19+d.y*(h-38))
-        var a=(.32+.25*sin(tm+d.w))*(1.-d.x)
-        if i%10==0:star(p,5.1,Color(tint,a))
-        else:draw_circle(p,d.z,Color(tint,a),true,-1,true)
-        if last!=Vector2.ZERO and last.distance_to(p)<97:wire(p,last,Color(tint,a*.18))
-        last=p
     draw_set_transform(Vector2.ZERO)
 
 # First and last points of each feather leave the picture itself clear.
@@ -322,7 +393,6 @@ func caption():
     draw_set_transform(Vector2(-80,-10))
     var pt=Vector2(54,39)
     var hi=tint.lerp(frost,.53)
-    lamp(pt,31,Color(tint,.30+pulse*.27))
     for sign_ in [-1,1]:
         var x=Vector2(14*sign_,0)
         var y=Vector2(0,20*sign_)
