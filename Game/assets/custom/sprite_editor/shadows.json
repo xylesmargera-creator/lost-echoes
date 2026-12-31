@@ -1,4 +1,17 @@
 {
+  "res://assets/custom/enemies/vinn/art/idle.png": [390, 590, 93, 0.9],
+  "res://assets/custom/enemies/vinn/art/fist_reach.png": [790, 1060, 91, 0.9],
+  "res://assets/custom/enemies/vinn/art/fist_coil.png": [697, 1400, 108, 0.9],
+  "res://assets/custom/enemies/vinn/art/fist_rise.png": [506, 884, 102, 0.90],
+  "res://assets/custom/enemies/vinn/art/fist_brace.png": [619, 1160, 115, 0.92],
+  "res://assets/custom/enemies/vinn/art/fist_kneel.png": [651, 1286, 126, 0.96],
+  "res://assets/custom/enemies/vinn/art/fist_punch.png": [806, 1355, 99, 0.9],
+  "res://assets/custom/enemies/vinn/art/diamond_brace.png": [465, 610, 78, 0.95],
+  "res://assets/custom/enemies/vinn/art/diamond_bend.png": [481, 790, 85, 0.96],
+  "res://assets/custom/enemies/vinn/art/super_release.png": [546, 645, 78, 0.51],
+  "res://assets/custom/enemies/vinn/art/ward_draw.png": [614, 672, 81, 0.92],
+  "res://assets/custom/enemies/vinn/art/ward_compress.png": [514, 1008, 118, 0.94],
+  "res://assets/custom/enemies/vinn/art/ward_unfold.png": [590, 695, 80, 0.92],
   "res://assets/custom/enemies/mossling/mossling_idle.png": [
     652.5,
     917.28,

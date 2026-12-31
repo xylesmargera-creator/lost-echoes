@@ -1,0 +1,52 @@
+[
+  {
+    "speaker": "X",
+    "text": "Arghhh...!",
+    "pose": "distressed"
+  },
+  {
+    "speaker": "P",
+    "text": "Xenis! Are you alright?!",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "I'm beginning to develop a rather personal dislike for that thing.",
+    "pose": "arms_viewer"
+  },
+  {
+    "speaker": "P",
+    "text": "Where are we this time?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...",
+    "pose": "arms_away"
+  },
+  {
+    "speaker": "X",
+    "text": "Somewhere else.",
+    "pose": "composed"
+  },
+  {
+    "speaker": "P",
+    "text": "That's... very helpful.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "You're more than welcome to handle our escape next time!",
+    "pose": "exasperated"
+  },
+  {
+    "speaker": "P",
+    "text": "I'd rather there wasn't a next time...",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...That makes two of us.",
+    "pose": "arms_away"
+  }
+]

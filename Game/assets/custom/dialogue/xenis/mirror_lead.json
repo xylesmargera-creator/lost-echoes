@@ -1,0 +1,207 @@
+[
+  {
+    "speaker": "X",
+    "text": "{player}! Did you see that?!",
+    "pose": "surprised"
+  },
+  {
+    "speaker": "P",
+    "text": "You saw it too?!",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Well... I felt it. What happened out there?",
+    "pose": "alert"
+  },
+  {
+    "speaker": "P",
+    "text": "I found a mirror. A rather enormous, broken mirror, actually.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "A mirror...?",
+    "pose": "thinking"
+  },
+  {
+    "speaker": "P",
+    "text": "Yes. And when I approached it, I couldn't see my reflection.",
+    "pose": ""
+  },
+  {
+    "speaker": "P",
+    "text": "Then, when I touched it, the whole thing shattered. There was someone waiting for me on the other side.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Someone?",
+    "pose": "alert"
+  },
+  {
+    "speaker": "P",
+    "text": "Yes. Unfortunately, they weren't particularly interested in conversation.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Are you alright?",
+    "pose": "concerned"
+  },
+  {
+    "speaker": "P",
+    "text": "I'm fine. Although... I'm not so sure about those Echoes.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Yes... I've been trying to figure out what happened to them.",
+    "pose": "thinking"
+  },
+  {
+    "speaker": "P",
+    "text": "Did you manage to find anything?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Well... Something rather peculiar happened when that wave reached them.",
+    "pose": "pondering"
+  },
+  {
+    "speaker": "X",
+    "text": "For a moment, I thought I could feel new Echoes being born.",
+    "pose": "searching"
+  },
+  {
+    "speaker": "P",
+    "text": "More of them?!",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "That's what I thought, too! But when I tried to reach out to them...",
+    "pose": "alert"
+  },
+  {
+    "speaker": "X",
+    "text": "They were the very same Echoes I was already connected to.",
+    "pose": "pondering"
+  },
+  {
+    "speaker": "P",
+    "text": "...What?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Yes... That was more or less my reaction.",
+    "pose": "arms_away"
+  },
+  {
+    "speaker": "P",
+    "text": "How is that even possible?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "I haven't the faintest idea.",
+    "pose": "arms_away"
+  },
+  {
+    "speaker": "P",
+    "text": "...",
+    "pose": ""
+  },
+  {
+    "speaker": "P",
+    "text": "Wait... You said it felt like new Echoes were being born?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Yes...?",
+    "pose": "alert"
+  },
+  {
+    "speaker": "P",
+    "text": "Then... Whatever that Mirror did to them... Could it have something to do with how the Echoes came into existence in the first place?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...!",
+    "pose": "realization"
+  },
+  {
+    "speaker": "X",
+    "text": "I... hadn't considered that.",
+    "pose": "surprised"
+  },
+  {
+    "speaker": "P",
+    "text": "Do you think it's possible?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Perhaps... Although I wouldn't even know where to begin looking for a connection between the two.",
+    "pose": "thinking"
+  },
+  {
+    "speaker": "P",
+    "text": "Well... We've got quite a few Echoes to start with.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...",
+    "pose": "pondering"
+  },
+  {
+    "speaker": "X",
+    "text": "Heh... That we do.",
+    "pose": "warm"
+  },
+  {
+    "speaker": "P",
+    "text": "I'll head over to one of them. Perhaps whatever happened to it left something behind that might help us.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "And while you do that, I'll see if I can make some sense of what I felt earlier.",
+    "pose": "composed"
+  },
+  {
+    "speaker": "P",
+    "text": "Sounds like a plan!",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Oh, and {player}?",
+    "pose": "warm"
+  },
+  {
+    "speaker": "P",
+    "text": "Hm?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "I believe you may have finally found us that lead I asked you for.",
+    "pose": "warm"
+  },
+  {
+    "speaker": "P",
+    "text": "Took me long enough.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "I'm just glad we have somewhere to start looking.",
+    "pose": "warm"
+  }
+]

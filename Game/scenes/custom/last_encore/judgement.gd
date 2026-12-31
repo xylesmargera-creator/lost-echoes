@@ -37,6 +37,8 @@ var best := 0
 var extra := 0
 var held := 0
 var dropped := 0
+# Off-beat presses are scored separately. Grace Note only protects the combo.
+var clean_finish := true
 var ticks := 0
 var earned := 0
 var possible := 0
@@ -119,10 +121,15 @@ func _sustain(lane: int, release: bool) -> void:
         _mark("Held", 0, 25 * gain * factor[lane])
     elif release:
         active[lane] = -1
+        if time >= duration - 20.0:
+            clean_finish = false
         dropped += 1
         _mark("Dropped", 3)
 
 func _miss(index: int) -> void:
+    # Use the chart onset, not the later frame when the timing window closes.
+    if notes[index][0] >= duration - 20.0:
+        clean_finish = false
     status[index] = 2
     counts[3] += 1
     possible += 100 + 25 * int(notes[index][2])

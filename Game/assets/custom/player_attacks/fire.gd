@@ -62,6 +62,7 @@ func mesh_grid(cols,rows,fn):
 
 func _ready():
  player=get_parent()
+ player.frame_changed.connect(_sync_recovery)
  mask=material(preload("res://assets/custom/player_attacks/mask.gdshader"))
  scale=Vector2.ONE*4.672
  process_priority=500
@@ -112,8 +113,17 @@ func start_cast():
  dt=-1.
  prev=-1
 func S(a,b,p):return smoothstep(a,b,p)
+# Focus can change to recovery after this effect's normal tick. Update the
+# mask and blade with the sprite so they never cut into the new pose.
+func _sync_recovery():
+ if active and prev==3 and player.frame==4:
+  _advance(0.)
+
 func _process(delta):
  if not active:return
+ _advance(delta)
+
+func _advance(delta):
  delta*=rate
  pose=player.frame
  if pose!=prev:

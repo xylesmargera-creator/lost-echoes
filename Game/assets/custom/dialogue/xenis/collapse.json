@@ -1,0 +1,417 @@
+[
+  {
+    "speaker": "X",
+    "text": "...Come on...",
+    "pose": "searching"
+  },
+  {
+    "speaker": "X",
+    "text": "Just one... Any one of them...",
+    "pose": "searching"
+  },
+  {
+    "speaker": "P",
+    "text": "Xenis...?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "{player}?!",
+    "pose": "surprised"
+  },
+  {
+    "speaker": "X",
+    "text": "Oh, thank goodness... Are you alright?!",
+    "pose": "concerned"
+  },
+  {
+    "speaker": "P",
+    "text": "I... I think so...",
+    "pose": ""
+  },
+  {
+    "speaker": "P",
+    "text": "What the hell just happened?!",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Something that I would very much prefer never having to experience again.",
+    "pose": "arms_away"
+  },
+  {
+    "speaker": "P",
+    "text": "That thing... It dragged us into...",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "The Abyssal Void.",
+    "pose": "alert"
+  },
+  {
+    "speaker": "X",
+    "text": "Or, well... it certainly tried to keep us there.",
+    "pose": "composed"
+  },
+  {
+    "speaker": "P",
+    "text": "How did we get out?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "I got us out.",
+    "pose": "arms_viewer"
+  },
+  {
+    "speaker": "P",
+    "text": "You did?!",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "You sound awfully surprised.",
+    "pose": "arms_viewer"
+  },
+  {
+    "speaker": "P",
+    "text": "Well... you did tell me this place was unmovable.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...",
+    "pose": "arms_away"
+  },
+  {
+    "speaker": "P",
+    "text": "Unshakable, too.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Yes, thank you. I remember what I said.",
+    "pose": "arms_viewer"
+  },
+  {
+    "speaker": "P",
+    "text": "...",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Sigh... When that fissure closed behind us, I could still feel the worlds connected to me.",
+    "pose": "thinking"
+  },
+  {
+    "speaker": "P",
+    "text": "...To you?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...",
+    "pose": "alert"
+  },
+  {
+    "speaker": "X",
+    "text": "To the Nexus.",
+    "pose": "composed"
+  },
+  {
+    "speaker": "X",
+    "text": "I used those connections to reach beyond the Abyss. Once I managed to get a hold of the Nether again, I tore an opening into it.",
+    "pose": "determined"
+  },
+  {
+    "speaker": "X",
+    "text": "Getting this entire place through it, while that... thing was still trying to drag us back...",
+    "pose": "distressed"
+  },
+  {
+    "speaker": "X",
+    "text": "Argh... I don't even want to think about it.",
+    "pose": "distressed"
+  },
+  {
+    "speaker": "P",
+    "text": "But you did it! We're back!",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Yes...",
+    "pose": "concerned"
+  },
+  {
+    "speaker": "X",
+    "text": "About that...",
+    "pose": "arms_away"
+  },
+  {
+    "speaker": "P",
+    "text": "...What?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Have a look outside.",
+    "pose": "concerned"
+  },
+  {
+    "speaker": "P",
+    "text": "...",
+    "pose": ""
+  },
+  {
+    "speaker": "P",
+    "text": "Where are they?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...",
+    "pose": "hurt"
+  },
+  {
+    "speaker": "P",
+    "text": "Xenis... Where are all the Echoes?!",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Presumably, right where we left them.",
+    "pose": "composed"
+  },
+  {
+    "speaker": "P",
+    "text": "What...?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "We're the ones who aren't.",
+    "pose": "arms_viewer"
+  },
+  {
+    "speaker": "P",
+    "text": "...",
+    "pose": ""
+  },
+  {
+    "speaker": "P",
+    "text": "You mean...",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "We're still in the Nether. That much I can assure you.",
+    "pose": "composed"
+  },
+  {
+    "speaker": "X",
+    "text": "As for where exactly in the Nether we are...",
+    "pose": "thinking"
+  },
+  {
+    "speaker": "X",
+    "text": "...",
+    "pose": "arms_away"
+  },
+  {
+    "speaker": "P",
+    "text": "You don't know?!",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "I was a little preoccupied with preventing us from being swallowed by an endless abyss!",
+    "pose": "exasperated"
+  },
+  {
+    "speaker": "P",
+    "text": "...",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...Sorry.",
+    "pose": "hurt"
+  },
+  {
+    "speaker": "P",
+    "text": "No... I'm sorry. You saved us.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "I did manage to get us out. I just... couldn't afford to be particularly selective about where.",
+    "pose": "concerned"
+  },
+  {
+    "speaker": "P",
+    "text": "Can't you find your way back?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "I've been trying to reach the Echoes I had connected you to ever since we got here.",
+    "pose": "thinking"
+  },
+  {
+    "speaker": "X",
+    "text": "I can't feel a single one of them nearby.",
+    "pose": "searching"
+  },
+  {
+    "speaker": "P",
+    "text": "Then how do you know they're still there?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Because I know what it feels like when a world ceases to exist.",
+    "pose": "composed"
+  },
+  {
+    "speaker": "X",
+    "text": "...All too well.",
+    "pose": "hurt"
+  },
+  {
+    "speaker": "P",
+    "text": "...",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Believe me, {player}. They're still out there. Somewhere.",
+    "pose": "warm"
+  },
+  {
+    "speaker": "P",
+    "text": "So... What do we do now?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Well, for starters, I need to figure out where we are.",
+    "pose": "thinking"
+  },
+  {
+    "speaker": "X",
+    "text": "And then there's still the matter of—",
+    "pose": "pondering"
+  },
+  {
+    "speaker": "X",
+    "text": "...Hm?",
+    "pose": "realization"
+  },
+  {
+    "speaker": "P",
+    "text": "What is it?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Oh, you've got to be kidding me...",
+    "pose": "arms_away"
+  },
+  {
+    "speaker": "P",
+    "text": "Xenis?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "I can feel something forming nearby.",
+    "pose": "searching"
+  },
+  {
+    "speaker": "P",
+    "text": "An Echo?!",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Yes...",
+    "pose": "composed"
+  },
+  {
+    "speaker": "X",
+    "text": "It would seem that even here, we're not quite far enough away from our troubles.",
+    "pose": "concerned"
+  },
+  {
+    "speaker": "P",
+    "text": "...Or perhaps we're closer to finding out what's causing them.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...",
+    "pose": "pondering"
+  },
+  {
+    "speaker": "X",
+    "text": "Heh... Perhaps.",
+    "pose": "warm"
+  },
+  {
+    "speaker": "P",
+    "text": "Can you connect me to it?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "I should be able to. Give me a little time to get my bearings.",
+    "pose": "composed"
+  },
+  {
+    "speaker": "P",
+    "text": "Of course.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...",
+    "pose": "arms_away"
+  },
+  {
+    "speaker": "X",
+    "text": "You know... There's something incredibly humiliating about all this.",
+    "pose": "thinking"
+  },
+  {
+    "speaker": "P",
+    "text": "Hm?",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "Of all the things I've managed to lose throughout my existence...",
+    "pose": "pondering"
+  },
+  {
+    "speaker": "X",
+    "text": "I never thought I'd manage to get myself lost in the Nether.",
+    "pose": "arms_away"
+  },
+  {
+    "speaker": "P",
+    "text": "Well... At least you know how I felt when I first got here.",
+    "pose": ""
+  },
+  {
+    "speaker": "X",
+    "text": "...",
+    "pose": "alert"
+  },
+  {
+    "speaker": "X",
+    "text": "Heh... I suppose I do.",
+    "pose": "warm"
+  }
+]

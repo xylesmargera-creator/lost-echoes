@@ -10,6 +10,7 @@ var glowtex
 const SAVING=Color("89f7c7")
 var retail=PackedInt32Array()
 var rate=0
+var coupon=0
 var t=0.
 var rows=[]
 var g
@@ -31,7 +32,7 @@ func shown(i):
 	return rows[i].price
 
 func _draw():
-	if rate==0:return
+	if rate==0 and coupon==0:return
 	g=self
 	var p=Vector2(1152,67)
 	var appear=smoothstep(.03,.46,t)
@@ -44,13 +45,18 @@ func _draw():
 		line(start,start+Vector2(152*side,0),a(GOLD,.61),1.6)
 		line(start+Vector2(0,5),start+Vector2(54*side,5),a(GOLD,.58),1.)
 		glint(start+Vector2(116*side*smoothstep(.2,1.3,t),0),3.+4.*(1.-appear),GOLD)
-	words("Merchant's Grace",m-Vector2(51,0),38,face,PEARL,300.)
-	words("-"+str(rate)+"%",m+Vector2(147,0),41,face,SAVING,107.)
+	if coupon:
+		var extra="Merchant's Grace  -"+str(rate)+"%    +    " if rate else ""
+		words(extra+"Next purchase  -"+str(coupon)+" Gold",m,34,face,SAVING,420.)
+	else:
+		words("Merchant's Grace",m-Vector2(51,0),38,face,PEARL,300.)
+		words("-"+str(rate)+"%",m+Vector2(147,0),41,face,SAVING,107.)
 
 func painted():
 	return rows.size()
 
-func bind_stock(original,sold_flags,discount,entering):
+func bind_stock(original,sold_flags,discount,entering,savings=0):
+	coupon=savings
 	retail=original
 	rate=discount
 	t=0. if entering else 2.
@@ -70,7 +76,7 @@ func bind_stock(original,sold_flags,discount,entering):
 		for s in ["Name","Kind","Price"]:tile.get_node(s).hide()
 		var price_w=face.get_string_size(cost,HORIZONTAL_ALIGNMENT_LEFT,-1,36).x
 		gold.size=Vector2(39,39)
-		gold.position=Vector2(160.-25.-price_w*.5+(35. if rate else 0.),288.)
+		gold.position=Vector2(160.-25.-price_w*.5+(35. if rate or (coupon and not sold) else 0.),288.)
 		if art:
 			art.position=Vector2(101,122)
 			art.pivot_offset=art.size*.5
@@ -93,7 +99,7 @@ func bind_stock(original,sold_flags,discount,entering):
 func _process(dt):
 	if not is_visible_in_tree():return
 	update_shelf(dt)
-	if rate and t<1.6:queue_redraw()
+	if (rate or coupon) and t<1.6:queue_redraw()
 
 func update_shelf(dt):
 	t+=minf(dt,.07) if t<1.6 else dt
@@ -193,19 +199,20 @@ func paint(r):
 	var right=311.
 	var top=275.
 	var pts=[Vector2(left,top),Vector2(right,top),Vector2(right,324),Vector2(294,341),Vector2(26,341),Vector2(left,324)]
-	var hi=Color("16302d") if rate else Color("442323")
-	var lo=Color("09181b") if rate else Color("1b0e16")
+	var discounted=rate>0 or (coupon>0 and not r.sold)
+	var hi=Color("16302d") if discounted else Color("442323")
+	var lo=Color("09181b") if discounted else Color("1b0e16")
 	hi=hi.lerp(GOLD,.08*h)
 	g.draw_polygon(PackedVector2Array(pts),PackedColorArray([hi,hi,lo,lo,lo,lo]))
 	path(pts+[pts[0]],a(lin,.67),1.5)
-	var ink=SAVING if rate else Color("ffdb88")
+	var ink=SAVING if discounted else Color("ffdb88")
 	halo(Vector2(160,305),272,68,ink,.12+.07*h)
-	var spread=109. if rate else 72.
+	var spread=109. if discounted else 72.
 	for side in [-1,1]:
 		var x=160.+side*spread
 		line(Vector2(x,307),Vector2(160+132*side,307),a(ink,.55),2.)
 		line(Vector2(x+8.*side,312),Vector2(160+122*side,312),a(ink,.36),1.35)
-	if rate:
+	if discounted:
 		var old=Vector2(91,308)
 		var price=str(retail[r.id])
 		words(price,old,28,face,Color("ddbbaf"),62.)
@@ -216,7 +223,7 @@ func paint(r):
 		if u<1.:
 			halo(Vector2(125+u*130,308),82,61,SAVING,.42*sin(PI*u))
 			glint(Vector2(127+u*124,277),.2+6.*sin(PI*u),SAVING)
-	words(r.price,Vector2(185+(35 if rate else 0),308),36,face,ink,96.)
+	words(r.price,Vector2(185+(35 if discounted else 0),308),36,face,ink,96.)
 	if h>.001:
 		halo(Vector2(160,349),326,36,GOLD,h*.39)
 		glint(Vector2(160+h*74.,275),9*h,PEARL)

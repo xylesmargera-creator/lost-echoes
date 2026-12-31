@@ -2,6 +2,9 @@ shader_type canvas_item;
 render_mode unshaded;
 
 uniform bool has_energy = true;
+uniform int diamond_style=0;
+// The gallery loops the preview. A live counter drives the sweep on recharge.
+uniform float sunrise=-1.;
 varying vec4 item_tint;
 
 // Follow the hand-painted ridge of the diamond, including its curved shoulders.
@@ -72,6 +75,53 @@ void fragment() {
         vec3 current_color = mix(vec3(.12, .58, 1.0), vec3(.79, .96, 1.0), clamp(filament + sparks, 0.0, 1.0));
         rgb = mix(rgb, current_color, .8 * glow);
         opacity = max(opacity, .74 * glow);
+        if(diamond_style!=0){
+            vec3 tint=vec3(.22,.74,1.);
+            float v=0.;
+            if(diamond_style==1){
+                tint=mix(vec3(1.,.31,.04),vec3(1.,.91,.37),1.-UV.y);
+                float progress=sunrise<0. ? fract(TIME*.49) : sunrise;
+                v=exp(-abs(UV.y+progress*1.6-1.32)*9.);
+            }else if(diamond_style==2){
+                tint=vec3(.67,.27,1.);
+                float fade=fract(TIME*.64);
+                float ghost=exp(-abs(closest-.09*fade)*120.)*(1.-fade);
+                opacity=max(opacity,ghost*.88);
+                v=ghost*1.2;
+            }else if(diamond_style==3){
+                tint=vec3(.16,.56,1.);
+                float spark=fract(TIME*1.75);
+                float distortion=(sin(along*177.+TIME*29.)+.47*sin(along*372.-TIME*19.))*.012;
+                v=exp(-abs(side-distortion)*148.)*(.42+1.72*wake(along,spark,.35));
+                opacity=max(opacity,min(1.,v*.91));
+            }else if(diamond_style==4){
+                tint=mix(vec3(1.,.085,.06),vec3(.85,.008,.042),UV.y);
+                v=.65*UV.y*(.72+.28*sin(TIME*4.+UV.x*16.));
+                for(int j=0;j<5;j++){
+                    float i=float(j);
+                    float age=fract(TIME*.56+i*.394);
+                    vec2 mote=vec2(.5+(.29+.04*sin(age*12.+i))*cos(i*3.59),.78-.57*age);
+                    float hot=exp(-length(UV-mote)*96.)*(1.-age);
+                    opacity=max(opacity,hot);
+                    v+=hot*2.1;
+                }
+            }else{
+                tint=along<.25 ? vec3(1.,.32,.08) : along<.5 ? vec3(.18,.61,1.) : along<.75 ? vec3(.12,.98,.69) : vec3(.83,.27,1.);
+                v=1.2*exp(-loop_distance(along,lead)*44.);
+            }
+            float lum=dot(rgb,vec3(.25,.58,.17));
+            float light=smoothstep(.03,.38,lum);
+            vec3 lit=tint*(lum*1.38+light*.23+glow*.42);
+            vec3 specular_light=vec3(.68*pow(lum,3.0));
+            vec3 rim=(tint+.46)*v*exp(-closest*13.);
+            // Keep Emberheart's specular cuts and moving embers in the red palette.
+            if(diamond_style==4){
+                specular_light*=vec3(1.,.38,.33);
+                rim=vec3(1.45,.12,.08)*v*exp(-closest*13.);
+            }
+            rgb=lit+specular_light+rim;
+        }
+
     }
 
     COLOR = vec4(rgb, opacity) * item_tint;

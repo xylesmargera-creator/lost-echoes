@@ -1,4 +1,9 @@
 {
+  "black_diamond": [94, 20, 1065, 1221],
+  "gravity_lock": [0, 0, 1254, 1254],
+  "singularity_fist": [95, 83, 1100, 1097],
+  "gravity_ward": [56, 46, 1156, 1197],
+  "redshift_pressure": [57, 70, 1138, 1128],
   "safeguard": [134, 43, 985, 1184],
   "crystal_echo": [55, 58, 1148, 1154],
   "soul_reprise": [160, 81, 934, 1101],
@@ -914,5 +919,7 @@
     938
   ],
   "lyra_enraged": [141, 11, 997, 1152],
-  "oblivion_edge": [141, 57, 994, 1172]
+  "oblivion_edge": [141, 57, 994, 1172],
+  "fatal_orbit": [73, 98, 1073, 1054],
+  "tidal_strain": [10, 8, 1233, 1239]
 }
