@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ycg5abp6w2vo"
-path="res://.godot/imported/nexus_nebula_starless.png-ecae30f1dc0327fd37cd364fa3922614.ctex"
+uid="uid://chhnk3j738rnr"
+path="res://.godot/imported/duchess_gate.png-38230bbab8481847bcffedc181677dae.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/custom/environments/nether/nexus_nebula_starless.png"
-dest_files=["res://.godot/imported/nexus_nebula_starless.png-ecae30f1dc0327fd37cd364fa3922614.ctex"]
+source_file="res://assets/custom/vfx/ability_motion/duchess_gate.png"
+dest_files=["res://.godot/imported/duchess_gate.png-38230bbab8481847bcffedc181677dae.ctex"]
 
 [params]
 

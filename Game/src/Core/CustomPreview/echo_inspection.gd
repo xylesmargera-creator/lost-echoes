@@ -190,7 +190,6 @@ func _draw():
 	visible_effects.clear()
 	var ct=Vector2(CX,478)
 	g.draw_texture_rect(tx("environments/nether/nether_space"),Rect2(0,0,W,H),false)
-	g.draw_texture_rect(tx("environments/nether/nexus_nebula_starless"),Rect2(-390,-5,1660,1180),false,Color("d0cbf495"))
 	rect(0,0,W,H,Color("02031194"))
 	gradient(0,0,W,455,Color("020312c5"),Color("02031200"))
 	gradient(0,595,W,H,Color("03041000"),Color("02030aff"))
