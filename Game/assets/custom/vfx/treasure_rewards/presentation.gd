@@ -15,7 +15,7 @@ const INV=Vector2(1680,99)
 const PLAYER=Vector2(480,535)
 const GUEST=Vector2(1440,535)
 var wash:=ShaderMaterial.new()
-var chamber:=ColorRect.new()
+var chamber:ColorRect
 var clock:=3.
 var active:Node2D
 var closing:Node2D
@@ -27,6 +27,8 @@ var inventory:Control
 
 func _ready():
     wash.shader=LIGHT
+    # The binding warm-up instantiates this scene without entering the tree.
+    chamber=ColorRect.new()
     chamber.material=wash
     chamber.size=Vector2(1920,1080)
     chamber.mouse_filter=Control.MOUSE_FILTER_IGNORE

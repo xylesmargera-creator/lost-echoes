@@ -9,7 +9,7 @@ var layers:=[]
 var face:=ShaderMaterial.new()
 var aurora:=ShaderMaterial.new()
 var margins:=ShaderMaterial.new()
-var card:=Sprite2D.new()
+var card:Sprite2D
 var shade:ColorRect
 var black:=false
 var labels:Array[Label]=[]
@@ -55,6 +55,8 @@ func setup(portrait:Control,background:ColorRect,afflicted:bool):
     add_child(vp)
     portrait.size=vp.size
     vp.add_child(portrait)
+    # Only a live receipt needs a sprite. Warm-up can free this scene before setup.
+    card=Sprite2D.new()
     card.texture=vp.get_texture()
     sheet(aurora,preload("res://assets/custom/vfx/expedition_effects/radiance.gdshader"))
     if dark:canvas(0)
