@@ -17,7 +17,7 @@ General/banks_path="res://banks/desktop"
 [application]
 
 config/name="Dimensional Peril - Lost Echoes"
-config/version="1.0.0"
+config/version="1.0.1"
 run/main_scene="res://scenes/custom/mai_combat.tscn"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="Dimensional Peril - Lost Echoes - Local"
